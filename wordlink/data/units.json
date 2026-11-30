@@ -5,8 +5,8 @@
     "word_level": "B1",
     "english_level": "A1",
     "course": "chain",
-    "units": 40,
-    "note": "One chain of 40 units. Exactly one child, the key, is the next unit's center. The last unit has no key."
+    "units": 60,
+    "note": "One chain of 60 units. Exactly one child, the key, is the next unit's center. The last unit has no key."
   },
   "units": [
     {
@@ -6950,7 +6950,7 @@
       "center": "festival",
       "scene": "home",
       "scene_label": "Back home",
-      "key": null,
+      "key": "dance",
       "story_link": "We carry a lantern at the festival. A firework opens in the night sky. Then the music starts and we dance.",
       "center_word": {
         "word": "festival",
@@ -6965,21 +6965,24 @@
           "ipa": "/ˈlæntərn/",
           "pos": "noun",
           "gloss": "燈籠",
-          "definition": "A lantern is a light you can carry."
+          "definition": "A lantern is a light you can carry.",
+          "key": false
         },
         {
           "word": "firework",
           "ipa": "/ˈfaɪərwɜːrk/",
           "pos": "noun",
           "gloss": "煙火",
-          "definition": "A firework is a bright light that bursts in the sky."
+          "definition": "A firework is a bright light that bursts in the sky.",
+          "key": false
         },
         {
           "word": "dance",
           "ipa": "/dæns/",
           "pos": "noun",
           "gloss": "舞蹈",
-          "definition": "A dance is moving your body to music."
+          "definition": "A dance is moving your body to music.",
+          "key": true
         }
       ],
       "sentences": [
@@ -7117,6 +7120,3545 @@
           "text": "I carry that night home in my mind.",
           "speaker": "jenny",
           "audio": "audio/festival/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dance",
+      "number": 41,
+      "center": "dance",
+      "scene": "dance",
+      "scene_label": "The dance floor",
+      "key": "partner",
+      "story_link": "I match the rhythm with my partner. My partner wears a bright costume. The costume follows each new rhythm.",
+      "center_word": {
+        "word": "dance",
+        "ipa": "/dæns/",
+        "pos": "noun",
+        "gloss": "舞蹈",
+        "definition": "A dance is moving your body to music."
+      },
+      "words": [
+        {
+          "word": "rhythm",
+          "ipa": "/ˈrɪðəm/",
+          "pos": "noun",
+          "gloss": "節奏",
+          "definition": "Rhythm is the beat that your body follows."
+        },
+        {
+          "word": "partner",
+          "ipa": "/ˈpɑːrtnər/",
+          "pos": "noun",
+          "gloss": "舞伴",
+          "definition": "A partner is the person who dances with you.",
+          "key": true
+        },
+        {
+          "word": "costume",
+          "ipa": "/ˈkɑːstuːm/",
+          "pos": "noun",
+          "gloss": "服裝",
+          "definition": "A costume is special clothing for a dance or a show."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A dance can last after the music.",
+          "speaker": "jenny",
+          "audio": "audio/dance/01.mp3"
+        },
+        {
+          "text": "This dance continues into the night.",
+          "speaker": "jenny",
+          "audio": "audio/dance/02.mp3"
+        },
+        {
+          "text": "You stay for one more dance.",
+          "speaker": "jenny",
+          "audio": "audio/dance/03.mp3"
+        },
+        {
+          "text": "The dance brings two people close.",
+          "speaker": "jenny",
+          "audio": "audio/dance/04.mp3"
+        },
+        {
+          "text": "This story stays with that dance.",
+          "speaker": "jenny",
+          "audio": "audio/dance/05.mp3"
+        },
+        {
+          "text": "I match the rhythm with my partner.",
+          "speaker": "jenny",
+          "audio": "audio/dance/06.mp3"
+        },
+        {
+          "text": "My partner wears a bright costume.",
+          "speaker": "jenny",
+          "audio": "audio/dance/07.mp3"
+        },
+        {
+          "text": "The costume follows each new rhythm.",
+          "speaker": "jenny",
+          "audio": "audio/dance/08.mp3"
+        },
+        {
+          "text": "Rhythm is the beat your body follows.",
+          "speaker": "jenny",
+          "audio": "audio/dance/09.mp3"
+        },
+        {
+          "text": "You hear it and your feet answer.",
+          "speaker": "jenny",
+          "audio": "audio/dance/10.mp3"
+        },
+        {
+          "text": "I keep the rhythm with small steps.",
+          "speaker": "jenny",
+          "audio": "audio/dance/11.mp3"
+        },
+        {
+          "text": "The rhythm is slow and then quick.",
+          "speaker": "jenny",
+          "audio": "audio/dance/12.mp3"
+        },
+        {
+          "text": "A clear rhythm makes the dance easy.",
+          "speaker": "jenny",
+          "audio": "audio/dance/13.mp3"
+        },
+        {
+          "text": "A partner is the person beside you.",
+          "speaker": "jenny",
+          "audio": "audio/dance/14.mp3"
+        },
+        {
+          "text": "You move together and not alone.",
+          "speaker": "jenny",
+          "audio": "audio/dance/15.mp3"
+        },
+        {
+          "text": "My partner leads the first song.",
+          "speaker": "jenny",
+          "audio": "audio/dance/16.mp3"
+        },
+        {
+          "text": "I smile at my partner and turn.",
+          "speaker": "jenny",
+          "audio": "audio/dance/17.mp3"
+        },
+        {
+          "text": "A good partner listens to the rhythm.",
+          "speaker": "jenny",
+          "audio": "audio/dance/18.mp3"
+        },
+        {
+          "text": "A costume is clothing for the dance.",
+          "speaker": "jenny",
+          "audio": "audio/dance/19.mp3"
+        },
+        {
+          "text": "It can be simple or very bright.",
+          "speaker": "jenny",
+          "audio": "audio/dance/20.mp3"
+        },
+        {
+          "text": "My costume is light and easy.",
+          "speaker": "jenny",
+          "audio": "audio/dance/21.mp3"
+        },
+        {
+          "text": "The costume sways with the rhythm.",
+          "speaker": "jenny",
+          "audio": "audio/dance/22.mp3"
+        },
+        {
+          "text": "I chose this costume for tonight.",
+          "speaker": "jenny",
+          "audio": "audio/dance/23.mp3"
+        },
+        {
+          "text": "My partner and I share one rhythm.",
+          "speaker": "jenny",
+          "audio": "audio/dance/24.mp3"
+        },
+        {
+          "text": "The costume fits the partner and the beat.",
+          "speaker": "jenny",
+          "audio": "audio/dance/25.mp3"
+        },
+        {
+          "text": "Rhythm, partner, and costume go together.",
+          "speaker": "jenny",
+          "audio": "audio/dance/26.mp3"
+        },
+        {
+          "text": "That is the dance I remember.",
+          "speaker": "jenny",
+          "audio": "audio/dance/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "partner",
+      "number": 42,
+      "center": "partner",
+      "scene": "friends",
+      "scene_label": "After the dance",
+      "key": "invitation",
+      "story_link": "Our friendship starts with easy laughter. The laughter leads to an invitation. I accept the invitation with a smile.",
+      "center_word": {
+        "word": "partner",
+        "ipa": "/ˈpɑːrtnər/",
+        "pos": "noun",
+        "gloss": "舞伴",
+        "definition": "A partner is the person who dances with you."
+      },
+      "words": [
+        {
+          "word": "friendship",
+          "ipa": "/ˈfrendʃɪp/",
+          "pos": "noun",
+          "gloss": "友誼",
+          "definition": "Friendship is a warm bond between people."
+        },
+        {
+          "word": "laughter",
+          "ipa": "/ˈlæftər/",
+          "pos": "noun",
+          "gloss": "笑聲",
+          "definition": "Laughter is the sound people make when they are happy."
+        },
+        {
+          "word": "invitation",
+          "ipa": "/ˌɪnvɪˈteɪʃən/",
+          "pos": "noun",
+          "gloss": "邀請",
+          "definition": "An invitation asks you to come to a place or an event.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A partner is the person beside you.",
+          "speaker": "jenny",
+          "audio": "audio/partner/01.mp3"
+        },
+        {
+          "text": "You and your partner keep talking.",
+          "speaker": "jenny",
+          "audio": "audio/partner/02.mp3"
+        },
+        {
+          "text": "A good partner can become a friend.",
+          "speaker": "jenny",
+          "audio": "audio/partner/03.mp3"
+        },
+        {
+          "text": "You learn a little more each minute.",
+          "speaker": "jenny",
+          "audio": "audio/partner/04.mp3"
+        },
+        {
+          "text": "This story is the hour after dancing.",
+          "speaker": "jenny",
+          "audio": "audio/partner/05.mp3"
+        },
+        {
+          "text": "Our friendship starts with easy laughter.",
+          "speaker": "jenny",
+          "audio": "audio/partner/06.mp3"
+        },
+        {
+          "text": "The laughter leads to an invitation.",
+          "speaker": "jenny",
+          "audio": "audio/partner/07.mp3"
+        },
+        {
+          "text": "I accept the invitation with a smile.",
+          "speaker": "jenny",
+          "audio": "audio/partner/08.mp3"
+        },
+        {
+          "text": "Friendship is a warm bond between people.",
+          "speaker": "jenny",
+          "audio": "audio/partner/09.mp3"
+        },
+        {
+          "text": "It grows when you spend time together.",
+          "speaker": "jenny",
+          "audio": "audio/partner/10.mp3"
+        },
+        {
+          "text": "Our friendship feels easy and new.",
+          "speaker": "jenny",
+          "audio": "audio/partner/11.mp3"
+        },
+        {
+          "text": "I like this friendship from the start.",
+          "speaker": "jenny",
+          "audio": "audio/partner/12.mp3"
+        },
+        {
+          "text": "Real friendship begins with small talks.",
+          "speaker": "jenny",
+          "audio": "audio/partner/13.mp3"
+        },
+        {
+          "text": "Laughter is the sound of shared joy.",
+          "speaker": "jenny",
+          "audio": "audio/partner/14.mp3"
+        },
+        {
+          "text": "It fills the space between your words.",
+          "speaker": "jenny",
+          "audio": "audio/partner/15.mp3"
+        },
+        {
+          "text": "Her laughter is bright and kind.",
+          "speaker": "jenny",
+          "audio": "audio/partner/16.mp3"
+        },
+        {
+          "text": "We share laughter over a small joke.",
+          "speaker": "jenny",
+          "audio": "audio/partner/17.mp3"
+        },
+        {
+          "text": "Laughter makes a new friendship light.",
+          "speaker": "jenny",
+          "audio": "audio/partner/18.mp3"
+        },
+        {
+          "text": "An invitation asks you to come.",
+          "speaker": "jenny",
+          "audio": "audio/partner/19.mp3"
+        },
+        {
+          "text": "It names a day and a place.",
+          "speaker": "jenny",
+          "audio": "audio/partner/20.mp3"
+        },
+        {
+          "text": "The invitation is for dinner soon.",
+          "speaker": "jenny",
+          "audio": "audio/partner/21.mp3"
+        },
+        {
+          "text": "I read the invitation twice and smile.",
+          "speaker": "jenny",
+          "audio": "audio/partner/22.mp3"
+        },
+        {
+          "text": "I say yes to the invitation.",
+          "speaker": "jenny",
+          "audio": "audio/partner/23.mp3"
+        },
+        {
+          "text": "Our friendship grows through shared laughter.",
+          "speaker": "jenny",
+          "audio": "audio/partner/24.mp3"
+        },
+        {
+          "text": "The invitation comes before we part.",
+          "speaker": "jenny",
+          "audio": "audio/partner/25.mp3"
+        },
+        {
+          "text": "Friendship, laughter, and invitation go together.",
+          "speaker": "jenny",
+          "audio": "audio/partner/26.mp3"
+        },
+        {
+          "text": "A kind partner gave me this start.",
+          "speaker": "jenny",
+          "audio": "audio/partner/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "invitation",
+      "number": 43,
+      "center": "invitation",
+      "scene": "dinner",
+      "scene_label": "Dinner",
+      "key": "restaurant",
+      "story_link": "The invitation is for a restaurant. I arrive as a happy guest. The guest offers a warm toast.",
+      "center_word": {
+        "word": "invitation",
+        "ipa": "/ˌɪnvɪˈteɪʃən/",
+        "pos": "noun",
+        "gloss": "邀請",
+        "definition": "An invitation asks you to come to a place or an event."
+      },
+      "words": [
+        {
+          "word": "restaurant",
+          "ipa": "/ˈrestərɑːnt/",
+          "pos": "noun",
+          "gloss": "餐廳",
+          "definition": "A restaurant is a place that serves meals.",
+          "key": true
+        },
+        {
+          "word": "guest",
+          "ipa": "/ɡest/",
+          "pos": "noun",
+          "gloss": "客人",
+          "definition": "A guest is a person who is invited."
+        },
+        {
+          "word": "toast",
+          "ipa": "/toʊst/",
+          "pos": "noun",
+          "gloss": "敬酒",
+          "definition": "A toast is a few kind words while people raise a glass."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "An invitation asks you to come along.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/01.mp3"
+        },
+        {
+          "text": "You answer it and you make a plan.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/02.mp3"
+        },
+        {
+          "text": "This invitation is for an evening meal.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/03.mp3"
+        },
+        {
+          "text": "You dress neatly and arrive on time.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/04.mp3"
+        },
+        {
+          "text": "This story is about that meal.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/05.mp3"
+        },
+        {
+          "text": "The invitation is for a restaurant.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/06.mp3"
+        },
+        {
+          "text": "I arrive as a happy guest.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/07.mp3"
+        },
+        {
+          "text": "The guest offers a warm toast.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/08.mp3"
+        },
+        {
+          "text": "A restaurant is a place that serves meals.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/09.mp3"
+        },
+        {
+          "text": "People sit and talk and eat there.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/10.mp3"
+        },
+        {
+          "text": "The restaurant is small and bright.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/11.mp3"
+        },
+        {
+          "text": "I walk into the restaurant at seven.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/12.mp3"
+        },
+        {
+          "text": "The restaurant smells warm and good.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/13.mp3"
+        },
+        {
+          "text": "A guest is a person who is invited.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/14.mp3"
+        },
+        {
+          "text": "The host welcomes you and offers a seat.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/15.mp3"
+        },
+        {
+          "text": "I am the guest at this table.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/16.mp3"
+        },
+        {
+          "text": "Each guest has a small name card.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/17.mp3"
+        },
+        {
+          "text": "A polite guest arrives on time.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/18.mp3"
+        },
+        {
+          "text": "A toast is a short kind speech.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/19.mp3"
+        },
+        {
+          "text": "People lift a glass during the toast.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/20.mp3"
+        },
+        {
+          "text": "I give a toast to thank everyone.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/21.mp3"
+        },
+        {
+          "text": "My toast is short and warm.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/22.mp3"
+        },
+        {
+          "text": "A simple toast can feel special.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/23.mp3"
+        },
+        {
+          "text": "The guest stands up for the toast.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/24.mp3"
+        },
+        {
+          "text": "We sit in the restaurant together.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/25.mp3"
+        },
+        {
+          "text": "Restaurant, guest, and toast go together.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/26.mp3"
+        },
+        {
+          "text": "I am glad I accepted the invitation.",
+          "speaker": "jenny",
+          "audio": "audio/invitation/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "restaurant",
+      "number": 44,
+      "center": "restaurant",
+      "scene": "dinner",
+      "scene_label": "Dinner",
+      "key": "recipe",
+      "story_link": "I ask about the rich flavor. The cook shares the simple recipe. That recipe comes from a home kitchen.",
+      "center_word": {
+        "word": "restaurant",
+        "ipa": "/ˈrestərɑːnt/",
+        "pos": "noun",
+        "gloss": "餐廳",
+        "definition": "A restaurant is a place that serves meals."
+      },
+      "words": [
+        {
+          "word": "flavor",
+          "ipa": "/ˈfleɪvər/",
+          "pos": "noun",
+          "gloss": "風味",
+          "definition": "Flavor is the taste of food."
+        },
+        {
+          "word": "recipe",
+          "ipa": "/ˈresəpi/",
+          "pos": "noun",
+          "gloss": "食譜",
+          "definition": "A recipe tells you how to cook a dish.",
+          "key": true
+        },
+        {
+          "word": "kitchen",
+          "ipa": "/ˈkɪtʃɪn/",
+          "pos": "noun",
+          "gloss": "廚房",
+          "definition": "A kitchen is the room where you cook."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A restaurant serves food to many people.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/01.mp3"
+        },
+        {
+          "text": "You sit down and you look around.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/02.mp3"
+        },
+        {
+          "text": "This restaurant feels friendly and calm.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/03.mp3"
+        },
+        {
+          "text": "The plates arrive one by one.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/04.mp3"
+        },
+        {
+          "text": "This story is about one special dish.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/05.mp3"
+        },
+        {
+          "text": "I ask about the rich flavor.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/06.mp3"
+        },
+        {
+          "text": "The cook shares the simple recipe.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/07.mp3"
+        },
+        {
+          "text": "That recipe comes from a home kitchen.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/08.mp3"
+        },
+        {
+          "text": "Flavor is the taste of the food.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/09.mp3"
+        },
+        {
+          "text": "It can be sweet or salty or mild.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/10.mp3"
+        },
+        {
+          "text": "The flavor of the soup is deep.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/11.mp3"
+        },
+        {
+          "text": "I taste the flavor with my eyes closed.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/12.mp3"
+        },
+        {
+          "text": "A good flavor makes you want more.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/13.mp3"
+        },
+        {
+          "text": "A recipe tells you how to cook.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/14.mp3"
+        },
+        {
+          "text": "It lists each step in order.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/15.mp3"
+        },
+        {
+          "text": "I write the recipe in my notes.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/16.mp3"
+        },
+        {
+          "text": "The recipe looks short and clear.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/17.mp3"
+        },
+        {
+          "text": "I want this recipe for home.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/18.mp3"
+        },
+        {
+          "text": "A kitchen is the room where you cook.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/19.mp3"
+        },
+        {
+          "text": "It has a stove and a sink.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/20.mp3"
+        },
+        {
+          "text": "Their kitchen is small but busy.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/21.mp3"
+        },
+        {
+          "text": "I picture the kitchen behind the door.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/22.mp3"
+        },
+        {
+          "text": "The kitchen made this deep flavor.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/23.mp3"
+        },
+        {
+          "text": "The flavor begins with the recipe.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/24.mp3"
+        },
+        {
+          "text": "The recipe lives in that kitchen.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/25.mp3"
+        },
+        {
+          "text": "Flavor, recipe, and kitchen go together.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/26.mp3"
+        },
+        {
+          "text": "I leave the restaurant with a plan.",
+          "speaker": "jenny",
+          "audio": "audio/restaurant/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "recipe",
+      "number": 45,
+      "center": "recipe",
+      "scene": "kitchen",
+      "scene_label": "The kitchen",
+      "key": "bake",
+      "story_link": "I buy one ingredient for the dish. I heat the oven before I start. Then I bake the dish slowly.",
+      "center_word": {
+        "word": "recipe",
+        "ipa": "/ˈresəpi/",
+        "pos": "noun",
+        "gloss": "食譜",
+        "definition": "A recipe tells you how to cook a dish."
+      },
+      "words": [
+        {
+          "word": "ingredient",
+          "ipa": "/ɪnˈɡriːdiənt/",
+          "pos": "noun",
+          "gloss": "食材",
+          "definition": "An ingredient is one thing that goes into a dish."
+        },
+        {
+          "word": "oven",
+          "ipa": "/ˈʌvən/",
+          "pos": "noun",
+          "gloss": "烤箱",
+          "definition": "An oven is a hot box that cooks food."
+        },
+        {
+          "word": "bake",
+          "ipa": "/beɪk/",
+          "pos": "verb",
+          "gloss": "烘烤",
+          "definition": "Bake means you cook food with dry heat.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A recipe tells you how to cook.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/01.mp3"
+        },
+        {
+          "text": "You follow it one step at a time.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/02.mp3"
+        },
+        {
+          "text": "This recipe is a gift from dinner.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/03.mp3"
+        },
+        {
+          "text": "You read the recipe before you begin.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/04.mp3"
+        },
+        {
+          "text": "This story is your first try.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/05.mp3"
+        },
+        {
+          "text": "I buy one ingredient for the dish.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/06.mp3"
+        },
+        {
+          "text": "I heat the oven before I start.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/07.mp3"
+        },
+        {
+          "text": "Then I bake the dish slowly.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/08.mp3"
+        },
+        {
+          "text": "An ingredient is one item in a dish.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/09.mp3"
+        },
+        {
+          "text": "You measure it before you mix.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/10.mp3"
+        },
+        {
+          "text": "The main ingredient is fresh fruit.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/11.mp3"
+        },
+        {
+          "text": "I set each ingredient on the table.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/12.mp3"
+        },
+        {
+          "text": "One missing ingredient can change the taste.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/13.mp3"
+        },
+        {
+          "text": "An oven is a hot box for cooking.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/14.mp3"
+        },
+        {
+          "text": "You close the door and you wait.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/15.mp3"
+        },
+        {
+          "text": "My oven needs a few more minutes.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/16.mp3"
+        },
+        {
+          "text": "I look at the oven through the glass.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/17.mp3"
+        },
+        {
+          "text": "The oven should be hot first.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/18.mp3"
+        },
+        {
+          "text": "Bake means you cook with dry heat.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/19.mp3"
+        },
+        {
+          "text": "You do not stir it while it cooks.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/20.mp3"
+        },
+        {
+          "text": "I bake the dish for twenty minutes.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/21.mp3"
+        },
+        {
+          "text": "I bake it until the top is gold.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/22.mp3"
+        },
+        {
+          "text": "Do not bake it for too long.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/23.mp3"
+        },
+        {
+          "text": "Each ingredient goes into the oven.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/24.mp3"
+        },
+        {
+          "text": "I bake the dish and then I wait.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/25.mp3"
+        },
+        {
+          "text": "Ingredient, oven, and bake go together.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/26.mp3"
+        },
+        {
+          "text": "The recipe is now in my kitchen.",
+          "speaker": "jenny",
+          "audio": "audio/recipe/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "bake",
+      "number": 46,
+      "center": "bake",
+      "scene": "kitchen",
+      "scene_label": "The kitchen",
+      "key": "aroma",
+      "story_link": "I shape the dough with both hands. I set the timer and step away. A warm aroma fills the room.",
+      "center_word": {
+        "word": "bake",
+        "ipa": "/beɪk/",
+        "pos": "verb",
+        "gloss": "烘烤",
+        "definition": "Bake means you cook food with dry heat."
+      },
+      "words": [
+        {
+          "word": "dough",
+          "ipa": "/doʊ/",
+          "pos": "noun",
+          "gloss": "麵團",
+          "definition": "Dough is a soft mix that you shape before you bake it."
+        },
+        {
+          "word": "timer",
+          "ipa": "/ˈtaɪmər/",
+          "pos": "noun",
+          "gloss": "計時器",
+          "definition": "A timer counts the minutes and then it rings."
+        },
+        {
+          "word": "aroma",
+          "ipa": "/əˈroʊmə/",
+          "pos": "noun",
+          "gloss": "香氣",
+          "definition": "An aroma is a pleasant smell.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Bake means you cook with dry heat.",
+          "speaker": "jenny",
+          "audio": "audio/bake/01.mp3"
+        },
+        {
+          "text": "You prepare the food and then you wait.",
+          "speaker": "jenny",
+          "audio": "audio/bake/02.mp3"
+        },
+        {
+          "text": "Today I bake a treat for a friend.",
+          "speaker": "jenny",
+          "audio": "audio/bake/03.mp3"
+        },
+        {
+          "text": "I wash my hands before I bake.",
+          "speaker": "jenny",
+          "audio": "audio/bake/04.mp3"
+        },
+        {
+          "text": "This story is about the waiting.",
+          "speaker": "jenny",
+          "audio": "audio/bake/05.mp3"
+        },
+        {
+          "text": "I shape the dough with both hands.",
+          "speaker": "jenny",
+          "audio": "audio/bake/06.mp3"
+        },
+        {
+          "text": "I set the timer and step away.",
+          "speaker": "jenny",
+          "audio": "audio/bake/07.mp3"
+        },
+        {
+          "text": "A warm aroma fills the room.",
+          "speaker": "jenny",
+          "audio": "audio/bake/08.mp3"
+        },
+        {
+          "text": "Dough is a soft mix that you shape.",
+          "speaker": "jenny",
+          "audio": "audio/bake/09.mp3"
+        },
+        {
+          "text": "It feels smooth under your hands.",
+          "speaker": "jenny",
+          "audio": "audio/bake/10.mp3"
+        },
+        {
+          "text": "I press the dough until it is even.",
+          "speaker": "jenny",
+          "audio": "audio/bake/11.mp3"
+        },
+        {
+          "text": "The dough rests while I clean up.",
+          "speaker": "jenny",
+          "audio": "audio/bake/12.mp3"
+        },
+        {
+          "text": "Soft dough is ready for the heat.",
+          "speaker": "jenny",
+          "audio": "audio/bake/13.mp3"
+        },
+        {
+          "text": "A timer counts the minutes for you.",
+          "speaker": "jenny",
+          "audio": "audio/bake/14.mp3"
+        },
+        {
+          "text": "It rings when the time is finished.",
+          "speaker": "jenny",
+          "audio": "audio/bake/15.mp3"
+        },
+        {
+          "text": "I set the timer for twenty minutes.",
+          "speaker": "jenny",
+          "audio": "audio/bake/16.mp3"
+        },
+        {
+          "text": "The timer sits beside the oven.",
+          "speaker": "jenny",
+          "audio": "audio/bake/17.mp3"
+        },
+        {
+          "text": "I trust the timer more than a guess.",
+          "speaker": "jenny",
+          "audio": "audio/bake/18.mp3"
+        },
+        {
+          "text": "An aroma is a pleasant smell.",
+          "speaker": "jenny",
+          "audio": "audio/bake/19.mp3"
+        },
+        {
+          "text": "It tells you the food is nearly ready.",
+          "speaker": "jenny",
+          "audio": "audio/bake/20.mp3"
+        },
+        {
+          "text": "The aroma reaches the hall.",
+          "speaker": "jenny",
+          "audio": "audio/bake/21.mp3"
+        },
+        {
+          "text": "I smile as the aroma grows stronger.",
+          "speaker": "jenny",
+          "audio": "audio/bake/22.mp3"
+        },
+        {
+          "text": "That aroma calls me back.",
+          "speaker": "jenny",
+          "audio": "audio/bake/23.mp3"
+        },
+        {
+          "text": "The dough waits while the timer runs.",
+          "speaker": "jenny",
+          "audio": "audio/bake/24.mp3"
+        },
+        {
+          "text": "I bake until the timer rings.",
+          "speaker": "jenny",
+          "audio": "audio/bake/25.mp3"
+        },
+        {
+          "text": "Dough, timer, and aroma go together.",
+          "speaker": "jenny",
+          "audio": "audio/bake/26.mp3"
+        },
+        {
+          "text": "I will bake this again next week.",
+          "speaker": "jenny",
+          "audio": "audio/bake/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "aroma",
+      "number": 47,
+      "center": "aroma",
+      "scene": "garden",
+      "scene_label": "Outside the window",
+      "key": "garden",
+      "story_link": "This aroma leads me to the window. A garden full of blossom is outside. A butterfly crosses one blossom slowly.",
+      "center_word": {
+        "word": "aroma",
+        "ipa": "/əˈroʊmə/",
+        "pos": "noun",
+        "gloss": "香氣",
+        "definition": "An aroma is a pleasant smell."
+      },
+      "words": [
+        {
+          "word": "garden",
+          "ipa": "/ˈɡɑːrdən/",
+          "pos": "noun",
+          "gloss": "花園",
+          "definition": "A garden is a piece of land where people grow plants.",
+          "key": true
+        },
+        {
+          "word": "blossom",
+          "ipa": "/ˈblɑːsəm/",
+          "pos": "noun",
+          "gloss": "花朵",
+          "definition": "A blossom is a flower on a plant."
+        },
+        {
+          "word": "butterfly",
+          "ipa": "/ˈbʌtərflaɪ/",
+          "pos": "noun",
+          "gloss": "蝴蝶",
+          "definition": "A butterfly is an insect with wide, bright wings."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "An aroma is a pleasant smell.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/01.mp3"
+        },
+        {
+          "text": "This aroma comes through the window.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/02.mp3"
+        },
+        {
+          "text": "You follow an aroma without planning.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/03.mp3"
+        },
+        {
+          "text": "It is sweet and green and fresh.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/04.mp3"
+        },
+        {
+          "text": "This story leaves the kitchen.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/05.mp3"
+        },
+        {
+          "text": "This aroma leads me to the window.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/06.mp3"
+        },
+        {
+          "text": "A garden full of blossom is outside.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/07.mp3"
+        },
+        {
+          "text": "A butterfly crosses one blossom slowly.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/08.mp3"
+        },
+        {
+          "text": "A garden is land kept for plants.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/09.mp3"
+        },
+        {
+          "text": "It can sit just below a window.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/10.mp3"
+        },
+        {
+          "text": "The garden is bright this afternoon.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/11.mp3"
+        },
+        {
+          "text": "I walk down into the garden.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/12.mp3"
+        },
+        {
+          "text": "The garden holds the same aroma.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/13.mp3"
+        },
+        {
+          "text": "A blossom is a flower on a plant.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/14.mp3"
+        },
+        {
+          "text": "It stays open for a short time.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/15.mp3"
+        },
+        {
+          "text": "One blossom is white and small.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/16.mp3"
+        },
+        {
+          "text": "I lean close to that blossom.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/17.mp3"
+        },
+        {
+          "text": "The blossom carries the sweet aroma.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/18.mp3"
+        },
+        {
+          "text": "A butterfly has wide bright wings.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/19.mp3"
+        },
+        {
+          "text": "It moves from one flower to another.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/20.mp3"
+        },
+        {
+          "text": "The butterfly rests on a blossom.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/21.mp3"
+        },
+        {
+          "text": "I stand still and the butterfly stays.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/22.mp3"
+        },
+        {
+          "text": "A butterfly makes the garden lively.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/23.mp3"
+        },
+        {
+          "text": "The blossom and the butterfly share the air.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/24.mp3"
+        },
+        {
+          "text": "I breathe the aroma and smile.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/25.mp3"
+        },
+        {
+          "text": "Garden, blossom, and butterfly go together.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/26.mp3"
+        },
+        {
+          "text": "That aroma brought me to the garden.",
+          "speaker": "jenny",
+          "audio": "audio/aroma/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "number": 48,
+      "center": "garden",
+      "scene": "garden",
+      "scene_label": "In the garden",
+      "key": "sprout",
+      "story_link": "I touch the dark garden soil. I place one seed into it. A sprout will come from that seed.",
+      "center_word": {
+        "word": "garden",
+        "ipa": "/ˈɡɑːrdən/",
+        "pos": "noun",
+        "gloss": "花園",
+        "definition": "A garden is a piece of land where people grow plants."
+      },
+      "words": [
+        {
+          "word": "soil",
+          "ipa": "/sɔɪl/",
+          "pos": "noun",
+          "gloss": "土壤",
+          "definition": "Soil is the dark earth that plants live in."
+        },
+        {
+          "word": "seed",
+          "ipa": "/siːd/",
+          "pos": "noun",
+          "gloss": "種子",
+          "definition": "A seed is the small start of a plant."
+        },
+        {
+          "word": "sprout",
+          "ipa": "/spraʊt/",
+          "pos": "noun",
+          "gloss": "新芽",
+          "definition": "A sprout is a very young plant just coming up.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A garden is land kept for plants.",
+          "speaker": "jenny",
+          "audio": "audio/garden/01.mp3"
+        },
+        {
+          "text": "You can grow food or flowers there.",
+          "speaker": "jenny",
+          "audio": "audio/garden/02.mp3"
+        },
+        {
+          "text": "This garden needs a little care.",
+          "speaker": "jenny",
+          "audio": "audio/garden/03.mp3"
+        },
+        {
+          "text": "You begin with the ground itself.",
+          "speaker": "jenny",
+          "audio": "audio/garden/04.mp3"
+        },
+        {
+          "text": "This story starts in the garden.",
+          "speaker": "jenny",
+          "audio": "audio/garden/05.mp3"
+        },
+        {
+          "text": "I touch the dark garden soil.",
+          "speaker": "jenny",
+          "audio": "audio/garden/06.mp3"
+        },
+        {
+          "text": "I place one seed into it.",
+          "speaker": "jenny",
+          "audio": "audio/garden/07.mp3"
+        },
+        {
+          "text": "A sprout will come from that seed.",
+          "speaker": "jenny",
+          "audio": "audio/garden/08.mp3"
+        },
+        {
+          "text": "Soil is the earth that plants live in.",
+          "speaker": "jenny",
+          "audio": "audio/garden/09.mp3"
+        },
+        {
+          "text": "It should be loose and a bit damp.",
+          "speaker": "jenny",
+          "audio": "audio/garden/10.mp3"
+        },
+        {
+          "text": "I loosen the soil with my hands.",
+          "speaker": "jenny",
+          "audio": "audio/garden/11.mp3"
+        },
+        {
+          "text": "Good soil gives a plant a home.",
+          "speaker": "jenny",
+          "audio": "audio/garden/12.mp3"
+        },
+        {
+          "text": "The soil smells rich after rain.",
+          "speaker": "jenny",
+          "audio": "audio/garden/13.mp3"
+        },
+        {
+          "text": "A seed is the start of a plant.",
+          "speaker": "jenny",
+          "audio": "audio/garden/14.mp3"
+        },
+        {
+          "text": "It is small and full of life.",
+          "speaker": "jenny",
+          "audio": "audio/garden/15.mp3"
+        },
+        {
+          "text": "I cover the seed with soil.",
+          "speaker": "jenny",
+          "audio": "audio/garden/16.mp3"
+        },
+        {
+          "text": "One seed can become a tall plant.",
+          "speaker": "jenny",
+          "audio": "audio/garden/17.mp3"
+        },
+        {
+          "text": "I mark the spot of the seed.",
+          "speaker": "jenny",
+          "audio": "audio/garden/18.mp3"
+        },
+        {
+          "text": "A sprout is a very young plant.",
+          "speaker": "jenny",
+          "audio": "audio/garden/19.mp3"
+        },
+        {
+          "text": "It is green and very thin.",
+          "speaker": "jenny",
+          "audio": "audio/garden/20.mp3"
+        },
+        {
+          "text": "I watch for a sprout each morning.",
+          "speaker": "jenny",
+          "audio": "audio/garden/21.mp3"
+        },
+        {
+          "text": "The sprout breaks through the soil.",
+          "speaker": "jenny",
+          "audio": "audio/garden/22.mp3"
+        },
+        {
+          "text": "A sprout means the seed is awake.",
+          "speaker": "jenny",
+          "audio": "audio/garden/23.mp3"
+        },
+        {
+          "text": "I water the soil around the seed.",
+          "speaker": "jenny",
+          "audio": "audio/garden/24.mp3"
+        },
+        {
+          "text": "Soon a sprout will meet the light.",
+          "speaker": "jenny",
+          "audio": "audio/garden/25.mp3"
+        },
+        {
+          "text": "Soil, seed, and sprout go together.",
+          "speaker": "jenny",
+          "audio": "audio/garden/26.mp3"
+        },
+        {
+          "text": "The garden begins with these three.",
+          "speaker": "jenny",
+          "audio": "audio/garden/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sprout",
+      "number": 49,
+      "center": "sprout",
+      "scene": "garden",
+      "scene_label": "In the garden",
+      "key": "sunlight",
+      "story_link": "The sprout sends up a thin stem. A small root holds the sprout steady. Sunlight warms the stem each morning.",
+      "center_word": {
+        "word": "sprout",
+        "ipa": "/spraʊt/",
+        "pos": "noun",
+        "gloss": "新芽",
+        "definition": "A sprout is a very young plant just coming up."
+      },
+      "words": [
+        {
+          "word": "stem",
+          "ipa": "/stem/",
+          "pos": "noun",
+          "gloss": "莖",
+          "definition": "A stem is the long part that holds a plant up."
+        },
+        {
+          "word": "root",
+          "ipa": "/ruːt/",
+          "pos": "noun",
+          "gloss": "根",
+          "definition": "A root is the part of a plant that grows down into the soil."
+        },
+        {
+          "word": "sunlight",
+          "ipa": "/ˈsʌnlaɪt/",
+          "pos": "noun",
+          "gloss": "陽光",
+          "definition": "Sunlight is the light that comes from the sun.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A sprout is a very young plant.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/01.mp3"
+        },
+        {
+          "text": "It is small, but it is busy.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/02.mp3"
+        },
+        {
+          "text": "You can watch a sprout change.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/03.mp3"
+        },
+        {
+          "text": "It reaches down and also up.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/04.mp3"
+        },
+        {
+          "text": "This story follows both directions.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/05.mp3"
+        },
+        {
+          "text": "The sprout sends up a thin stem.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/06.mp3"
+        },
+        {
+          "text": "A small root holds the sprout steady.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/07.mp3"
+        },
+        {
+          "text": "Sunlight warms the stem each morning.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/08.mp3"
+        },
+        {
+          "text": "A stem is the support of a plant.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/09.mp3"
+        },
+        {
+          "text": "It carries water up from below.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/10.mp3"
+        },
+        {
+          "text": "The stem is pale and still soft.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/11.mp3"
+        },
+        {
+          "text": "I tie the stem so it stays straight.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/12.mp3"
+        },
+        {
+          "text": "A firm stem can hold a flower.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/13.mp3"
+        },
+        {
+          "text": "A root grows down into the earth.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/14.mp3"
+        },
+        {
+          "text": "It holds the plant and takes in water.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/15.mp3"
+        },
+        {
+          "text": "The root stays hidden, but it matters.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/16.mp3"
+        },
+        {
+          "text": "I never pull on the root.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/17.mp3"
+        },
+        {
+          "text": "A deep root keeps the sprout safe.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/18.mp3"
+        },
+        {
+          "text": "Sunlight is light that comes from the sun.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/19.mp3"
+        },
+        {
+          "text": "Plants use that light to grow.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/20.mp3"
+        },
+        {
+          "text": "Morning sunlight falls across the stem.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/21.mp3"
+        },
+        {
+          "text": "I move the pot into the sunlight.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/22.mp3"
+        },
+        {
+          "text": "Low sunlight makes a sprout weak.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/23.mp3"
+        },
+        {
+          "text": "The stem reaches toward the sunlight.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/24.mp3"
+        },
+        {
+          "text": "The root stays down in the dark.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/25.mp3"
+        },
+        {
+          "text": "Stem, root, and sunlight go together.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/26.mp3"
+        },
+        {
+          "text": "This sprout needs all three of them.",
+          "speaker": "jenny",
+          "audio": "audio/sprout/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "sunlight",
+      "number": 50,
+      "center": "sunlight",
+      "scene": "weather",
+      "scene_label": "Hot daylight",
+      "key": "heat",
+      "story_link": "Bright sunlight makes a long shadow. At noon the shadow grows short. By then the heat is hard to take.",
+      "center_word": {
+        "word": "sunlight",
+        "ipa": "/ˈsʌnlaɪt/",
+        "pos": "noun",
+        "gloss": "陽光",
+        "definition": "Sunlight is the light that comes from the sun."
+      },
+      "words": [
+        {
+          "word": "shadow",
+          "ipa": "/ˈʃædoʊ/",
+          "pos": "noun",
+          "gloss": "影子",
+          "definition": "A shadow is the dark shape made when light is blocked."
+        },
+        {
+          "word": "noon",
+          "ipa": "/nuːn/",
+          "pos": "noun",
+          "gloss": "正午",
+          "definition": "Noon is the middle of the day."
+        },
+        {
+          "word": "heat",
+          "ipa": "/hiːt/",
+          "pos": "noun",
+          "gloss": "熱氣",
+          "definition": "Heat is strong warmth, especially from the sun.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Sunlight is light from the sun.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/01.mp3"
+        },
+        {
+          "text": "It changes across a long day.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/02.mp3"
+        },
+        {
+          "text": "Morning sunlight feels soft and kind.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/03.mp3"
+        },
+        {
+          "text": "You can sit in it and rest.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/04.mp3"
+        },
+        {
+          "text": "This story follows the sun overhead.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/05.mp3"
+        },
+        {
+          "text": "Bright sunlight makes a long shadow.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/06.mp3"
+        },
+        {
+          "text": "At noon the shadow grows short.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/07.mp3"
+        },
+        {
+          "text": "By then the heat is hard to take.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/08.mp3"
+        },
+        {
+          "text": "A shadow is darkness on the ground.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/09.mp3"
+        },
+        {
+          "text": "Your body can make a shadow.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/10.mp3"
+        },
+        {
+          "text": "The shadow lies beside my feet.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/11.mp3"
+        },
+        {
+          "text": "I watch my shadow move slowly.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/12.mp3"
+        },
+        {
+          "text": "A short shadow means the sun is high.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/13.mp3"
+        },
+        {
+          "text": "Noon is the middle of the day.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/14.mp3"
+        },
+        {
+          "text": "The sun sits highest at noon.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/15.mp3"
+        },
+        {
+          "text": "At noon I look for a cool place.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/16.mp3"
+        },
+        {
+          "text": "Noon sunlight can feel very strong.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/17.mp3"
+        },
+        {
+          "text": "I drink water around noon.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/18.mp3"
+        },
+        {
+          "text": "Heat is the strong warmth of the day.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/19.mp3"
+        },
+        {
+          "text": "It grows when the sun stays high.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/20.mp3"
+        },
+        {
+          "text": "The heat warms my face and arms.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/21.mp3"
+        },
+        {
+          "text": "I feel the heat through my shirt.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/22.mp3"
+        },
+        {
+          "text": "Too much heat makes you slow.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/23.mp3"
+        },
+        {
+          "text": "My shadow cannot hide me from the heat.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/24.mp3"
+        },
+        {
+          "text": "Noon brings the strongest heat.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/25.mp3"
+        },
+        {
+          "text": "Shadow, noon, and heat go together.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/26.mp3"
+        },
+        {
+          "text": "Sunlight is lovely and also strong.",
+          "speaker": "jenny",
+          "audio": "audio/sunlight/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "heat",
+      "number": 51,
+      "center": "heat",
+      "scene": "weather",
+      "scene_label": "Hot daylight",
+      "key": "shade",
+      "story_link": "The strong heat leaves me thirsty. I open my thermos and I drink. Then I rest in the shade.",
+      "center_word": {
+        "word": "heat",
+        "ipa": "/hiːt/",
+        "pos": "noun",
+        "gloss": "熱氣",
+        "definition": "Heat is strong warmth, especially from the sun."
+      },
+      "words": [
+        {
+          "word": "thirsty",
+          "ipa": "/ˈθɜːrsti/",
+          "pos": "adjective",
+          "gloss": "口渴的",
+          "definition": "Thirsty means you need a drink."
+        },
+        {
+          "word": "thermos",
+          "ipa": "/ˈθɜːrməs/",
+          "pos": "noun",
+          "gloss": "保溫瓶",
+          "definition": "A thermos is a bottle that keeps a drink cold or hot."
+        },
+        {
+          "word": "shade",
+          "ipa": "/ʃeɪd/",
+          "pos": "noun",
+          "gloss": "陰涼",
+          "definition": "Shade is a cooler place out of the sun.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Heat is strong warmth from the sun.",
+          "speaker": "jenny",
+          "audio": "audio/heat/01.mp3"
+        },
+        {
+          "text": "On a hot day you need a plan.",
+          "speaker": "jenny",
+          "audio": "audio/heat/02.mp3"
+        },
+        {
+          "text": "This heat lasts all afternoon.",
+          "speaker": "jenny",
+          "audio": "audio/heat/03.mp3"
+        },
+        {
+          "text": "A drink and a cool spot both help.",
+          "speaker": "jenny",
+          "audio": "audio/heat/04.mp3"
+        },
+        {
+          "text": "This story is a short rest outside.",
+          "speaker": "jenny",
+          "audio": "audio/heat/05.mp3"
+        },
+        {
+          "text": "The strong heat leaves me thirsty.",
+          "speaker": "jenny",
+          "audio": "audio/heat/06.mp3"
+        },
+        {
+          "text": "I open my thermos and I drink.",
+          "speaker": "jenny",
+          "audio": "audio/heat/07.mp3"
+        },
+        {
+          "text": "Then I rest in the shade.",
+          "speaker": "jenny",
+          "audio": "audio/heat/08.mp3"
+        },
+        {
+          "text": "Thirsty means your body wants water.",
+          "speaker": "jenny",
+          "audio": "audio/heat/09.mp3"
+        },
+        {
+          "text": "Your mouth feels dry and tired.",
+          "speaker": "jenny",
+          "audio": "audio/heat/10.mp3"
+        },
+        {
+          "text": "I get thirsty on a long walk.",
+          "speaker": "jenny",
+          "audio": "audio/heat/11.mp3"
+        },
+        {
+          "text": "Being thirsty is a clear sign.",
+          "speaker": "jenny",
+          "audio": "audio/heat/12.mp3"
+        },
+        {
+          "text": "I drink before I feel too thirsty.",
+          "speaker": "jenny",
+          "audio": "audio/heat/13.mp3"
+        },
+        {
+          "text": "A thermos keeps a drink cold.",
+          "speaker": "jenny",
+          "audio": "audio/heat/14.mp3"
+        },
+        {
+          "text": "Its lid stays tight and secure.",
+          "speaker": "jenny",
+          "audio": "audio/heat/15.mp3"
+        },
+        {
+          "text": "My thermos holds cool water.",
+          "speaker": "jenny",
+          "audio": "audio/heat/16.mp3"
+        },
+        {
+          "text": "I carry the thermos in my bag.",
+          "speaker": "jenny",
+          "audio": "audio/heat/17.mp3"
+        },
+        {
+          "text": "The thermos helps when I am thirsty.",
+          "speaker": "jenny",
+          "audio": "audio/heat/18.mp3"
+        },
+        {
+          "text": "Shade is a cool spot without sun.",
+          "speaker": "jenny",
+          "audio": "audio/heat/19.mp3"
+        },
+        {
+          "text": "A tree or a wall can give shade.",
+          "speaker": "jenny",
+          "audio": "audio/heat/20.mp3"
+        },
+        {
+          "text": "I find shade beside a low wall.",
+          "speaker": "jenny",
+          "audio": "audio/heat/21.mp3"
+        },
+        {
+          "text": "The shade feels kind on my face.",
+          "speaker": "jenny",
+          "audio": "audio/heat/22.mp3"
+        },
+        {
+          "text": "I sit in the shade and breathe.",
+          "speaker": "jenny",
+          "audio": "audio/heat/23.mp3"
+        },
+        {
+          "text": "I was thirsty, so I used the thermos.",
+          "speaker": "jenny",
+          "audio": "audio/heat/24.mp3"
+        },
+        {
+          "text": "The shade makes the heat easier.",
+          "speaker": "jenny",
+          "audio": "audio/heat/25.mp3"
+        },
+        {
+          "text": "Thirsty, thermos, and shade go together.",
+          "speaker": "jenny",
+          "audio": "audio/heat/26.mp3"
+        },
+        {
+          "text": "Heat is kinder with a cool drink.",
+          "speaker": "jenny",
+          "audio": "audio/heat/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "shade",
+      "number": 52,
+      "center": "shade",
+      "scene": "park",
+      "scene_label": "A quiet corner",
+      "key": "fountain",
+      "story_link": "I sit on a bench in the shade. The bench faces a stone fountain. A pigeon drinks beside the fountain.",
+      "center_word": {
+        "word": "shade",
+        "ipa": "/ʃeɪd/",
+        "pos": "noun",
+        "gloss": "陰涼",
+        "definition": "Shade is a cooler place out of the sun."
+      },
+      "words": [
+        {
+          "word": "bench",
+          "ipa": "/bentʃ/",
+          "pos": "noun",
+          "gloss": "長椅",
+          "definition": "A bench is a long seat, often outdoors."
+        },
+        {
+          "word": "fountain",
+          "ipa": "/ˈfaʊntən/",
+          "pos": "noun",
+          "gloss": "噴泉",
+          "definition": "A fountain sends water up into the air.",
+          "key": true
+        },
+        {
+          "word": "pigeon",
+          "ipa": "/ˈpɪdʒən/",
+          "pos": "noun",
+          "gloss": "鴿子",
+          "definition": "A pigeon is a common gray bird in towns."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Shade is a cool spot without sun.",
+          "speaker": "jenny",
+          "audio": "audio/shade/01.mp3"
+        },
+        {
+          "text": "You search for it on a hot day.",
+          "speaker": "jenny",
+          "audio": "audio/shade/02.mp3"
+        },
+        {
+          "text": "This shade belongs to a quiet corner.",
+          "speaker": "jenny",
+          "audio": "audio/shade/03.mp3"
+        },
+        {
+          "text": "You can sit and watch the water.",
+          "speaker": "jenny",
+          "audio": "audio/shade/04.mp3"
+        },
+        {
+          "text": "This story is that small pause.",
+          "speaker": "jenny",
+          "audio": "audio/shade/05.mp3"
+        },
+        {
+          "text": "I sit on a bench in the shade.",
+          "speaker": "jenny",
+          "audio": "audio/shade/06.mp3"
+        },
+        {
+          "text": "The bench faces a stone fountain.",
+          "speaker": "jenny",
+          "audio": "audio/shade/07.mp3"
+        },
+        {
+          "text": "A pigeon drinks beside the fountain.",
+          "speaker": "jenny",
+          "audio": "audio/shade/08.mp3"
+        },
+        {
+          "text": "A bench is a long outdoor seat.",
+          "speaker": "jenny",
+          "audio": "audio/shade/09.mp3"
+        },
+        {
+          "text": "Wood or stone can make a bench.",
+          "speaker": "jenny",
+          "audio": "audio/shade/10.mp3"
+        },
+        {
+          "text": "The bench is free when I arrive.",
+          "speaker": "jenny",
+          "audio": "audio/shade/11.mp3"
+        },
+        {
+          "text": "I set my bag on the bench.",
+          "speaker": "jenny",
+          "audio": "audio/shade/12.mp3"
+        },
+        {
+          "text": "A shady bench is a welcome rest.",
+          "speaker": "jenny",
+          "audio": "audio/shade/13.mp3"
+        },
+        {
+          "text": "A fountain throws water into the air.",
+          "speaker": "jenny",
+          "audio": "audio/shade/14.mp3"
+        },
+        {
+          "text": "The water rises and then it falls.",
+          "speaker": "jenny",
+          "audio": "audio/shade/15.mp3"
+        },
+        {
+          "text": "This fountain sounds soft and steady.",
+          "speaker": "jenny",
+          "audio": "audio/shade/16.mp3"
+        },
+        {
+          "text": "I can see the fountain from here.",
+          "speaker": "jenny",
+          "audio": "audio/shade/17.mp3"
+        },
+        {
+          "text": "People pause beside the fountain.",
+          "speaker": "jenny",
+          "audio": "audio/shade/18.mp3"
+        },
+        {
+          "text": "A pigeon is a gray town bird.",
+          "speaker": "jenny",
+          "audio": "audio/shade/19.mp3"
+        },
+        {
+          "text": "It walks with short quick steps.",
+          "speaker": "jenny",
+          "audio": "audio/shade/20.mp3"
+        },
+        {
+          "text": "The pigeon hops across the stones.",
+          "speaker": "jenny",
+          "audio": "audio/shade/21.mp3"
+        },
+        {
+          "text": "I do not feed the pigeon.",
+          "speaker": "jenny",
+          "audio": "audio/shade/22.mp3"
+        },
+        {
+          "text": "One pigeon comes near my shoe.",
+          "speaker": "jenny",
+          "audio": "audio/shade/23.mp3"
+        },
+        {
+          "text": "The pigeon visits the fountain again.",
+          "speaker": "jenny",
+          "audio": "audio/shade/24.mp3"
+        },
+        {
+          "text": "I stay on the bench a while.",
+          "speaker": "jenny",
+          "audio": "audio/shade/25.mp3"
+        },
+        {
+          "text": "Bench, fountain, and pigeon go together.",
+          "speaker": "jenny",
+          "audio": "audio/shade/26.mp3"
+        },
+        {
+          "text": "The shade makes the corner pleasant.",
+          "speaker": "jenny",
+          "audio": "audio/shade/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "fountain",
+      "number": 53,
+      "center": "fountain",
+      "scene": "park",
+      "scene_label": "A quiet corner",
+      "key": "wish",
+      "story_link": "I hold a small coin by the water. I make one quiet wish. The coin lands with a soft splash.",
+      "center_word": {
+        "word": "fountain",
+        "ipa": "/ˈfaʊntən/",
+        "pos": "noun",
+        "gloss": "噴泉",
+        "definition": "A fountain sends water up into the air."
+      },
+      "words": [
+        {
+          "word": "coin",
+          "ipa": "/kɔɪn/",
+          "pos": "noun",
+          "gloss": "硬幣",
+          "definition": "A coin is a small round piece of metal money."
+        },
+        {
+          "word": "wish",
+          "ipa": "/wɪʃ/",
+          "pos": "noun",
+          "gloss": "願望",
+          "definition": "A wish is a hope you hold quietly.",
+          "key": true
+        },
+        {
+          "word": "splash",
+          "ipa": "/splæʃ/",
+          "pos": "noun",
+          "gloss": "水花",
+          "definition": "A splash is water jumping up when something hits it."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A fountain throws water into the air.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/01.mp3"
+        },
+        {
+          "text": "People often stop to watch it.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/02.mp3"
+        },
+        {
+          "text": "This fountain is round and old.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/03.mp3"
+        },
+        {
+          "text": "The sound is steady and bright.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/04.mp3"
+        },
+        {
+          "text": "This story is one small moment.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/05.mp3"
+        },
+        {
+          "text": "I hold a small coin by the water.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/06.mp3"
+        },
+        {
+          "text": "I make one quiet wish.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/07.mp3"
+        },
+        {
+          "text": "The coin lands with a soft splash.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/08.mp3"
+        },
+        {
+          "text": "A coin is a round piece of money.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/09.mp3"
+        },
+        {
+          "text": "It is round and it can shine.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/10.mp3"
+        },
+        {
+          "text": "I take one coin from my pocket.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/11.mp3"
+        },
+        {
+          "text": "The coin feels light in my hand.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/12.mp3"
+        },
+        {
+          "text": "Other coins shine under the water.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/13.mp3"
+        },
+        {
+          "text": "A wish is a hope you keep inside.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/14.mp3"
+        },
+        {
+          "text": "You do not need to say it.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/15.mp3"
+        },
+        {
+          "text": "My wish is simple and kind.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/16.mp3"
+        },
+        {
+          "text": "I hold the wish in my mind.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/17.mp3"
+        },
+        {
+          "text": "A quiet wish can still feel large.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/18.mp3"
+        },
+        {
+          "text": "A splash is water jumping up.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/19.mp3"
+        },
+        {
+          "text": "The sound lasts only a second.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/20.mp3"
+        },
+        {
+          "text": "The splash is tiny and bright.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/21.mp3"
+        },
+        {
+          "text": "I hear the splash and I grin.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/22.mp3"
+        },
+        {
+          "text": "One more splash follows mine.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/23.mp3"
+        },
+        {
+          "text": "My wish leaves with the coin.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/24.mp3"
+        },
+        {
+          "text": "The splash shows the coin is gone.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/25.mp3"
+        },
+        {
+          "text": "Coin, wish, and splash go together.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/26.mp3"
+        },
+        {
+          "text": "The fountain keeps many quiet wishes.",
+          "speaker": "jenny",
+          "audio": "audio/fountain/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "wish",
+      "number": 54,
+      "center": "wish",
+      "scene": "night",
+      "scene_label": "A quiet night",
+      "key": "dream",
+      "story_link": "That wish returns inside a dream. The dream comes close to midnight. Moonlight lies across my closed eyes.",
+      "center_word": {
+        "word": "wish",
+        "ipa": "/wɪʃ/",
+        "pos": "noun",
+        "gloss": "願望",
+        "definition": "A wish is a hope you hold quietly."
+      },
+      "words": [
+        {
+          "word": "dream",
+          "ipa": "/driːm/",
+          "pos": "noun",
+          "gloss": "夢",
+          "definition": "A dream is a story your mind plays while you sleep.",
+          "key": true
+        },
+        {
+          "word": "midnight",
+          "ipa": "/ˈmɪdnaɪt/",
+          "pos": "noun",
+          "gloss": "午夜",
+          "definition": "Midnight is twelve o'clock at night."
+        },
+        {
+          "word": "moonlight",
+          "ipa": "/ˈmuːnlaɪt/",
+          "pos": "noun",
+          "gloss": "月光",
+          "definition": "Moonlight is the pale light of the moon."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A wish is a hope you keep inside.",
+          "speaker": "jenny",
+          "audio": "audio/wish/01.mp3"
+        },
+        {
+          "text": "It can follow you into sleep.",
+          "speaker": "jenny",
+          "audio": "audio/wish/02.mp3"
+        },
+        {
+          "text": "This wish is still on my mind.",
+          "speaker": "jenny",
+          "audio": "audio/wish/03.mp3"
+        },
+        {
+          "text": "The house is dark and very still.",
+          "speaker": "jenny",
+          "audio": "audio/wish/04.mp3"
+        },
+        {
+          "text": "This story happens late at night.",
+          "speaker": "jenny",
+          "audio": "audio/wish/05.mp3"
+        },
+        {
+          "text": "That wish returns inside a dream.",
+          "speaker": "jenny",
+          "audio": "audio/wish/06.mp3"
+        },
+        {
+          "text": "The dream comes close to midnight.",
+          "speaker": "jenny",
+          "audio": "audio/wish/07.mp3"
+        },
+        {
+          "text": "Moonlight lies across my closed eyes.",
+          "speaker": "jenny",
+          "audio": "audio/wish/08.mp3"
+        },
+        {
+          "text": "A dream is a story during sleep.",
+          "speaker": "jenny",
+          "audio": "audio/wish/09.mp3"
+        },
+        {
+          "text": "You may lose it by morning.",
+          "speaker": "jenny",
+          "audio": "audio/wish/10.mp3"
+        },
+        {
+          "text": "My dream feels soft and strange.",
+          "speaker": "jenny",
+          "audio": "audio/wish/11.mp3"
+        },
+        {
+          "text": "I wake and the dream is thin.",
+          "speaker": "jenny",
+          "audio": "audio/wish/12.mp3"
+        },
+        {
+          "text": "I try to keep the dream.",
+          "speaker": "jenny",
+          "audio": "audio/wish/13.mp3"
+        },
+        {
+          "text": "Midnight is the middle of the night.",
+          "speaker": "jenny",
+          "audio": "audio/wish/14.mp3"
+        },
+        {
+          "text": "The street is empty at midnight.",
+          "speaker": "jenny",
+          "audio": "audio/wish/15.mp3"
+        },
+        {
+          "text": "I wake once around midnight.",
+          "speaker": "jenny",
+          "audio": "audio/wish/16.mp3"
+        },
+        {
+          "text": "Midnight is a quiet lonely hour.",
+          "speaker": "jenny",
+          "audio": "audio/wish/17.mp3"
+        },
+        {
+          "text": "The old wish feels near at midnight.",
+          "speaker": "jenny",
+          "audio": "audio/wish/18.mp3"
+        },
+        {
+          "text": "Moonlight is the pale light of the moon.",
+          "speaker": "jenny",
+          "audio": "audio/wish/19.mp3"
+        },
+        {
+          "text": "It is silver and very soft.",
+          "speaker": "jenny",
+          "audio": "audio/wish/20.mp3"
+        },
+        {
+          "text": "Moonlight covers the bedroom floor.",
+          "speaker": "jenny",
+          "audio": "audio/wish/21.mp3"
+        },
+        {
+          "text": "I see moonlight past the curtain.",
+          "speaker": "jenny",
+          "audio": "audio/wish/22.mp3"
+        },
+        {
+          "text": "Moonlight makes the dream feel near.",
+          "speaker": "jenny",
+          "audio": "audio/wish/23.mp3"
+        },
+        {
+          "text": "The dream arrives with the moonlight.",
+          "speaker": "jenny",
+          "audio": "audio/wish/24.mp3"
+        },
+        {
+          "text": "Midnight holds the wish and the dream.",
+          "speaker": "jenny",
+          "audio": "audio/wish/25.mp3"
+        },
+        {
+          "text": "Dream, midnight, and moonlight go together.",
+          "speaker": "jenny",
+          "audio": "audio/wish/26.mp3"
+        },
+        {
+          "text": "A small wish can live in a dream.",
+          "speaker": "jenny",
+          "audio": "audio/wish/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "dream",
+      "number": 55,
+      "center": "dream",
+      "scene": "night",
+      "scene_label": "A quiet night",
+      "key": "journal",
+      "story_link": "I write the dream in my journal. I note the feeling it left. One clear thought stays on the page.",
+      "center_word": {
+        "word": "dream",
+        "ipa": "/driːm/",
+        "pos": "noun",
+        "gloss": "夢",
+        "definition": "A dream is a story your mind plays while you sleep."
+      },
+      "words": [
+        {
+          "word": "journal",
+          "ipa": "/ˈdʒɜːrnəl/",
+          "pos": "noun",
+          "gloss": "日記",
+          "definition": "A journal is a book where you write your own words.",
+          "key": true
+        },
+        {
+          "word": "feeling",
+          "ipa": "/ˈfiːlɪŋ/",
+          "pos": "noun",
+          "gloss": "感覺",
+          "definition": "A feeling is something you sense inside, like joy or calm."
+        },
+        {
+          "word": "thought",
+          "ipa": "/θɔːt/",
+          "pos": "noun",
+          "gloss": "想法",
+          "definition": "A thought is an idea in your mind."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A dream is a story during sleep.",
+          "speaker": "jenny",
+          "audio": "audio/dream/01.mp3"
+        },
+        {
+          "text": "Some dreams fade very fast.",
+          "speaker": "jenny",
+          "audio": "audio/dream/02.mp3"
+        },
+        {
+          "text": "This dream stays after I wake.",
+          "speaker": "jenny",
+          "audio": "audio/dream/03.mp3"
+        },
+        {
+          "text": "A pen can save it for later.",
+          "speaker": "jenny",
+          "audio": "audio/dream/04.mp3"
+        },
+        {
+          "text": "This story is about keeping it.",
+          "speaker": "jenny",
+          "audio": "audio/dream/05.mp3"
+        },
+        {
+          "text": "I write the dream in my journal.",
+          "speaker": "jenny",
+          "audio": "audio/dream/06.mp3"
+        },
+        {
+          "text": "I note the feeling it left.",
+          "speaker": "jenny",
+          "audio": "audio/dream/07.mp3"
+        },
+        {
+          "text": "One clear thought stays on the page.",
+          "speaker": "jenny",
+          "audio": "audio/dream/08.mp3"
+        },
+        {
+          "text": "A journal is a book for your words.",
+          "speaker": "jenny",
+          "audio": "audio/dream/09.mp3"
+        },
+        {
+          "text": "You write in it for yourself.",
+          "speaker": "jenny",
+          "audio": "audio/dream/10.mp3"
+        },
+        {
+          "text": "My journal waits beside the bed.",
+          "speaker": "jenny",
+          "audio": "audio/dream/11.mp3"
+        },
+        {
+          "text": "I open the journal each morning.",
+          "speaker": "jenny",
+          "audio": "audio/dream/12.mp3"
+        },
+        {
+          "text": "A journal saves what you might forget.",
+          "speaker": "jenny",
+          "audio": "audio/dream/13.mp3"
+        },
+        {
+          "text": "A feeling is something you sense inside.",
+          "speaker": "jenny",
+          "audio": "audio/dream/14.mp3"
+        },
+        {
+          "text": "It may be joy or calm or worry.",
+          "speaker": "jenny",
+          "audio": "audio/dream/15.mp3"
+        },
+        {
+          "text": "The feeling after this dream is warm.",
+          "speaker": "jenny",
+          "audio": "audio/dream/16.mp3"
+        },
+        {
+          "text": "I name the feeling before I write.",
+          "speaker": "jenny",
+          "audio": "audio/dream/17.mp3"
+        },
+        {
+          "text": "A named feeling is easier to keep.",
+          "speaker": "jenny",
+          "audio": "audio/dream/18.mp3"
+        },
+        {
+          "text": "A thought is an idea in the mind.",
+          "speaker": "jenny",
+          "audio": "audio/dream/19.mp3"
+        },
+        {
+          "text": "It can be short and very clear.",
+          "speaker": "jenny",
+          "audio": "audio/dream/20.mp3"
+        },
+        {
+          "text": "One thought from the dream remains.",
+          "speaker": "jenny",
+          "audio": "audio/dream/21.mp3"
+        },
+        {
+          "text": "I write that thought in a line.",
+          "speaker": "jenny",
+          "audio": "audio/dream/22.mp3"
+        },
+        {
+          "text": "A new thought often follows the first.",
+          "speaker": "jenny",
+          "audio": "audio/dream/23.mp3"
+        },
+        {
+          "text": "The feeling and the thought fill the page.",
+          "speaker": "jenny",
+          "audio": "audio/dream/24.mp3"
+        },
+        {
+          "text": "I close the journal and breathe.",
+          "speaker": "jenny",
+          "audio": "audio/dream/25.mp3"
+        },
+        {
+          "text": "Journal, feeling, and thought go together.",
+          "speaker": "jenny",
+          "audio": "audio/dream/26.mp3"
+        },
+        {
+          "text": "The dream is safe in the book.",
+          "speaker": "jenny",
+          "audio": "audio/dream/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "journal",
+      "number": 56,
+      "center": "journal",
+      "scene": "write",
+      "scene_label": "A private notebook",
+      "key": "entry",
+      "story_link": "I begin a fresh entry today. The ink looks dark and smooth. My handwriting is calm this morning.",
+      "center_word": {
+        "word": "journal",
+        "ipa": "/ˈdʒɜːrnəl/",
+        "pos": "noun",
+        "gloss": "日記",
+        "definition": "A journal is a book where you write your own words."
+      },
+      "words": [
+        {
+          "word": "entry",
+          "ipa": "/ˈentri/",
+          "pos": "noun",
+          "gloss": "一則紀錄",
+          "definition": "An entry is one piece of writing in a journal.",
+          "key": true
+        },
+        {
+          "word": "ink",
+          "ipa": "/ɪŋk/",
+          "pos": "noun",
+          "gloss": "墨水",
+          "definition": "Ink is the colored liquid in a pen."
+        },
+        {
+          "word": "handwriting",
+          "ipa": "/ˈhændraɪtɪŋ/",
+          "pos": "noun",
+          "gloss": "筆跡",
+          "definition": "Handwriting is the way you form letters by hand."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A journal is a book for your words.",
+          "speaker": "jenny",
+          "audio": "audio/journal/01.mp3"
+        },
+        {
+          "text": "You come back to it day by day.",
+          "speaker": "jenny",
+          "audio": "audio/journal/02.mp3"
+        },
+        {
+          "text": "This journal has a plain blue cover.",
+          "speaker": "jenny",
+          "audio": "audio/journal/03.mp3"
+        },
+        {
+          "text": "Each page waits for an honest line.",
+          "speaker": "jenny",
+          "audio": "audio/journal/04.mp3"
+        },
+        {
+          "text": "This story is about one page.",
+          "speaker": "jenny",
+          "audio": "audio/journal/05.mp3"
+        },
+        {
+          "text": "I begin a fresh entry today.",
+          "speaker": "jenny",
+          "audio": "audio/journal/06.mp3"
+        },
+        {
+          "text": "The ink looks dark and smooth.",
+          "speaker": "jenny",
+          "audio": "audio/journal/07.mp3"
+        },
+        {
+          "text": "My handwriting is calm this morning.",
+          "speaker": "jenny",
+          "audio": "audio/journal/08.mp3"
+        },
+        {
+          "text": "An entry is one piece of writing.",
+          "speaker": "jenny",
+          "audio": "audio/journal/09.mp3"
+        },
+        {
+          "text": "It may be only a few lines.",
+          "speaker": "jenny",
+          "audio": "audio/journal/10.mp3"
+        },
+        {
+          "text": "This entry is short and true.",
+          "speaker": "jenny",
+          "audio": "audio/journal/11.mp3"
+        },
+        {
+          "text": "I start the entry with the morning.",
+          "speaker": "jenny",
+          "audio": "audio/journal/12.mp3"
+        },
+        {
+          "text": "A daily entry builds a long record.",
+          "speaker": "jenny",
+          "audio": "audio/journal/13.mp3"
+        },
+        {
+          "text": "Ink is the dark liquid in a pen.",
+          "speaker": "jenny",
+          "audio": "audio/journal/14.mp3"
+        },
+        {
+          "text": "It dries and stays on the paper.",
+          "speaker": "jenny",
+          "audio": "audio/journal/15.mp3"
+        },
+        {
+          "text": "My ink is a deep blue.",
+          "speaker": "jenny",
+          "audio": "audio/journal/16.mp3"
+        },
+        {
+          "text": "The ink moves without a blot.",
+          "speaker": "jenny",
+          "audio": "audio/journal/17.mp3"
+        },
+        {
+          "text": "I like the look of wet ink.",
+          "speaker": "jenny",
+          "audio": "audio/journal/18.mp3"
+        },
+        {
+          "text": "Handwriting is how your letters look.",
+          "speaker": "jenny",
+          "audio": "audio/journal/19.mp3"
+        },
+        {
+          "text": "It is personal, like a voice.",
+          "speaker": "jenny",
+          "audio": "audio/journal/20.mp3"
+        },
+        {
+          "text": "My handwriting leans a little.",
+          "speaker": "jenny",
+          "audio": "audio/journal/21.mp3"
+        },
+        {
+          "text": "Slow handwriting is easier to read.",
+          "speaker": "jenny",
+          "audio": "audio/journal/22.mp3"
+        },
+        {
+          "text": "I do not hurry my handwriting.",
+          "speaker": "jenny",
+          "audio": "audio/journal/23.mp3"
+        },
+        {
+          "text": "The entry and the ink belong together.",
+          "speaker": "jenny",
+          "audio": "audio/journal/24.mp3"
+        },
+        {
+          "text": "I end the entry and close the book.",
+          "speaker": "jenny",
+          "audio": "audio/journal/25.mp3"
+        },
+        {
+          "text": "Entry, ink, and handwriting go together.",
+          "speaker": "jenny",
+          "audio": "audio/journal/26.mp3"
+        },
+        {
+          "text": "The journal keeps another true page.",
+          "speaker": "jenny",
+          "audio": "audio/journal/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "number": 57,
+      "center": "entry",
+      "scene": "write",
+      "scene_label": "A private notebook",
+      "key": "detail",
+      "story_link": "I put the date above the entry. Then I add one true detail. This entry stays private for me.",
+      "center_word": {
+        "word": "entry",
+        "ipa": "/ˈentri/",
+        "pos": "noun",
+        "gloss": "一則紀錄",
+        "definition": "An entry is one piece of writing in a journal."
+      },
+      "words": [
+        {
+          "word": "date",
+          "ipa": "/deɪt/",
+          "pos": "noun",
+          "gloss": "日期",
+          "definition": "A date is the day, month, and year of something."
+        },
+        {
+          "word": "detail",
+          "ipa": "/ˈdiːteɪl/",
+          "pos": "noun",
+          "gloss": "細節",
+          "definition": "A detail is a small exact fact.",
+          "key": true
+        },
+        {
+          "word": "private",
+          "ipa": "/ˈpraɪvət/",
+          "pos": "adjective",
+          "gloss": "私人的",
+          "definition": "Private means it is for you alone."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "An entry is one piece of writing.",
+          "speaker": "jenny",
+          "audio": "audio/entry/01.mp3"
+        },
+        {
+          "text": "You choose what belongs on the page.",
+          "speaker": "jenny",
+          "audio": "audio/entry/02.mp3"
+        },
+        {
+          "text": "This entry comes from this morning.",
+          "speaker": "jenny",
+          "audio": "audio/entry/03.mp3"
+        },
+        {
+          "text": "The page can hold an honest line.",
+          "speaker": "jenny",
+          "audio": "audio/entry/04.mp3"
+        },
+        {
+          "text": "This story is about what you include.",
+          "speaker": "jenny",
+          "audio": "audio/entry/05.mp3"
+        },
+        {
+          "text": "I put the date above the entry.",
+          "speaker": "jenny",
+          "audio": "audio/entry/06.mp3"
+        },
+        {
+          "text": "Then I add one true detail.",
+          "speaker": "jenny",
+          "audio": "audio/entry/07.mp3"
+        },
+        {
+          "text": "This entry stays private for me.",
+          "speaker": "jenny",
+          "audio": "audio/entry/08.mp3"
+        },
+        {
+          "text": "A date tells the day of a thing.",
+          "speaker": "jenny",
+          "audio": "audio/entry/09.mp3"
+        },
+        {
+          "text": "It shows when something happened.",
+          "speaker": "jenny",
+          "audio": "audio/entry/10.mp3"
+        },
+        {
+          "text": "I write the date in the corner.",
+          "speaker": "jenny",
+          "audio": "audio/entry/11.mp3"
+        },
+        {
+          "text": "The date helps me find an old page.",
+          "speaker": "jenny",
+          "audio": "audio/entry/12.mp3"
+        },
+        {
+          "text": "Each entry should show its date.",
+          "speaker": "jenny",
+          "audio": "audio/entry/13.mp3"
+        },
+        {
+          "text": "A detail is one small exact fact.",
+          "speaker": "jenny",
+          "audio": "audio/entry/14.mp3"
+        },
+        {
+          "text": "It makes the picture more clear.",
+          "speaker": "jenny",
+          "audio": "audio/entry/15.mp3"
+        },
+        {
+          "text": "I keep one detail from the dream.",
+          "speaker": "jenny",
+          "audio": "audio/entry/16.mp3"
+        },
+        {
+          "text": "A useful detail is small and concrete.",
+          "speaker": "jenny",
+          "audio": "audio/entry/17.mp3"
+        },
+        {
+          "text": "I mark the detail I want to keep.",
+          "speaker": "jenny",
+          "audio": "audio/entry/18.mp3"
+        },
+        {
+          "text": "Private means it is only for you.",
+          "speaker": "jenny",
+          "audio": "audio/entry/19.mp3"
+        },
+        {
+          "text": "You never have to show the page.",
+          "speaker": "jenny",
+          "audio": "audio/entry/20.mp3"
+        },
+        {
+          "text": "I keep this entry fully private.",
+          "speaker": "jenny",
+          "audio": "audio/entry/21.mp3"
+        },
+        {
+          "text": "A private page can hold the truth.",
+          "speaker": "jenny",
+          "audio": "audio/entry/22.mp3"
+        },
+        {
+          "text": "Private writing helps you think.",
+          "speaker": "jenny",
+          "audio": "audio/entry/23.mp3"
+        },
+        {
+          "text": "The date sits over the detail.",
+          "speaker": "jenny",
+          "audio": "audio/entry/24.mp3"
+        },
+        {
+          "text": "I leave the private page closed.",
+          "speaker": "jenny",
+          "audio": "audio/entry/25.mp3"
+        },
+        {
+          "text": "Date, detail, and private go together.",
+          "speaker": "jenny",
+          "audio": "audio/entry/26.mp3"
+        },
+        {
+          "text": "A good entry carries one detail.",
+          "speaker": "jenny",
+          "audio": "audio/entry/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "number": 58,
+      "center": "detail",
+      "scene": "write",
+      "scene_label": "A private notebook",
+      "key": "curious",
+      "story_link": "I notice one small repeated detail. That detail forms a clear pattern. The pattern makes me curious.",
+      "center_word": {
+        "word": "detail",
+        "ipa": "/ˈdiːteɪl/",
+        "pos": "noun",
+        "gloss": "細節",
+        "definition": "A detail is a small exact fact."
+      },
+      "words": [
+        {
+          "word": "notice",
+          "ipa": "/ˈnoʊtɪs/",
+          "pos": "verb",
+          "gloss": "注意到",
+          "definition": "Notice means you become aware of something."
+        },
+        {
+          "word": "pattern",
+          "ipa": "/ˈpætərn/",
+          "pos": "noun",
+          "gloss": "規律",
+          "definition": "A pattern is something that repeats."
+        },
+        {
+          "word": "curious",
+          "ipa": "/ˈkjʊriəs/",
+          "pos": "adjective",
+          "gloss": "好奇的",
+          "definition": "Curious means you want to know more.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A detail is one small exact fact.",
+          "speaker": "jenny",
+          "audio": "audio/detail/01.mp3"
+        },
+        {
+          "text": "You find it when you look closely.",
+          "speaker": "jenny",
+          "audio": "audio/detail/02.mp3"
+        },
+        {
+          "text": "This detail seemed tiny at first.",
+          "speaker": "jenny",
+          "audio": "audio/detail/03.mp3"
+        },
+        {
+          "text": "Then it meets another small fact.",
+          "speaker": "jenny",
+          "audio": "audio/detail/04.mp3"
+        },
+        {
+          "text": "This story is about close looking.",
+          "speaker": "jenny",
+          "audio": "audio/detail/05.mp3"
+        },
+        {
+          "text": "I notice one small repeated detail.",
+          "speaker": "jenny",
+          "audio": "audio/detail/06.mp3"
+        },
+        {
+          "text": "That detail forms a clear pattern.",
+          "speaker": "jenny",
+          "audio": "audio/detail/07.mp3"
+        },
+        {
+          "text": "The pattern makes me curious.",
+          "speaker": "jenny",
+          "audio": "audio/detail/08.mp3"
+        },
+        {
+          "text": "Notice means you become aware of a thing.",
+          "speaker": "jenny",
+          "audio": "audio/detail/09.mp3"
+        },
+        {
+          "text": "Your eyes or your ears catch it.",
+          "speaker": "jenny",
+          "audio": "audio/detail/10.mp3"
+        },
+        {
+          "text": "I notice the same word again.",
+          "speaker": "jenny",
+          "audio": "audio/detail/11.mp3"
+        },
+        {
+          "text": "I notice it in the morning page.",
+          "speaker": "jenny",
+          "audio": "audio/detail/12.mp3"
+        },
+        {
+          "text": "When you notice more, you see more.",
+          "speaker": "jenny",
+          "audio": "audio/detail/13.mp3"
+        },
+        {
+          "text": "A pattern is a thing that repeats.",
+          "speaker": "jenny",
+          "audio": "audio/detail/14.mp3"
+        },
+        {
+          "text": "It might be a time or a word.",
+          "speaker": "jenny",
+          "audio": "audio/detail/15.mp3"
+        },
+        {
+          "text": "The pattern shows up three mornings.",
+          "speaker": "jenny",
+          "audio": "audio/detail/16.mp3"
+        },
+        {
+          "text": "I sketch the pattern in the margin.",
+          "speaker": "jenny",
+          "audio": "audio/detail/17.mp3"
+        },
+        {
+          "text": "A pattern can be a useful clue.",
+          "speaker": "jenny",
+          "audio": "audio/detail/18.mp3"
+        },
+        {
+          "text": "Curious means you want to know more.",
+          "speaker": "jenny",
+          "audio": "audio/detail/19.mp3"
+        },
+        {
+          "text": "You ask and you keep on looking.",
+          "speaker": "jenny",
+          "audio": "audio/detail/20.mp3"
+        },
+        {
+          "text": "I feel curious about this pattern.",
+          "speaker": "jenny",
+          "audio": "audio/detail/21.mp3"
+        },
+        {
+          "text": "A curious mind likes a small puzzle.",
+          "speaker": "jenny",
+          "audio": "audio/detail/22.mp3"
+        },
+        {
+          "text": "I stay curious and I do not guess.",
+          "speaker": "jenny",
+          "audio": "audio/detail/23.mp3"
+        },
+        {
+          "text": "I notice the pattern one more time.",
+          "speaker": "jenny",
+          "audio": "audio/detail/24.mp3"
+        },
+        {
+          "text": "Staying curious keeps the search alive.",
+          "speaker": "jenny",
+          "audio": "audio/detail/25.mp3"
+        },
+        {
+          "text": "Notice, pattern, and curious go together.",
+          "speaker": "jenny",
+          "audio": "audio/detail/26.mp3"
+        },
+        {
+          "text": "One detail can leave you curious.",
+          "speaker": "jenny",
+          "audio": "audio/detail/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "curious",
+      "number": 59,
+      "center": "curious",
+      "scene": "write",
+      "scene_label": "A private notebook",
+      "key": "wonder",
+      "story_link": "I discover a link I cannot ignore. I explore that link with care. A quiet wonder rises in me.",
+      "center_word": {
+        "word": "curious",
+        "ipa": "/ˈkjʊriəs/",
+        "pos": "adjective",
+        "gloss": "好奇的",
+        "definition": "Curious means you want to know more."
+      },
+      "words": [
+        {
+          "word": "discover",
+          "ipa": "/dɪˈskʌvər/",
+          "pos": "verb",
+          "gloss": "發現",
+          "definition": "Discover means you find something new."
+        },
+        {
+          "word": "explore",
+          "ipa": "/ɪkˈsplɔːr/",
+          "pos": "verb",
+          "gloss": "探索",
+          "definition": "Explore means you look around with care."
+        },
+        {
+          "word": "wonder",
+          "ipa": "/ˈwʌndər/",
+          "pos": "noun",
+          "gloss": "驚奇",
+          "definition": "Wonder is a feeling of amazed interest.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Curious means you want to know more.",
+          "speaker": "jenny",
+          "audio": "audio/curious/01.mp3"
+        },
+        {
+          "text": "You do not stop at the first look.",
+          "speaker": "jenny",
+          "audio": "audio/curious/02.mp3"
+        },
+        {
+          "text": "A curious person keeps on asking.",
+          "speaker": "jenny",
+          "audio": "audio/curious/03.mp3"
+        },
+        {
+          "text": "The notebook is full of small notes.",
+          "speaker": "jenny",
+          "audio": "audio/curious/04.mp3"
+        },
+        {
+          "text": "This story is the step after looking.",
+          "speaker": "jenny",
+          "audio": "audio/curious/05.mp3"
+        },
+        {
+          "text": "I discover a link I cannot ignore.",
+          "speaker": "jenny",
+          "audio": "audio/curious/06.mp3"
+        },
+        {
+          "text": "I explore that link with care.",
+          "speaker": "jenny",
+          "audio": "audio/curious/07.mp3"
+        },
+        {
+          "text": "A quiet wonder rises in me.",
+          "speaker": "jenny",
+          "audio": "audio/curious/08.mp3"
+        },
+        {
+          "text": "Discover means you find something new.",
+          "speaker": "jenny",
+          "audio": "audio/curious/09.mp3"
+        },
+        {
+          "text": "It may have been there all along.",
+          "speaker": "jenny",
+          "audio": "audio/curious/10.mp3"
+        },
+        {
+          "text": "I discover a link between two notes.",
+          "speaker": "jenny",
+          "audio": "audio/curious/11.mp3"
+        },
+        {
+          "text": "You discover more with open eyes.",
+          "speaker": "jenny",
+          "audio": "audio/curious/12.mp3"
+        },
+        {
+          "text": "I discover more when I slow down.",
+          "speaker": "jenny",
+          "audio": "audio/curious/13.mp3"
+        },
+        {
+          "text": "Explore means you look with real care.",
+          "speaker": "jenny",
+          "audio": "audio/curious/14.mp3"
+        },
+        {
+          "text": "You try more than one idea.",
+          "speaker": "jenny",
+          "audio": "audio/curious/15.mp3"
+        },
+        {
+          "text": "I explore the link on a fresh page.",
+          "speaker": "jenny",
+          "audio": "audio/curious/16.mp3"
+        },
+        {
+          "text": "I explore it in the afternoon.",
+          "speaker": "jenny",
+          "audio": "audio/curious/17.mp3"
+        },
+        {
+          "text": "To explore is to stay curious.",
+          "speaker": "jenny",
+          "audio": "audio/curious/18.mp3"
+        },
+        {
+          "text": "Wonder is a feeling of amazed interest.",
+          "speaker": "jenny",
+          "audio": "audio/curious/19.mp3"
+        },
+        {
+          "text": "It is wider than a quick surprise.",
+          "speaker": "jenny",
+          "audio": "audio/curious/20.mp3"
+        },
+        {
+          "text": "Wonder stays with me for a while.",
+          "speaker": "jenny",
+          "audio": "audio/curious/21.mp3"
+        },
+        {
+          "text": "I write the word wonder in the margin.",
+          "speaker": "jenny",
+          "audio": "audio/curious/22.mp3"
+        },
+        {
+          "text": "Wonder makes the next page feel open.",
+          "speaker": "jenny",
+          "audio": "audio/curious/23.mp3"
+        },
+        {
+          "text": "I discover and then I explore.",
+          "speaker": "jenny",
+          "audio": "audio/curious/24.mp3"
+        },
+        {
+          "text": "Curious people often meet this wonder.",
+          "speaker": "jenny",
+          "audio": "audio/curious/25.mp3"
+        },
+        {
+          "text": "Discover, explore, and wonder go together.",
+          "speaker": "jenny",
+          "audio": "audio/curious/26.mp3"
+        },
+        {
+          "text": "Stay curious and wonder can find you.",
+          "speaker": "jenny",
+          "audio": "audio/curious/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "wonder",
+      "number": 60,
+      "center": "wonder",
+      "scene": "future",
+      "scene_label": "Looking ahead",
+      "key": null,
+      "story_link": "Wonder leaves a gentle mystery. Imagination gives the mystery a shape. Both of them point toward the future.",
+      "center_word": {
+        "word": "wonder",
+        "ipa": "/ˈwʌndər/",
+        "pos": "noun",
+        "gloss": "驚奇",
+        "definition": "Wonder is a feeling of amazed interest."
+      },
+      "words": [
+        {
+          "word": "mystery",
+          "ipa": "/ˈmɪstəri/",
+          "pos": "noun",
+          "gloss": "謎",
+          "definition": "A mystery is something that is not yet explained."
+        },
+        {
+          "word": "imagination",
+          "ipa": "/ɪˌmædʒɪˈneɪʃən/",
+          "pos": "noun",
+          "gloss": "想像力",
+          "definition": "Imagination is the power to picture what is not in front of you."
+        },
+        {
+          "word": "future",
+          "ipa": "/ˈfjuːtʃər/",
+          "pos": "noun",
+          "gloss": "未來",
+          "definition": "The future is the time that is still ahead."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Wonder is a feeling of amazed interest.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/01.mp3"
+        },
+        {
+          "text": "It asks you to look a little further.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/02.mp3"
+        },
+        {
+          "text": "This wonder is quiet, not loud.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/03.mp3"
+        },
+        {
+          "text": "You do not need every answer now.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/04.mp3"
+        },
+        {
+          "text": "This story looks a little ahead.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/05.mp3"
+        },
+        {
+          "text": "Wonder leaves a gentle mystery.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/06.mp3"
+        },
+        {
+          "text": "Imagination gives the mystery a shape.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/07.mp3"
+        },
+        {
+          "text": "Both of them point toward the future.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/08.mp3"
+        },
+        {
+          "text": "A mystery is a thing not yet clear.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/09.mp3"
+        },
+        {
+          "text": "It invites you to keep thinking.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/10.mp3"
+        },
+        {
+          "text": "This mystery feels small and friendly.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/11.mp3"
+        },
+        {
+          "text": "I am not afraid of the mystery.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/12.mp3"
+        },
+        {
+          "text": "A mystery can be a kind gift.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/13.mp3"
+        },
+        {
+          "text": "Imagination lets you picture what is next.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/14.mp3"
+        },
+        {
+          "text": "You can see what is not here yet.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/15.mp3"
+        },
+        {
+          "text": "My imagination sketches the next step.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/16.mp3"
+        },
+        {
+          "text": "I give my imagination a little room.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/17.mp3"
+        },
+        {
+          "text": "Imagination can turn a mystery into a path.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/18.mp3"
+        },
+        {
+          "text": "The future is the time still ahead.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/19.mp3"
+        },
+        {
+          "text": "No one can see all of it.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/20.mp3"
+        },
+        {
+          "text": "The future feels open from here.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/21.mp3"
+        },
+        {
+          "text": "I meet the future with a calm mind.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/22.mp3"
+        },
+        {
+          "text": "Wonder walks with me toward the future.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/23.mp3"
+        },
+        {
+          "text": "The mystery belongs to the future.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/24.mp3"
+        },
+        {
+          "text": "I trust imagination with that mystery.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/25.mp3"
+        },
+        {
+          "text": "Mystery, imagination, and future go together.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/26.mp3"
+        },
+        {
+          "text": "Wonder is a good place to pause.",
+          "speaker": "jenny",
+          "audio": "audio/wonder/27.mp3"
         }
       ]
     }
