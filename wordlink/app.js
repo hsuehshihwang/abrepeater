@@ -695,7 +695,7 @@ async function init() {
   loadSettings();
   var response;
   try {
-    response = await fetch("data/units.json?v=5");
+    response = await fetch("data/units.json?v=6");
   } catch (e) {
     showError("Could not load data/units.json.");
     return;

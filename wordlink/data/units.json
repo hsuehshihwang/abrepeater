@@ -5,8 +5,8 @@
     "word_level": "B1",
     "english_level": "A1",
     "course": "chain",
-    "units": 60,
-    "note": "One chain of 60 units. Exactly one child, the key, is the next unit's center. The last unit has no key."
+    "units": 80,
+    "note": "One chain of 80 units. Exactly one child, the key, is the next unit's center. The last unit has no key."
   },
   "units": [
     {
@@ -10492,7 +10492,7 @@
       "center": "wonder",
       "scene": "future",
       "scene_label": "Looking ahead",
-      "key": null,
+      "key": "future",
       "story_link": "Wonder leaves a gentle mystery. Imagination gives the mystery a shape. Both of them point toward the future.",
       "center_word": {
         "word": "wonder",
@@ -10507,21 +10507,24 @@
           "ipa": "/ˈmɪstəri/",
           "pos": "noun",
           "gloss": "謎",
-          "definition": "A mystery is something that is not yet explained."
+          "definition": "A mystery is something that is not yet explained.",
+          "key": false
         },
         {
           "word": "imagination",
           "ipa": "/ɪˌmædʒɪˈneɪʃən/",
           "pos": "noun",
           "gloss": "想像力",
-          "definition": "Imagination is the power to picture what is not in front of you."
+          "definition": "Imagination is the power to picture what is not in front of you.",
+          "key": false
         },
         {
           "word": "future",
           "ipa": "/ˈfjuːtʃər/",
           "pos": "noun",
           "gloss": "未來",
-          "definition": "The future is the time that is still ahead."
+          "definition": "The future is the time that is still ahead.",
+          "key": true
         }
       ],
       "sentences": [
@@ -10659,6 +10662,3545 @@
           "text": "Wonder is a good place to pause.",
           "speaker": "jenny",
           "audio": "audio/wonder/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "number": 61,
+      "center": "future",
+      "scene": "path",
+      "scene_label": "A possible path",
+      "key": "opportunity",
+      "story_link": "A career can shape your future. An opportunity makes that future real. Then you face one clear decision.",
+      "center_word": {
+        "word": "future",
+        "ipa": "/ˈfjuːtʃər/",
+        "pos": "noun",
+        "gloss": "未來",
+        "definition": "The future is the time that is still ahead."
+      },
+      "words": [
+        {
+          "word": "career",
+          "ipa": "/kəˈrɪr/",
+          "pos": "noun",
+          "gloss": "職業生涯",
+          "definition": "A career is the work you do across many years."
+        },
+        {
+          "word": "opportunity",
+          "ipa": "/ˌɑːpərˈtuːnəti/",
+          "pos": "noun",
+          "gloss": "機會",
+          "definition": "An opportunity is a good chance to do something.",
+          "key": true
+        },
+        {
+          "word": "decision",
+          "ipa": "/dɪˈsɪʒən/",
+          "pos": "noun",
+          "gloss": "決定",
+          "definition": "A decision is the choice you make after you think."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "The future is the time still ahead.",
+          "speaker": "jenny",
+          "audio": "audio/future/01.mp3"
+        },
+        {
+          "text": "You cannot see all of it yet.",
+          "speaker": "jenny",
+          "audio": "audio/future/02.mp3"
+        },
+        {
+          "text": "A future becomes real when you choose.",
+          "speaker": "jenny",
+          "audio": "audio/future/03.mp3"
+        },
+        {
+          "text": "You can walk toward it one step.",
+          "speaker": "jenny",
+          "audio": "audio/future/04.mp3"
+        },
+        {
+          "text": "This story is about that first choice.",
+          "speaker": "jenny",
+          "audio": "audio/future/05.mp3"
+        },
+        {
+          "text": "A career can shape your future.",
+          "speaker": "jenny",
+          "audio": "audio/future/06.mp3"
+        },
+        {
+          "text": "An opportunity makes that future real.",
+          "speaker": "jenny",
+          "audio": "audio/future/07.mp3"
+        },
+        {
+          "text": "Then you face one clear decision.",
+          "speaker": "jenny",
+          "audio": "audio/future/08.mp3"
+        },
+        {
+          "text": "A career is work across many years.",
+          "speaker": "jenny",
+          "audio": "audio/future/09.mp3"
+        },
+        {
+          "text": "It is more than one single job.",
+          "speaker": "jenny",
+          "audio": "audio/future/10.mp3"
+        },
+        {
+          "text": "I want a career that fits me.",
+          "speaker": "jenny",
+          "audio": "audio/future/11.mp3"
+        },
+        {
+          "text": "A good career needs time and care.",
+          "speaker": "jenny",
+          "audio": "audio/future/12.mp3"
+        },
+        {
+          "text": "Your career can change as you grow.",
+          "speaker": "jenny",
+          "audio": "audio/future/13.mp3"
+        },
+        {
+          "text": "An opportunity is a good chance.",
+          "speaker": "jenny",
+          "audio": "audio/future/14.mp3"
+        },
+        {
+          "text": "It may not stay open for long.",
+          "speaker": "jenny",
+          "audio": "audio/future/15.mp3"
+        },
+        {
+          "text": "This opportunity matches my skills.",
+          "speaker": "jenny",
+          "audio": "audio/future/16.mp3"
+        },
+        {
+          "text": "I notice the opportunity and I pause.",
+          "speaker": "jenny",
+          "audio": "audio/future/17.mp3"
+        },
+        {
+          "text": "A real opportunity asks for a decision.",
+          "speaker": "jenny",
+          "audio": "audio/future/18.mp3"
+        },
+        {
+          "text": "A decision is the choice you make.",
+          "speaker": "jenny",
+          "audio": "audio/future/19.mp3"
+        },
+        {
+          "text": "You think, and then you pick one path.",
+          "speaker": "jenny",
+          "audio": "audio/future/20.mp3"
+        },
+        {
+          "text": "This decision is about my work.",
+          "speaker": "jenny",
+          "audio": "audio/future/21.mp3"
+        },
+        {
+          "text": "I write the decision so it stays clear.",
+          "speaker": "jenny",
+          "audio": "audio/future/22.mp3"
+        },
+        {
+          "text": "A calm decision is better than a rush.",
+          "speaker": "jenny",
+          "audio": "audio/future/23.mp3"
+        },
+        {
+          "text": "The career, the opportunity, and the decision meet.",
+          "speaker": "jenny",
+          "audio": "audio/future/24.mp3"
+        },
+        {
+          "text": "I hold the decision for one night.",
+          "speaker": "jenny",
+          "audio": "audio/future/25.mp3"
+        },
+        {
+          "text": "Career, opportunity, and decision go together.",
+          "speaker": "jenny",
+          "audio": "audio/future/26.mp3"
+        },
+        {
+          "text": "That is how a future starts to move.",
+          "speaker": "jenny",
+          "audio": "audio/future/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "opportunity",
+      "number": 62,
+      "center": "opportunity",
+      "scene": "job",
+      "scene_label": "The interview",
+      "key": "interview",
+      "story_link": "I send my resume for the opportunity. The interview is set for Thursday. I want to leave a clear impression.",
+      "center_word": {
+        "word": "opportunity",
+        "ipa": "/ˌɑːpərˈtuːnəti/",
+        "pos": "noun",
+        "gloss": "機會",
+        "definition": "An opportunity is a good chance to do something."
+      },
+      "words": [
+        {
+          "word": "resume",
+          "ipa": "/ˈrezəmeɪ/",
+          "pos": "noun",
+          "gloss": "履歷",
+          "definition": "A resume is a short page about your work and study."
+        },
+        {
+          "word": "interview",
+          "ipa": "/ˈɪntərvjuː/",
+          "pos": "noun",
+          "gloss": "面試",
+          "definition": "An interview is a meeting where people ask you about a job.",
+          "key": true
+        },
+        {
+          "word": "impression",
+          "ipa": "/ɪmˈpreʃən/",
+          "pos": "noun",
+          "gloss": "印象",
+          "definition": "An impression is the feeling you leave with another person."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "An opportunity is a good chance.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/01.mp3"
+        },
+        {
+          "text": "You prepare before you walk through the door.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/02.mp3"
+        },
+        {
+          "text": "This opportunity is for a new job.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/03.mp3"
+        },
+        {
+          "text": "You bring proof of what you can do.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/04.mp3"
+        },
+        {
+          "text": "This story is the day you are asked.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/05.mp3"
+        },
+        {
+          "text": "I send my resume for the opportunity.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/06.mp3"
+        },
+        {
+          "text": "The interview is set for Thursday.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/07.mp3"
+        },
+        {
+          "text": "I want to leave a clear impression.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/08.mp3"
+        },
+        {
+          "text": "A resume is a page about your work.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/09.mp3"
+        },
+        {
+          "text": "It is short, clean, and easy to read.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/10.mp3"
+        },
+        {
+          "text": "My resume lists my study and jobs.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/11.mp3"
+        },
+        {
+          "text": "I check the resume for small mistakes.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/12.mp3"
+        },
+        {
+          "text": "A neat resume opens the first door.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/13.mp3"
+        },
+        {
+          "text": "An interview is a meeting about a job.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/14.mp3"
+        },
+        {
+          "text": "People ask questions and you answer them.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/15.mp3"
+        },
+        {
+          "text": "My interview starts at ten in the morning.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/16.mp3"
+        },
+        {
+          "text": "I arrive early for the interview.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/17.mp3"
+        },
+        {
+          "text": "A calm interview feels like a real talk.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/18.mp3"
+        },
+        {
+          "text": "An impression is the feeling you leave.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/19.mp3"
+        },
+        {
+          "text": "It forms in the first few minutes.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/20.mp3"
+        },
+        {
+          "text": "I hope my impression is steady and kind.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/21.mp3"
+        },
+        {
+          "text": "A smile can help the impression.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/22.mp3"
+        },
+        {
+          "text": "Your words and your clothes shape the impression.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/23.mp3"
+        },
+        {
+          "text": "The resume leads to the interview.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/24.mp3"
+        },
+        {
+          "text": "The interview builds the impression.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/25.mp3"
+        },
+        {
+          "text": "Resume, interview, and impression go together.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/26.mp3"
+        },
+        {
+          "text": "I am ready for this opportunity.",
+          "speaker": "jenny",
+          "audio": "audio/opportunity/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "interview",
+      "number": 63,
+      "center": "interview",
+      "scene": "job",
+      "scene_label": "The interview",
+      "key": "hire",
+      "story_link": "I am one candidate in the interview. I give a clear answer to each question. I hope they hire me after this.",
+      "center_word": {
+        "word": "interview",
+        "ipa": "/ˈɪntərvjuː/",
+        "pos": "noun",
+        "gloss": "面試",
+        "definition": "An interview is a meeting where people ask you about a job."
+      },
+      "words": [
+        {
+          "word": "candidate",
+          "ipa": "/ˈkændɪdət/",
+          "pos": "noun",
+          "gloss": "應徵者",
+          "definition": "A candidate is a person who hopes to be chosen for a job."
+        },
+        {
+          "word": "answer",
+          "ipa": "/ˈænsər/",
+          "pos": "noun",
+          "gloss": "回答",
+          "definition": "An answer is what you say when someone asks you something."
+        },
+        {
+          "word": "hire",
+          "ipa": "/haɪər/",
+          "pos": "verb",
+          "gloss": "雇用",
+          "definition": "Hire means a company gives you a job.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "An interview is a meeting about a job.",
+          "speaker": "jenny",
+          "audio": "audio/interview/01.mp3"
+        },
+        {
+          "text": "You sit, you listen, and you speak.",
+          "speaker": "jenny",
+          "audio": "audio/interview/02.mp3"
+        },
+        {
+          "text": "This interview is in a small room.",
+          "speaker": "jenny",
+          "audio": "audio/interview/03.mp3"
+        },
+        {
+          "text": "You have prepared your best examples.",
+          "speaker": "jenny",
+          "audio": "audio/interview/04.mp3"
+        },
+        {
+          "text": "This story is those few minutes.",
+          "speaker": "jenny",
+          "audio": "audio/interview/05.mp3"
+        },
+        {
+          "text": "I am one candidate in the interview.",
+          "speaker": "jenny",
+          "audio": "audio/interview/06.mp3"
+        },
+        {
+          "text": "I give a clear answer to each question.",
+          "speaker": "jenny",
+          "audio": "audio/interview/07.mp3"
+        },
+        {
+          "text": "I hope they hire me after this.",
+          "speaker": "jenny",
+          "audio": "audio/interview/08.mp3"
+        },
+        {
+          "text": "A candidate hopes to be chosen.",
+          "speaker": "jenny",
+          "audio": "audio/interview/09.mp3"
+        },
+        {
+          "text": "Several people may want the same job.",
+          "speaker": "jenny",
+          "audio": "audio/interview/10.mp3"
+        },
+        {
+          "text": "I am a nervous but ready candidate.",
+          "speaker": "jenny",
+          "audio": "audio/interview/11.mp3"
+        },
+        {
+          "text": "Each candidate gets the same questions.",
+          "speaker": "jenny",
+          "audio": "audio/interview/12.mp3"
+        },
+        {
+          "text": "A strong candidate listens before speaking.",
+          "speaker": "jenny",
+          "audio": "audio/interview/13.mp3"
+        },
+        {
+          "text": "An answer is what you say back.",
+          "speaker": "jenny",
+          "audio": "audio/interview/14.mp3"
+        },
+        {
+          "text": "It should be short and true.",
+          "speaker": "jenny",
+          "audio": "audio/interview/15.mp3"
+        },
+        {
+          "text": "My answer uses a real example.",
+          "speaker": "jenny",
+          "audio": "audio/interview/16.mp3"
+        },
+        {
+          "text": "I pause, then I give the answer.",
+          "speaker": "jenny",
+          "audio": "audio/interview/17.mp3"
+        },
+        {
+          "text": "An honest answer beats a fancy one.",
+          "speaker": "jenny",
+          "audio": "audio/interview/18.mp3"
+        },
+        {
+          "text": "Hire means a company gives you the job.",
+          "speaker": "jenny",
+          "audio": "audio/interview/19.mp3"
+        },
+        {
+          "text": "They choose one person from the group.",
+          "speaker": "jenny",
+          "audio": "audio/interview/20.mp3"
+        },
+        {
+          "text": "Maybe they will hire me soon.",
+          "speaker": "jenny",
+          "audio": "audio/interview/21.mp3"
+        },
+        {
+          "text": "They hire people who can learn.",
+          "speaker": "jenny",
+          "audio": "audio/interview/22.mp3"
+        },
+        {
+          "text": "To hire someone is a big step.",
+          "speaker": "jenny",
+          "audio": "audio/interview/23.mp3"
+        },
+        {
+          "text": "The candidate gives one more answer.",
+          "speaker": "jenny",
+          "audio": "audio/interview/24.mp3"
+        },
+        {
+          "text": "Then they decide whether to hire.",
+          "speaker": "jenny",
+          "audio": "audio/interview/25.mp3"
+        },
+        {
+          "text": "Candidate, answer, and hire go together.",
+          "speaker": "jenny",
+          "audio": "audio/interview/26.mp3"
+        },
+        {
+          "text": "The interview ends with a handshake.",
+          "speaker": "jenny",
+          "audio": "audio/interview/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "hire",
+      "number": 64,
+      "center": "hire",
+      "scene": "homebase",
+      "scene_label": "A place to live",
+      "key": "commute",
+      "story_link": "If they hire me, my commute changes. I must also pay a higher rent. I meet the landlord this weekend.",
+      "center_word": {
+        "word": "hire",
+        "ipa": "/haɪər/",
+        "pos": "verb",
+        "gloss": "雇用",
+        "definition": "Hire means a company gives you a job."
+      },
+      "words": [
+        {
+          "word": "commute",
+          "ipa": "/kəˈmjuːt/",
+          "pos": "noun",
+          "gloss": "通勤",
+          "definition": "A commute is the regular trip between home and work.",
+          "key": true
+        },
+        {
+          "word": "rent",
+          "ipa": "/rent/",
+          "pos": "noun",
+          "gloss": "租金",
+          "definition": "Rent is the money you pay to live in a place."
+        },
+        {
+          "word": "landlord",
+          "ipa": "/ˈlændlɔːrd/",
+          "pos": "noun",
+          "gloss": "房東",
+          "definition": "A landlord is the person who owns the home you rent."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Hire means a company gives you a job.",
+          "speaker": "jenny",
+          "audio": "audio/hire/01.mp3"
+        },
+        {
+          "text": "A new job can change where you live.",
+          "speaker": "jenny",
+          "audio": "audio/hire/02.mp3"
+        },
+        {
+          "text": "If they hire you, you plan the days.",
+          "speaker": "jenny",
+          "audio": "audio/hire/03.mp3"
+        },
+        {
+          "text": "You think about the trip and the home.",
+          "speaker": "jenny",
+          "audio": "audio/hire/04.mp3"
+        },
+        {
+          "text": "This story is that practical plan.",
+          "speaker": "jenny",
+          "audio": "audio/hire/05.mp3"
+        },
+        {
+          "text": "If they hire me, my commute changes.",
+          "speaker": "jenny",
+          "audio": "audio/hire/06.mp3"
+        },
+        {
+          "text": "I must also pay a higher rent.",
+          "speaker": "jenny",
+          "audio": "audio/hire/07.mp3"
+        },
+        {
+          "text": "I meet the landlord this weekend.",
+          "speaker": "jenny",
+          "audio": "audio/hire/08.mp3"
+        },
+        {
+          "text": "A commute runs from home to work.",
+          "speaker": "jenny",
+          "audio": "audio/hire/09.mp3"
+        },
+        {
+          "text": "You do it most mornings and evenings.",
+          "speaker": "jenny",
+          "audio": "audio/hire/10.mp3"
+        },
+        {
+          "text": "My new commute would take forty minutes.",
+          "speaker": "jenny",
+          "audio": "audio/hire/11.mp3"
+        },
+        {
+          "text": "A long commute can make you tired.",
+          "speaker": "jenny",
+          "audio": "audio/hire/12.mp3"
+        },
+        {
+          "text": "I want a commute I can bear.",
+          "speaker": "jenny",
+          "audio": "audio/hire/13.mp3"
+        },
+        {
+          "text": "Rent is money you pay to live somewhere.",
+          "speaker": "jenny",
+          "audio": "audio/hire/14.mp3"
+        },
+        {
+          "text": "You usually pay it every month.",
+          "speaker": "jenny",
+          "audio": "audio/hire/15.mp3"
+        },
+        {
+          "text": "The rent includes water but not power.",
+          "speaker": "jenny",
+          "audio": "audio/hire/16.mp3"
+        },
+        {
+          "text": "I compare the rent with my pay.",
+          "speaker": "jenny",
+          "audio": "audio/hire/17.mp3"
+        },
+        {
+          "text": "Fair rent matters as much as the job.",
+          "speaker": "jenny",
+          "audio": "audio/hire/18.mp3"
+        },
+        {
+          "text": "A landlord owns the home you rent.",
+          "speaker": "jenny",
+          "audio": "audio/hire/19.mp3"
+        },
+        {
+          "text": "You ask this person about the rules.",
+          "speaker": "jenny",
+          "audio": "audio/hire/20.mp3"
+        },
+        {
+          "text": "The landlord shows me the rooms.",
+          "speaker": "jenny",
+          "audio": "audio/hire/21.mp3"
+        },
+        {
+          "text": "I ask the landlord about repairs.",
+          "speaker": "jenny",
+          "audio": "audio/hire/22.mp3"
+        },
+        {
+          "text": "A kind landlord makes a house easier.",
+          "speaker": "jenny",
+          "audio": "audio/hire/23.mp3"
+        },
+        {
+          "text": "The rent and the commute must both fit.",
+          "speaker": "jenny",
+          "audio": "audio/hire/24.mp3"
+        },
+        {
+          "text": "The landlord answers my questions.",
+          "speaker": "jenny",
+          "audio": "audio/hire/25.mp3"
+        },
+        {
+          "text": "Commute, rent, and landlord go together.",
+          "speaker": "jenny",
+          "audio": "audio/hire/26.mp3"
+        },
+        {
+          "text": "They hire me, and this plan begins.",
+          "speaker": "jenny",
+          "audio": "audio/hire/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "commute",
+      "number": 65,
+      "center": "commute",
+      "scene": "transit",
+      "scene_label": "The daily ride",
+      "key": "subway",
+      "story_link": "My commute starts on the subway. I wait on a crowded platform. Every passenger watches the tunnel.",
+      "center_word": {
+        "word": "commute",
+        "ipa": "/kəˈmjuːt/",
+        "pos": "noun",
+        "gloss": "通勤",
+        "definition": "A commute is the regular trip between home and work."
+      },
+      "words": [
+        {
+          "word": "subway",
+          "ipa": "/ˈsʌbweɪ/",
+          "pos": "noun",
+          "gloss": "地鐵",
+          "definition": "A subway is a train that runs under a city.",
+          "key": true
+        },
+        {
+          "word": "platform",
+          "ipa": "/ˈplætfɔːrm/",
+          "pos": "noun",
+          "gloss": "月台",
+          "definition": "A platform is the place where you wait for a train."
+        },
+        {
+          "word": "passenger",
+          "ipa": "/ˈpæsɪndʒər/",
+          "pos": "noun",
+          "gloss": "乘客",
+          "definition": "A passenger is a person riding in a train, bus, or car."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A commute links home and work.",
+          "speaker": "jenny",
+          "audio": "audio/commute/01.mp3"
+        },
+        {
+          "text": "You learn its rhythm after a few days.",
+          "speaker": "jenny",
+          "audio": "audio/commute/02.mp3"
+        },
+        {
+          "text": "This commute is mostly underground.",
+          "speaker": "jenny",
+          "audio": "audio/commute/03.mp3"
+        },
+        {
+          "text": "You leave home at the same time.",
+          "speaker": "jenny",
+          "audio": "audio/commute/04.mp3"
+        },
+        {
+          "text": "This story is one ordinary morning.",
+          "speaker": "jenny",
+          "audio": "audio/commute/05.mp3"
+        },
+        {
+          "text": "My commute starts on the subway.",
+          "speaker": "jenny",
+          "audio": "audio/commute/06.mp3"
+        },
+        {
+          "text": "I wait on a crowded platform.",
+          "speaker": "jenny",
+          "audio": "audio/commute/07.mp3"
+        },
+        {
+          "text": "Every passenger watches the tunnel.",
+          "speaker": "jenny",
+          "audio": "audio/commute/08.mp3"
+        },
+        {
+          "text": "A subway is a train under the city.",
+          "speaker": "jenny",
+          "audio": "audio/commute/09.mp3"
+        },
+        {
+          "text": "It is fast when the streets are full.",
+          "speaker": "jenny",
+          "audio": "audio/commute/10.mp3"
+        },
+        {
+          "text": "The subway arrives every few minutes.",
+          "speaker": "jenny",
+          "audio": "audio/commute/11.mp3"
+        },
+        {
+          "text": "I take the subway five days a week.",
+          "speaker": "jenny",
+          "audio": "audio/commute/12.mp3"
+        },
+        {
+          "text": "A clean subway makes the commute easier.",
+          "speaker": "jenny",
+          "audio": "audio/commute/13.mp3"
+        },
+        {
+          "text": "A platform is where you wait.",
+          "speaker": "jenny",
+          "audio": "audio/commute/14.mp3"
+        },
+        {
+          "text": "You stand back from the edge.",
+          "speaker": "jenny",
+          "audio": "audio/commute/15.mp3"
+        },
+        {
+          "text": "The platform is bright and noisy.",
+          "speaker": "jenny",
+          "audio": "audio/commute/16.mp3"
+        },
+        {
+          "text": "I know my spot on the platform.",
+          "speaker": "jenny",
+          "audio": "audio/commute/17.mp3"
+        },
+        {
+          "text": "A safe platform has a clear line.",
+          "speaker": "jenny",
+          "audio": "audio/commute/18.mp3"
+        },
+        {
+          "text": "A passenger is a person on the train.",
+          "speaker": "jenny",
+          "audio": "audio/commute/19.mp3"
+        },
+        {
+          "text": "You share the space with many others.",
+          "speaker": "jenny",
+          "audio": "audio/commute/20.mp3"
+        },
+        {
+          "text": "One passenger offers me a seat.",
+          "speaker": "jenny",
+          "audio": "audio/commute/21.mp3"
+        },
+        {
+          "text": "I am a quiet passenger with a book.",
+          "speaker": "jenny",
+          "audio": "audio/commute/22.mp3"
+        },
+        {
+          "text": "Each passenger has somewhere to be.",
+          "speaker": "jenny",
+          "audio": "audio/commute/23.mp3"
+        },
+        {
+          "text": "The platform fills, and the subway comes.",
+          "speaker": "jenny",
+          "audio": "audio/commute/24.mp3"
+        },
+        {
+          "text": "I become one more passenger.",
+          "speaker": "jenny",
+          "audio": "audio/commute/25.mp3"
+        },
+        {
+          "text": "Subway, platform, and passenger go together.",
+          "speaker": "jenny",
+          "audio": "audio/commute/26.mp3"
+        },
+        {
+          "text": "That is my commute each weekday.",
+          "speaker": "jenny",
+          "audio": "audio/commute/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "subway",
+      "number": 66,
+      "center": "subway",
+      "scene": "transit",
+      "scene_label": "The daily ride",
+      "key": "exit",
+      "story_link": "I step into a subway carriage. An announcement names the next stop. I look for the exit early.",
+      "center_word": {
+        "word": "subway",
+        "ipa": "/ˈsʌbweɪ/",
+        "pos": "noun",
+        "gloss": "地鐵",
+        "definition": "A subway is a train that runs under a city."
+      },
+      "words": [
+        {
+          "word": "carriage",
+          "ipa": "/ˈkærɪdʒ/",
+          "pos": "noun",
+          "gloss": "車廂",
+          "definition": "A carriage is one section of a train."
+        },
+        {
+          "word": "announcement",
+          "ipa": "/əˈnaʊnsmənt/",
+          "pos": "noun",
+          "gloss": "廣播",
+          "definition": "An announcement is a public message people can hear."
+        },
+        {
+          "word": "exit",
+          "ipa": "/ˈeksɪt/",
+          "pos": "noun",
+          "gloss": "出口",
+          "definition": "An exit is the way out.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A subway is a train under the city.",
+          "speaker": "jenny",
+          "audio": "audio/subway/01.mp3"
+        },
+        {
+          "text": "Doors open, people move, doors close.",
+          "speaker": "jenny",
+          "audio": "audio/subway/02.mp3"
+        },
+        {
+          "text": "This subway is busy but orderly.",
+          "speaker": "jenny",
+          "audio": "audio/subway/03.mp3"
+        },
+        {
+          "text": "You listen so you do not miss it.",
+          "speaker": "jenny",
+          "audio": "audio/subway/04.mp3"
+        },
+        {
+          "text": "This story is one short ride.",
+          "speaker": "jenny",
+          "audio": "audio/subway/05.mp3"
+        },
+        {
+          "text": "I step into a subway carriage.",
+          "speaker": "jenny",
+          "audio": "audio/subway/06.mp3"
+        },
+        {
+          "text": "An announcement names the next stop.",
+          "speaker": "jenny",
+          "audio": "audio/subway/07.mp3"
+        },
+        {
+          "text": "I look for the exit early.",
+          "speaker": "jenny",
+          "audio": "audio/subway/08.mp3"
+        },
+        {
+          "text": "A carriage is one section of the train.",
+          "speaker": "jenny",
+          "audio": "audio/subway/09.mp3"
+        },
+        {
+          "text": "It has seats, poles, and doors.",
+          "speaker": "jenny",
+          "audio": "audio/subway/10.mp3"
+        },
+        {
+          "text": "This carriage has a free seat.",
+          "speaker": "jenny",
+          "audio": "audio/subway/11.mp3"
+        },
+        {
+          "text": "I hold a pole in the carriage.",
+          "speaker": "jenny",
+          "audio": "audio/subway/12.mp3"
+        },
+        {
+          "text": "A quiet carriage is a small gift.",
+          "speaker": "jenny",
+          "audio": "audio/subway/13.mp3"
+        },
+        {
+          "text": "An announcement is a message you hear.",
+          "speaker": "jenny",
+          "audio": "audio/subway/14.mp3"
+        },
+        {
+          "text": "A voice says the station name.",
+          "speaker": "jenny",
+          "audio": "audio/subway/15.mp3"
+        },
+        {
+          "text": "The announcement is clear and short.",
+          "speaker": "jenny",
+          "audio": "audio/subway/16.mp3"
+        },
+        {
+          "text": "I trust the announcement more than my guess.",
+          "speaker": "jenny",
+          "audio": "audio/subway/17.mp3"
+        },
+        {
+          "text": "A late announcement can make you rush.",
+          "speaker": "jenny",
+          "audio": "audio/subway/18.mp3"
+        },
+        {
+          "text": "An exit is the way out.",
+          "speaker": "jenny",
+          "audio": "audio/subway/19.mp3"
+        },
+        {
+          "text": "Signs point toward it in the station.",
+          "speaker": "jenny",
+          "audio": "audio/subway/20.mp3"
+        },
+        {
+          "text": "I follow the signs to the exit.",
+          "speaker": "jenny",
+          "audio": "audio/subway/21.mp3"
+        },
+        {
+          "text": "The exit opens onto a bright street.",
+          "speaker": "jenny",
+          "audio": "audio/subway/22.mp3"
+        },
+        {
+          "text": "I know this exit by its color.",
+          "speaker": "jenny",
+          "audio": "audio/subway/23.mp3"
+        },
+        {
+          "text": "The announcement tells me to leave the carriage.",
+          "speaker": "jenny",
+          "audio": "audio/subway/24.mp3"
+        },
+        {
+          "text": "Then I walk straight to the exit.",
+          "speaker": "jenny",
+          "audio": "audio/subway/25.mp3"
+        },
+        {
+          "text": "Carriage, announcement, and exit go together.",
+          "speaker": "jenny",
+          "audio": "audio/subway/26.mp3"
+        },
+        {
+          "text": "The subway has done its job.",
+          "speaker": "jenny",
+          "audio": "audio/subway/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "exit",
+      "number": 67,
+      "center": "exit",
+      "scene": "transit",
+      "scene_label": "The daily ride",
+      "key": "street",
+      "story_link": "The exit opens onto a busy street. I use the crosswalk just ahead. I wait when the signal is red.",
+      "center_word": {
+        "word": "exit",
+        "ipa": "/ˈeksɪt/",
+        "pos": "noun",
+        "gloss": "出口",
+        "definition": "An exit is the way out."
+      },
+      "words": [
+        {
+          "word": "street",
+          "ipa": "/striːt/",
+          "pos": "noun",
+          "gloss": "街道",
+          "definition": "A street is a road in a town, with buildings beside it.",
+          "key": true
+        },
+        {
+          "word": "crosswalk",
+          "ipa": "/ˈkrɔːswɔːk/",
+          "pos": "noun",
+          "gloss": "斑馬線",
+          "definition": "A crosswalk is the marked place where you walk across a street."
+        },
+        {
+          "word": "signal",
+          "ipa": "/ˈsɪɡnəl/",
+          "pos": "noun",
+          "gloss": "號誌",
+          "definition": "A signal is a light that tells you to stop or go."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "An exit is the way out.",
+          "speaker": "jenny",
+          "audio": "audio/exit/01.mp3"
+        },
+        {
+          "text": "You step from the station into daylight.",
+          "speaker": "jenny",
+          "audio": "audio/exit/02.mp3"
+        },
+        {
+          "text": "This exit is at a busy corner.",
+          "speaker": "jenny",
+          "audio": "audio/exit/03.mp3"
+        },
+        {
+          "text": "Cars move, and people wait their turn.",
+          "speaker": "jenny",
+          "audio": "audio/exit/04.mp3"
+        },
+        {
+          "text": "This story is the walk after the train.",
+          "speaker": "jenny",
+          "audio": "audio/exit/05.mp3"
+        },
+        {
+          "text": "The exit opens onto a busy street.",
+          "speaker": "jenny",
+          "audio": "audio/exit/06.mp3"
+        },
+        {
+          "text": "I use the crosswalk just ahead.",
+          "speaker": "jenny",
+          "audio": "audio/exit/07.mp3"
+        },
+        {
+          "text": "I wait when the signal is red.",
+          "speaker": "jenny",
+          "audio": "audio/exit/08.mp3"
+        },
+        {
+          "text": "A street has buildings beside it.",
+          "speaker": "jenny",
+          "audio": "audio/exit/09.mp3"
+        },
+        {
+          "text": "Shops and homes line both sides.",
+          "speaker": "jenny",
+          "audio": "audio/exit/10.mp3"
+        },
+        {
+          "text": "This street is wide and full of noise.",
+          "speaker": "jenny",
+          "audio": "audio/exit/11.mp3"
+        },
+        {
+          "text": "I know the street by the bakery smell.",
+          "speaker": "jenny",
+          "audio": "audio/exit/12.mp3"
+        },
+        {
+          "text": "A familiar street makes the exit easy.",
+          "speaker": "jenny",
+          "audio": "audio/exit/13.mp3"
+        },
+        {
+          "text": "A crosswalk is where people cross the road.",
+          "speaker": "jenny",
+          "audio": "audio/exit/14.mp3"
+        },
+        {
+          "text": "White lines mark it on the ground.",
+          "speaker": "jenny",
+          "audio": "audio/exit/15.mp3"
+        },
+        {
+          "text": "I stay inside the crosswalk.",
+          "speaker": "jenny",
+          "audio": "audio/exit/16.mp3"
+        },
+        {
+          "text": "The crosswalk is closest to the exit.",
+          "speaker": "jenny",
+          "audio": "audio/exit/17.mp3"
+        },
+        {
+          "text": "Never cross away from the crosswalk.",
+          "speaker": "jenny",
+          "audio": "audio/exit/18.mp3"
+        },
+        {
+          "text": "A signal tells you to stop or go.",
+          "speaker": "jenny",
+          "audio": "audio/exit/19.mp3"
+        },
+        {
+          "text": "Red means wait, and green means walk.",
+          "speaker": "jenny",
+          "audio": "audio/exit/20.mp3"
+        },
+        {
+          "text": "I watch the signal, not just the cars.",
+          "speaker": "jenny",
+          "audio": "audio/exit/21.mp3"
+        },
+        {
+          "text": "The signal changes, and we step out.",
+          "speaker": "jenny",
+          "audio": "audio/exit/22.mp3"
+        },
+        {
+          "text": "A clear signal keeps the crosswalk safe.",
+          "speaker": "jenny",
+          "audio": "audio/exit/23.mp3"
+        },
+        {
+          "text": "Street, crosswalk, and signal act as one.",
+          "speaker": "jenny",
+          "audio": "audio/exit/24.mp3"
+        },
+        {
+          "text": "I leave the exit and I walk.",
+          "speaker": "jenny",
+          "audio": "audio/exit/25.mp3"
+        },
+        {
+          "text": "Street, crosswalk, and signal go together.",
+          "speaker": "jenny",
+          "audio": "audio/exit/26.mp3"
+        },
+        {
+          "text": "That is the last part of the ride.",
+          "speaker": "jenny",
+          "audio": "audio/exit/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "number": 68,
+      "center": "street",
+      "scene": "neighborhood",
+      "scene_label": "Around the corner",
+      "key": "bakery",
+      "story_link": "A bakery sits on this street. People wait under its awning. The queue moves slowly but smells wonderful.",
+      "center_word": {
+        "word": "street",
+        "ipa": "/striːt/",
+        "pos": "noun",
+        "gloss": "街道",
+        "definition": "A street is a road in a town, with buildings beside it."
+      },
+      "words": [
+        {
+          "word": "bakery",
+          "ipa": "/ˈbeɪkəri/",
+          "pos": "noun",
+          "gloss": "麵包店",
+          "definition": "A bakery is a shop that makes and sells bread and cakes.",
+          "key": true
+        },
+        {
+          "word": "awning",
+          "ipa": "/ˈɔːnɪŋ/",
+          "pos": "noun",
+          "gloss": "遮雨棚",
+          "definition": "An awning is a cover that sticks out over a shop front."
+        },
+        {
+          "word": "queue",
+          "ipa": "/kjuː/",
+          "pos": "noun",
+          "gloss": "排隊",
+          "definition": "A queue is a line of people who are waiting."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A street has shops and homes.",
+          "speaker": "jenny",
+          "audio": "audio/street/01.mp3"
+        },
+        {
+          "text": "You pass the same places every day.",
+          "speaker": "jenny",
+          "audio": "audio/street/02.mp3"
+        },
+        {
+          "text": "This street has one shop I love.",
+          "speaker": "jenny",
+          "audio": "audio/street/03.mp3"
+        },
+        {
+          "text": "People gather there even in light rain.",
+          "speaker": "jenny",
+          "audio": "audio/street/04.mp3"
+        },
+        {
+          "text": "This story is that small stop.",
+          "speaker": "jenny",
+          "audio": "audio/street/05.mp3"
+        },
+        {
+          "text": "A bakery sits on this street.",
+          "speaker": "jenny",
+          "audio": "audio/street/06.mp3"
+        },
+        {
+          "text": "People wait under its awning.",
+          "speaker": "jenny",
+          "audio": "audio/street/07.mp3"
+        },
+        {
+          "text": "The queue moves slowly but smells wonderful.",
+          "speaker": "jenny",
+          "audio": "audio/street/08.mp3"
+        },
+        {
+          "text": "A bakery makes bread and sweet things.",
+          "speaker": "jenny",
+          "audio": "audio/street/09.mp3"
+        },
+        {
+          "text": "The door is often open in the morning.",
+          "speaker": "jenny",
+          "audio": "audio/street/10.mp3"
+        },
+        {
+          "text": "This bakery starts work before sunrise.",
+          "speaker": "jenny",
+          "audio": "audio/street/11.mp3"
+        },
+        {
+          "text": "I visit the bakery twice a week.",
+          "speaker": "jenny",
+          "audio": "audio/street/12.mp3"
+        },
+        {
+          "text": "A warm bakery can cheer a gray day.",
+          "speaker": "jenny",
+          "audio": "audio/street/13.mp3"
+        },
+        {
+          "text": "An awning covers a shop front.",
+          "speaker": "jenny",
+          "audio": "audio/street/14.mp3"
+        },
+        {
+          "text": "It keeps rain and sun off the people.",
+          "speaker": "jenny",
+          "audio": "audio/street/15.mp3"
+        },
+        {
+          "text": "The awning is blue and a bit faded.",
+          "speaker": "jenny",
+          "audio": "audio/street/16.mp3"
+        },
+        {
+          "text": "I stand under the awning while I wait.",
+          "speaker": "jenny",
+          "audio": "audio/street/17.mp3"
+        },
+        {
+          "text": "A wide awning makes the queue kinder.",
+          "speaker": "jenny",
+          "audio": "audio/street/18.mp3"
+        },
+        {
+          "text": "A queue is a line of waiting people.",
+          "speaker": "jenny",
+          "audio": "audio/street/19.mp3"
+        },
+        {
+          "text": "You join the end and you move forward.",
+          "speaker": "jenny",
+          "audio": "audio/street/20.mp3"
+        },
+        {
+          "text": "The queue reaches the corner today.",
+          "speaker": "jenny",
+          "audio": "audio/street/21.mp3"
+        },
+        {
+          "text": "I do not skip ahead in the queue.",
+          "speaker": "jenny",
+          "audio": "audio/street/22.mp3"
+        },
+        {
+          "text": "A fair queue is part of the shop.",
+          "speaker": "jenny",
+          "audio": "audio/street/23.mp3"
+        },
+        {
+          "text": "The awning covers the whole queue.",
+          "speaker": "jenny",
+          "audio": "audio/street/24.mp3"
+        },
+        {
+          "text": "Then the bakery door opens wider.",
+          "speaker": "jenny",
+          "audio": "audio/street/25.mp3"
+        },
+        {
+          "text": "Bakery, awning, and queue go together.",
+          "speaker": "jenny",
+          "audio": "audio/street/26.mp3"
+        },
+        {
+          "text": "I am glad this street has them.",
+          "speaker": "jenny",
+          "audio": "audio/street/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "number": 69,
+      "center": "bakery",
+      "scene": "neighborhood",
+      "scene_label": "Around the corner",
+      "key": "pastry",
+      "story_link": "I choose one pastry from the bakery. The display is full of sweet shapes. They offer me a tiny sample.",
+      "center_word": {
+        "word": "bakery",
+        "ipa": "/ˈbeɪkəri/",
+        "pos": "noun",
+        "gloss": "麵包店",
+        "definition": "A bakery is a shop that makes and sells bread and cakes."
+      },
+      "words": [
+        {
+          "word": "pastry",
+          "ipa": "/ˈpeɪstri/",
+          "pos": "noun",
+          "gloss": "糕點",
+          "definition": "A pastry is a small sweet baked food.",
+          "key": true
+        },
+        {
+          "word": "display",
+          "ipa": "/dɪˈspleɪ/",
+          "pos": "noun",
+          "gloss": "展示",
+          "definition": "A display is the way items are arranged for people to see."
+        },
+        {
+          "word": "sample",
+          "ipa": "/ˈsæmpəl/",
+          "pos": "noun",
+          "gloss": "試吃",
+          "definition": "A sample is a small piece you try before you buy."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A bakery makes bread and sweet food.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/01.mp3"
+        },
+        {
+          "text": "You look before you point.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/02.mp3"
+        },
+        {
+          "text": "This bakery changes its sweets each day.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/03.mp3"
+        },
+        {
+          "text": "The glass case is what you see first.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/04.mp3"
+        },
+        {
+          "text": "This story is choosing one small thing.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/05.mp3"
+        },
+        {
+          "text": "I choose one pastry from the bakery.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/06.mp3"
+        },
+        {
+          "text": "The display is full of sweet shapes.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/07.mp3"
+        },
+        {
+          "text": "They offer me a tiny sample.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/08.mp3"
+        },
+        {
+          "text": "A pastry is a small sweet baked food.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/09.mp3"
+        },
+        {
+          "text": "It may have fruit, cream, or nuts.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/10.mp3"
+        },
+        {
+          "text": "This pastry is warm and light.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/11.mp3"
+        },
+        {
+          "text": "I eat the pastry with my coffee later.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/12.mp3"
+        },
+        {
+          "text": "A good pastry can be small.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/13.mp3"
+        },
+        {
+          "text": "A display is how the food is shown.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/14.mp3"
+        },
+        {
+          "text": "Colors and heights make it inviting.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/15.mp3"
+        },
+        {
+          "text": "The display sits behind clean glass.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/16.mp3"
+        },
+        {
+          "text": "I study the display before I speak.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/17.mp3"
+        },
+        {
+          "text": "A pretty display makes choosing harder.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/18.mp3"
+        },
+        {
+          "text": "A sample is a small piece you try.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/19.mp3"
+        },
+        {
+          "text": "It helps you decide what to buy.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/20.mp3"
+        },
+        {
+          "text": "The sample tastes of butter and sugar.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/21.mp3"
+        },
+        {
+          "text": "I thank them for the sample.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/22.mp3"
+        },
+        {
+          "text": "One sample is enough to know.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/23.mp3"
+        },
+        {
+          "text": "The sample matches the pastry in the display.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/24.mp3"
+        },
+        {
+          "text": "I point to the one I want.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/25.mp3"
+        },
+        {
+          "text": "Pastry, display, and sample go together.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/26.mp3"
+        },
+        {
+          "text": "I leave the bakery with a small bag.",
+          "speaker": "jenny",
+          "audio": "audio/bakery/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "pastry",
+      "number": 70,
+      "center": "pastry",
+      "scene": "cafe",
+      "scene_label": "A usual cafe",
+      "key": "cafe",
+      "story_link": "I carry the pastry to a cafe. I open my laptop at a small table. The wireless connects after a moment.",
+      "center_word": {
+        "word": "pastry",
+        "ipa": "/ˈpeɪstri/",
+        "pos": "noun",
+        "gloss": "糕點",
+        "definition": "A pastry is a small sweet baked food."
+      },
+      "words": [
+        {
+          "word": "cafe",
+          "ipa": "/kæˈfeɪ/",
+          "pos": "noun",
+          "gloss": "咖啡館",
+          "definition": "A cafe is a small shop where you sit and drink coffee.",
+          "key": true
+        },
+        {
+          "word": "laptop",
+          "ipa": "/ˈlæptɑːp/",
+          "pos": "noun",
+          "gloss": "筆記型電腦",
+          "definition": "A laptop is a small computer you can carry and open."
+        },
+        {
+          "word": "wireless",
+          "ipa": "/ˈwaɪərləs/",
+          "pos": "noun",
+          "gloss": "無線網路",
+          "definition": "The wireless is a connection that works without a cable."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A pastry is a small sweet baked food.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/01.mp3"
+        },
+        {
+          "text": "It goes well with a quiet hour.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/02.mp3"
+        },
+        {
+          "text": "This pastry is my afternoon treat.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/03.mp3"
+        },
+        {
+          "text": "You need a seat and a little time.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/04.mp3"
+        },
+        {
+          "text": "This story is that break.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/05.mp3"
+        },
+        {
+          "text": "I carry the pastry to a cafe.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/06.mp3"
+        },
+        {
+          "text": "I open my laptop at a small table.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/07.mp3"
+        },
+        {
+          "text": "The wireless connects after a moment.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/08.mp3"
+        },
+        {
+          "text": "A cafe is for coffee and sitting.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/09.mp3"
+        },
+        {
+          "text": "People talk softly or they work.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/10.mp3"
+        },
+        {
+          "text": "This cafe is two doors from the bakery.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/11.mp3"
+        },
+        {
+          "text": "I like the cafe in the late day.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/12.mp3"
+        },
+        {
+          "text": "A calm cafe makes the pastry better.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/13.mp3"
+        },
+        {
+          "text": "A laptop is a computer you can carry.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/14.mp3"
+        },
+        {
+          "text": "You open it like a book.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/15.mp3"
+        },
+        {
+          "text": "My laptop is old but it works.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/16.mp3"
+        },
+        {
+          "text": "I set the laptop away from my cup.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/17.mp3"
+        },
+        {
+          "text": "A laptop lets me work in the cafe.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/18.mp3"
+        },
+        {
+          "text": "The wireless is a connection without a cable.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/19.mp3"
+        },
+        {
+          "text": "You choose its name and you join.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/20.mp3"
+        },
+        {
+          "text": "The wireless here is free for guests.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/21.mp3"
+        },
+        {
+          "text": "I use the wireless to send a note.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/22.mp3"
+        },
+        {
+          "text": "A slow wireless can test your patience.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/23.mp3"
+        },
+        {
+          "text": "The laptop uses the wireless while I eat.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/24.mp3"
+        },
+        {
+          "text": "The cafe hums around the pastry.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/25.mp3"
+        },
+        {
+          "text": "Cafe, laptop, and wireless go together.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/26.mp3"
+        },
+        {
+          "text": "The pastry starts a quiet hour.",
+          "speaker": "jenny",
+          "audio": "audio/pastry/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "number": 71,
+      "center": "cafe",
+      "scene": "cafe",
+      "scene_label": "A usual cafe",
+      "key": "barista",
+      "story_link": "The barista knows my usual cafe order. I ask for one small espresso. The foam on top is thick and sweet.",
+      "center_word": {
+        "word": "cafe",
+        "ipa": "/kæˈfeɪ/",
+        "pos": "noun",
+        "gloss": "咖啡館",
+        "definition": "A cafe is a small shop where you sit and drink coffee."
+      },
+      "words": [
+        {
+          "word": "barista",
+          "ipa": "/bəˈriːstə/",
+          "pos": "noun",
+          "gloss": "咖啡師",
+          "definition": "A barista is a person who makes coffee in a cafe.",
+          "key": true
+        },
+        {
+          "word": "espresso",
+          "ipa": "/eˈspresoʊ/",
+          "pos": "noun",
+          "gloss": "濃縮咖啡",
+          "definition": "Espresso is a small cup of strong coffee."
+        },
+        {
+          "word": "foam",
+          "ipa": "/foʊm/",
+          "pos": "noun",
+          "gloss": "奶泡",
+          "definition": "Foam is a light layer of tiny bubbles, often on coffee."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A cafe is a place for a drink.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/01.mp3"
+        },
+        {
+          "text": "Someone behind the counter makes it for you.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/02.mp3"
+        },
+        {
+          "text": "This cafe smells of coffee all day.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/03.mp3"
+        },
+        {
+          "text": "You learn the names of the drinks.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/04.mp3"
+        },
+        {
+          "text": "This story is one cup.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/05.mp3"
+        },
+        {
+          "text": "The barista knows my usual cafe order.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/06.mp3"
+        },
+        {
+          "text": "I ask for one small espresso.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/07.mp3"
+        },
+        {
+          "text": "The foam on top is thick and sweet.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/08.mp3"
+        },
+        {
+          "text": "A barista is who makes the coffee.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/09.mp3"
+        },
+        {
+          "text": "They know the machines and the beans.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/10.mp3"
+        },
+        {
+          "text": "The barista greets me by my drink.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/11.mp3"
+        },
+        {
+          "text": "I watch the barista work with care.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/12.mp3"
+        },
+        {
+          "text": "A skilled barista makes a simple cup special.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/13.mp3"
+        },
+        {
+          "text": "Espresso is a small strong coffee.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/14.mp3"
+        },
+        {
+          "text": "It is dark and it wakes you.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/15.mp3"
+        },
+        {
+          "text": "My espresso arrives in a tiny cup.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/16.mp3"
+        },
+        {
+          "text": "I sip the espresso slowly.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/17.mp3"
+        },
+        {
+          "text": "Good espresso tastes deep, not bitter.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/18.mp3"
+        },
+        {
+          "text": "Foam is a soft layer of bubbles.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/19.mp3"
+        },
+        {
+          "text": "It sits on top of the drink.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/20.mp3"
+        },
+        {
+          "text": "The foam looks like a small cloud.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/21.mp3"
+        },
+        {
+          "text": "I taste the foam before the coffee.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/22.mp3"
+        },
+        {
+          "text": "Thick foam means the milk was hot.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/23.mp3"
+        },
+        {
+          "text": "The barista sets the espresso down.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/24.mp3"
+        },
+        {
+          "text": "The foam holds its shape for a minute.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/25.mp3"
+        },
+        {
+          "text": "Barista, espresso, and foam go together.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/26.mp3"
+        },
+        {
+          "text": "That cup brings me to this cafe.",
+          "speaker": "jenny",
+          "audio": "audio/cafe/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "barista",
+      "number": 72,
+      "center": "barista",
+      "scene": "cafe",
+      "scene_label": "A usual cafe",
+      "key": "regular",
+      "story_link": "The barista treats me like a regular. They even use a short nickname. Our conversation is brief and warm.",
+      "center_word": {
+        "word": "barista",
+        "ipa": "/bəˈriːstə/",
+        "pos": "noun",
+        "gloss": "咖啡師",
+        "definition": "A barista is a person who makes coffee in a cafe."
+      },
+      "words": [
+        {
+          "word": "regular",
+          "ipa": "/ˈreɡjələr/",
+          "pos": "noun",
+          "gloss": "常客",
+          "definition": "A regular is a customer who comes to the same place often.",
+          "key": true
+        },
+        {
+          "word": "nickname",
+          "ipa": "/ˈnɪkneɪm/",
+          "pos": "noun",
+          "gloss": "暱稱",
+          "definition": "A nickname is a short friendly name for someone."
+        },
+        {
+          "word": "conversation",
+          "ipa": "/ˌkɑːnvərˈseɪʃən/",
+          "pos": "noun",
+          "gloss": "談話",
+          "definition": "A conversation is a talk between two or more people."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A barista makes coffee and meets people.",
+          "speaker": "jenny",
+          "audio": "audio/barista/01.mp3"
+        },
+        {
+          "text": "Some faces return almost every day.",
+          "speaker": "jenny",
+          "audio": "audio/barista/02.mp3"
+        },
+        {
+          "text": "This barista remembers small details.",
+          "speaker": "jenny",
+          "audio": "audio/barista/03.mp3"
+        },
+        {
+          "text": "A few words can make a place kind.",
+          "speaker": "jenny",
+          "audio": "audio/barista/04.mp3"
+        },
+        {
+          "text": "This story is that small bond.",
+          "speaker": "jenny",
+          "audio": "audio/barista/05.mp3"
+        },
+        {
+          "text": "The barista treats me like a regular.",
+          "speaker": "jenny",
+          "audio": "audio/barista/06.mp3"
+        },
+        {
+          "text": "They even use a short nickname.",
+          "speaker": "jenny",
+          "audio": "audio/barista/07.mp3"
+        },
+        {
+          "text": "Our conversation is brief and warm.",
+          "speaker": "jenny",
+          "audio": "audio/barista/08.mp3"
+        },
+        {
+          "text": "A regular is a customer who comes often.",
+          "speaker": "jenny",
+          "audio": "audio/barista/09.mp3"
+        },
+        {
+          "text": "The staff begin to expect you.",
+          "speaker": "jenny",
+          "audio": "audio/barista/10.mp3"
+        },
+        {
+          "text": "I became a regular after one month.",
+          "speaker": "jenny",
+          "audio": "audio/barista/11.mp3"
+        },
+        {
+          "text": "A regular gets a smile at the door.",
+          "speaker": "jenny",
+          "audio": "audio/barista/12.mp3"
+        },
+        {
+          "text": "Being a regular is a quiet honor.",
+          "speaker": "jenny",
+          "audio": "audio/barista/13.mp3"
+        },
+        {
+          "text": "A nickname is a short friendly name.",
+          "speaker": "jenny",
+          "audio": "audio/barista/14.mp3"
+        },
+        {
+          "text": "Friends use it instead of the full name.",
+          "speaker": "jenny",
+          "audio": "audio/barista/15.mp3"
+        },
+        {
+          "text": "My nickname here is just my drink.",
+          "speaker": "jenny",
+          "audio": "audio/barista/16.mp3"
+        },
+        {
+          "text": "I like the nickname more than I expected.",
+          "speaker": "jenny",
+          "audio": "audio/barista/17.mp3"
+        },
+        {
+          "text": "A kind nickname can make you feel known.",
+          "speaker": "jenny",
+          "audio": "audio/barista/18.mp3"
+        },
+        {
+          "text": "A conversation is a talk between people.",
+          "speaker": "jenny",
+          "audio": "audio/barista/19.mp3"
+        },
+        {
+          "text": "It can be long or only a minute.",
+          "speaker": "jenny",
+          "audio": "audio/barista/20.mp3"
+        },
+        {
+          "text": "Our conversation is about the weather.",
+          "speaker": "jenny",
+          "audio": "audio/barista/21.mp3"
+        },
+        {
+          "text": "I enjoy a short conversation at the counter.",
+          "speaker": "jenny",
+          "audio": "audio/barista/22.mp3"
+        },
+        {
+          "text": "A real conversation needs two listeners.",
+          "speaker": "jenny",
+          "audio": "audio/barista/23.mp3"
+        },
+        {
+          "text": "The nickname starts the conversation.",
+          "speaker": "jenny",
+          "audio": "audio/barista/24.mp3"
+        },
+        {
+          "text": "A regular hears it every visit.",
+          "speaker": "jenny",
+          "audio": "audio/barista/25.mp3"
+        },
+        {
+          "text": "Regular, nickname, and conversation go together.",
+          "speaker": "jenny",
+          "audio": "audio/barista/26.mp3"
+        },
+        {
+          "text": "The barista makes the cafe feel human.",
+          "speaker": "jenny",
+          "audio": "audio/barista/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "regular",
+      "number": 73,
+      "center": "regular",
+      "scene": "cafe",
+      "scene_label": "A usual cafe",
+      "key": "familiar",
+      "story_link": "A regular follows a small routine. I sit in the same corner. The corner feels familiar now.",
+      "center_word": {
+        "word": "regular",
+        "ipa": "/ˈreɡjələr/",
+        "pos": "noun",
+        "gloss": "常客",
+        "definition": "A regular is a customer who comes to the same place often."
+      },
+      "words": [
+        {
+          "word": "routine",
+          "ipa": "/ruːˈtiːn/",
+          "pos": "noun",
+          "gloss": "例行公事",
+          "definition": "A routine is the set of things you usually do."
+        },
+        {
+          "word": "corner",
+          "ipa": "/ˈkɔːrnər/",
+          "pos": "noun",
+          "gloss": "角落",
+          "definition": "A corner is the quiet spot where two sides meet."
+        },
+        {
+          "word": "familiar",
+          "ipa": "/fəˈmɪliər/",
+          "pos": "adjective",
+          "gloss": "熟悉的",
+          "definition": "Familiar means you know a person or a place well.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A regular comes back to the same place.",
+          "speaker": "jenny",
+          "audio": "audio/regular/01.mp3"
+        },
+        {
+          "text": "The visits start to have a shape.",
+          "speaker": "jenny",
+          "audio": "audio/regular/02.mp3"
+        },
+        {
+          "text": "This regular life is gentle, not boring.",
+          "speaker": "jenny",
+          "audio": "audio/regular/03.mp3"
+        },
+        {
+          "text": "You know where you will sit.",
+          "speaker": "jenny",
+          "audio": "audio/regular/04.mp3"
+        },
+        {
+          "text": "This story is that repeated hour.",
+          "speaker": "jenny",
+          "audio": "audio/regular/05.mp3"
+        },
+        {
+          "text": "A regular follows a small routine.",
+          "speaker": "jenny",
+          "audio": "audio/regular/06.mp3"
+        },
+        {
+          "text": "I sit in the same corner.",
+          "speaker": "jenny",
+          "audio": "audio/regular/07.mp3"
+        },
+        {
+          "text": "The corner feels familiar now.",
+          "speaker": "jenny",
+          "audio": "audio/regular/08.mp3"
+        },
+        {
+          "text": "A routine is what you usually do.",
+          "speaker": "jenny",
+          "audio": "audio/regular/09.mp3"
+        },
+        {
+          "text": "It saves you from deciding every time.",
+          "speaker": "jenny",
+          "audio": "audio/regular/10.mp3"
+        },
+        {
+          "text": "My routine is coffee, then some work.",
+          "speaker": "jenny",
+          "audio": "audio/regular/11.mp3"
+        },
+        {
+          "text": "A kind routine can steady a busy week.",
+          "speaker": "jenny",
+          "audio": "audio/regular/12.mp3"
+        },
+        {
+          "text": "I keep this routine on weekdays.",
+          "speaker": "jenny",
+          "audio": "audio/regular/13.mp3"
+        },
+        {
+          "text": "A corner is where two walls meet.",
+          "speaker": "jenny",
+          "audio": "audio/regular/14.mp3"
+        },
+        {
+          "text": "It can feel quieter than the middle.",
+          "speaker": "jenny",
+          "audio": "audio/regular/15.mp3"
+        },
+        {
+          "text": "My corner has a window and a plug.",
+          "speaker": "jenny",
+          "audio": "audio/regular/16.mp3"
+        },
+        {
+          "text": "I claim the corner if it is free.",
+          "speaker": "jenny",
+          "audio": "audio/regular/17.mp3"
+        },
+        {
+          "text": "A good corner makes the hour longer.",
+          "speaker": "jenny",
+          "audio": "audio/regular/18.mp3"
+        },
+        {
+          "text": "Familiar means you know it well.",
+          "speaker": "jenny",
+          "audio": "audio/regular/19.mp3"
+        },
+        {
+          "text": "The sounds and faces are not new.",
+          "speaker": "jenny",
+          "audio": "audio/regular/20.mp3"
+        },
+        {
+          "text": "The chair is familiar under my hands.",
+          "speaker": "jenny",
+          "audio": "audio/regular/21.mp3"
+        },
+        {
+          "text": "A familiar place can lower your worry.",
+          "speaker": "jenny",
+          "audio": "audio/regular/22.mp3"
+        },
+        {
+          "text": "It feels familiar sooner than I thought.",
+          "speaker": "jenny",
+          "audio": "audio/regular/23.mp3"
+        },
+        {
+          "text": "The routine leads me to the corner.",
+          "speaker": "jenny",
+          "audio": "audio/regular/24.mp3"
+        },
+        {
+          "text": "Familiar things greet me there.",
+          "speaker": "jenny",
+          "audio": "audio/regular/25.mp3"
+        },
+        {
+          "text": "Routine, corner, and familiar go together.",
+          "speaker": "jenny",
+          "audio": "audio/regular/26.mp3"
+        },
+        {
+          "text": "That is the life of a regular.",
+          "speaker": "jenny",
+          "audio": "audio/regular/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "familiar",
+      "number": 74,
+      "center": "familiar",
+      "scene": "home",
+      "scene_label": "Making a home",
+      "key": "settle",
+      "story_link": "Familiar things give me comfort. I begin to belong in this city. Now I can settle and stay.",
+      "center_word": {
+        "word": "familiar",
+        "ipa": "/fəˈmɪliər/",
+        "pos": "adjective",
+        "gloss": "熟悉的",
+        "definition": "Familiar means you know a person or a place well."
+      },
+      "words": [
+        {
+          "word": "comfort",
+          "ipa": "/ˈkʌmfərt/",
+          "pos": "noun",
+          "gloss": "安適",
+          "definition": "Comfort is a feeling of ease and safety."
+        },
+        {
+          "word": "belong",
+          "ipa": "/bɪˈlɔːŋ/",
+          "pos": "verb",
+          "gloss": "歸屬",
+          "definition": "Belong means you feel a place or a group is yours."
+        },
+        {
+          "word": "settle",
+          "ipa": "/ˈsetəl/",
+          "pos": "verb",
+          "gloss": "安頓",
+          "definition": "Settle means you begin to live in a place and feel at home.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Familiar means you know a thing well.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/01.mp3"
+        },
+        {
+          "text": "Knowing a place can soften it.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/02.mp3"
+        },
+        {
+          "text": "This familiar feeling grew slowly.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/03.mp3"
+        },
+        {
+          "text": "You stop counting the days.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/04.mp3"
+        },
+        {
+          "text": "This story is when you decide to stay.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/05.mp3"
+        },
+        {
+          "text": "Familiar things give me comfort.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/06.mp3"
+        },
+        {
+          "text": "I begin to belong in this city.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/07.mp3"
+        },
+        {
+          "text": "Now I can settle and stay.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/08.mp3"
+        },
+        {
+          "text": "Comfort is a feeling of ease.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/09.mp3"
+        },
+        {
+          "text": "Your body and your mind both rest.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/10.mp3"
+        },
+        {
+          "text": "This room gives me real comfort.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/11.mp3"
+        },
+        {
+          "text": "A warm light adds to the comfort.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/12.mp3"
+        },
+        {
+          "text": "Comfort is not luxury. It is relief.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/13.mp3"
+        },
+        {
+          "text": "Belong means a place feels like yours.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/14.mp3"
+        },
+        {
+          "text": "You are not only passing through.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/15.mp3"
+        },
+        {
+          "text": "I belong with the people at the cafe.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/16.mp3"
+        },
+        {
+          "text": "To belong takes more than a key.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/17.mp3"
+        },
+        {
+          "text": "I want to belong without pretending.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/18.mp3"
+        },
+        {
+          "text": "Settle means you make a place your home.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/19.mp3"
+        },
+        {
+          "text": "You unpack and you learn the streets.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/20.mp3"
+        },
+        {
+          "text": "I settle here for more than a season.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/21.mp3"
+        },
+        {
+          "text": "We settle when the worry gets quiet.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/22.mp3"
+        },
+        {
+          "text": "To settle is a kind of promise.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/23.mp3"
+        },
+        {
+          "text": "This comfort helps me belong here.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/24.mp3"
+        },
+        {
+          "text": "Then I can settle with a full breath.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/25.mp3"
+        },
+        {
+          "text": "Comfort, belong, and settle go together.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/26.mp3"
+        },
+        {
+          "text": "The familiar city becomes a home.",
+          "speaker": "jenny",
+          "audio": "audio/familiar/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "settle",
+      "number": 75,
+      "center": "settle",
+      "scene": "home",
+      "scene_label": "Making a home",
+      "key": "furniture",
+      "story_link": "I settle the furniture against the wall. A curtain softens the bright window. One houseplant stands in the corner.",
+      "center_word": {
+        "word": "settle",
+        "ipa": "/ˈsetəl/",
+        "pos": "verb",
+        "gloss": "安頓",
+        "definition": "Settle means you begin to live in a place and feel at home."
+      },
+      "words": [
+        {
+          "word": "furniture",
+          "ipa": "/ˈfɜːrnɪtʃər/",
+          "pos": "noun",
+          "gloss": "家具",
+          "definition": "Furniture means the movable things in a room, such as a table or a chair.",
+          "key": true
+        },
+        {
+          "word": "curtain",
+          "ipa": "/ˈkɜːrtən/",
+          "pos": "noun",
+          "gloss": "窗簾",
+          "definition": "A curtain is cloth that hangs over a window."
+        },
+        {
+          "word": "houseplant",
+          "ipa": "/ˈhaʊsplænt/",
+          "pos": "noun",
+          "gloss": "室內植物",
+          "definition": "A houseplant is a plant that you keep inside a home."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Settle means you make a place your home.",
+          "speaker": "jenny",
+          "audio": "audio/settle/01.mp3"
+        },
+        {
+          "text": "Empty rooms start to look like yours.",
+          "speaker": "jenny",
+          "audio": "audio/settle/02.mp3"
+        },
+        {
+          "text": "I settle a little more each evening.",
+          "speaker": "jenny",
+          "audio": "audio/settle/03.mp3"
+        },
+        {
+          "text": "Small objects change the feeling.",
+          "speaker": "jenny",
+          "audio": "audio/settle/04.mp3"
+        },
+        {
+          "text": "This story is the first furnished night.",
+          "speaker": "jenny",
+          "audio": "audio/settle/05.mp3"
+        },
+        {
+          "text": "I settle the furniture against the wall.",
+          "speaker": "jenny",
+          "audio": "audio/settle/06.mp3"
+        },
+        {
+          "text": "A curtain softens the bright window.",
+          "speaker": "jenny",
+          "audio": "audio/settle/07.mp3"
+        },
+        {
+          "text": "One houseplant stands in the corner.",
+          "speaker": "jenny",
+          "audio": "audio/settle/08.mp3"
+        },
+        {
+          "text": "Furniture means tables, chairs, and beds.",
+          "speaker": "jenny",
+          "audio": "audio/settle/09.mp3"
+        },
+        {
+          "text": "It gives a room a shape.",
+          "speaker": "jenny",
+          "audio": "audio/settle/10.mp3"
+        },
+        {
+          "text": "My furniture is simple and light.",
+          "speaker": "jenny",
+          "audio": "audio/settle/11.mp3"
+        },
+        {
+          "text": "I move the furniture until it fits.",
+          "speaker": "jenny",
+          "audio": "audio/settle/12.mp3"
+        },
+        {
+          "text": "Good furniture does not crowd the room.",
+          "speaker": "jenny",
+          "audio": "audio/settle/13.mp3"
+        },
+        {
+          "text": "A curtain is cloth over a window.",
+          "speaker": "jenny",
+          "audio": "audio/settle/14.mp3"
+        },
+        {
+          "text": "It can block light or just soften it.",
+          "speaker": "jenny",
+          "audio": "audio/settle/15.mp3"
+        },
+        {
+          "text": "The curtain is pale and long.",
+          "speaker": "jenny",
+          "audio": "audio/settle/16.mp3"
+        },
+        {
+          "text": "I close the curtain at night.",
+          "speaker": "jenny",
+          "audio": "audio/settle/17.mp3"
+        },
+        {
+          "text": "A curtain makes a room feel private.",
+          "speaker": "jenny",
+          "audio": "audio/settle/18.mp3"
+        },
+        {
+          "text": "A houseplant is a plant kept indoors.",
+          "speaker": "jenny",
+          "audio": "audio/settle/19.mp3"
+        },
+        {
+          "text": "It needs light and a little water.",
+          "speaker": "jenny",
+          "audio": "audio/settle/20.mp3"
+        },
+        {
+          "text": "This houseplant has wide green leaves.",
+          "speaker": "jenny",
+          "audio": "audio/settle/21.mp3"
+        },
+        {
+          "text": "I talk to the houseplant as a joke.",
+          "speaker": "jenny",
+          "audio": "audio/settle/22.mp3"
+        },
+        {
+          "text": "A houseplant makes the room feel alive.",
+          "speaker": "jenny",
+          "audio": "audio/settle/23.mp3"
+        },
+        {
+          "text": "The curtain, the houseplant, and the furniture agree.",
+          "speaker": "jenny",
+          "audio": "audio/settle/24.mp3"
+        },
+        {
+          "text": "I settle into the chair and smile.",
+          "speaker": "jenny",
+          "audio": "audio/settle/25.mp3"
+        },
+        {
+          "text": "Furniture, curtain, and houseplant go together.",
+          "speaker": "jenny",
+          "audio": "audio/settle/26.mp3"
+        },
+        {
+          "text": "The room starts to feel like mine.",
+          "speaker": "jenny",
+          "audio": "audio/settle/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "furniture",
+      "number": 76,
+      "center": "furniture",
+      "scene": "room",
+      "scene_label": "The new room",
+      "key": "assemble",
+      "story_link": "I assemble the new furniture tonight. The manual lies open on the floor. One screw is still missing.",
+      "center_word": {
+        "word": "furniture",
+        "ipa": "/ˈfɜːrnɪtʃər/",
+        "pos": "noun",
+        "gloss": "家具",
+        "definition": "Furniture means the movable things in a room, such as a table or a chair."
+      },
+      "words": [
+        {
+          "word": "assemble",
+          "ipa": "/əˈsembəl/",
+          "pos": "verb",
+          "gloss": "組裝",
+          "definition": "Assemble means you put the parts of something together.",
+          "key": true
+        },
+        {
+          "word": "manual",
+          "ipa": "/ˈmænjuəl/",
+          "pos": "noun",
+          "gloss": "說明書",
+          "definition": "A manual is a small book that tells you how to do something."
+        },
+        {
+          "word": "screw",
+          "ipa": "/skruː/",
+          "pos": "noun",
+          "gloss": "螺絲",
+          "definition": "A screw is a small metal piece that holds parts together."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Furniture can arrive in a flat box.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/01.mp3"
+        },
+        {
+          "text": "You build it before you can use it.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/02.mp3"
+        },
+        {
+          "text": "This furniture is a shelf and a desk.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/03.mp3"
+        },
+        {
+          "text": "The pieces are many, but they are labeled.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/04.mp3"
+        },
+        {
+          "text": "This story is the building hour.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/05.mp3"
+        },
+        {
+          "text": "I assemble the new furniture tonight.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/06.mp3"
+        },
+        {
+          "text": "The manual lies open on the floor.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/07.mp3"
+        },
+        {
+          "text": "One screw is still missing.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/08.mp3"
+        },
+        {
+          "text": "Assemble means you put parts together.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/09.mp3"
+        },
+        {
+          "text": "You follow the pictures one by one.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/10.mp3"
+        },
+        {
+          "text": "I assemble the desk before the shelf.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/11.mp3"
+        },
+        {
+          "text": "We assemble it on a clean floor.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/12.mp3"
+        },
+        {
+          "text": "To assemble well, you do not rush.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/13.mp3"
+        },
+        {
+          "text": "A manual is a book of instructions.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/14.mp3"
+        },
+        {
+          "text": "The pictures show each next step.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/15.mp3"
+        },
+        {
+          "text": "I read the manual before I start.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/16.mp3"
+        },
+        {
+          "text": "The manual uses simple drawings.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/17.mp3"
+        },
+        {
+          "text": "A clear manual saves a lot of time.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/18.mp3"
+        },
+        {
+          "text": "A screw is a small metal fastener.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/19.mp3"
+        },
+        {
+          "text": "You turn it until it holds tight.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/20.mp3"
+        },
+        {
+          "text": "Each screw has a matching hole.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/21.mp3"
+        },
+        {
+          "text": "I keep every screw in a cup.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/22.mp3"
+        },
+        {
+          "text": "A lost screw stops the whole job.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/23.mp3"
+        },
+        {
+          "text": "The manual shows where each screw goes.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/24.mp3"
+        },
+        {
+          "text": "I assemble the last piece slowly.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/25.mp3"
+        },
+        {
+          "text": "Assemble, manual, and screw go together.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/26.mp3"
+        },
+        {
+          "text": "The furniture stands when they do.",
+          "speaker": "jenny",
+          "audio": "audio/furniture/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "assemble",
+      "number": 77,
+      "center": "assemble",
+      "scene": "room",
+      "scene_label": "The new room",
+      "key": "measure",
+      "story_link": "I assemble it with one small tool. I measure twice before I fix it. A level shows the top is flat.",
+      "center_word": {
+        "word": "assemble",
+        "ipa": "/əˈsembəl/",
+        "pos": "verb",
+        "gloss": "組裝",
+        "definition": "Assemble means you put the parts of something together."
+      },
+      "words": [
+        {
+          "word": "tool",
+          "ipa": "/tuːl/",
+          "pos": "noun",
+          "gloss": "工具",
+          "definition": "A tool is an object you use to make or fix something."
+        },
+        {
+          "word": "measure",
+          "ipa": "/ˈmeʒər/",
+          "pos": "verb",
+          "gloss": "測量",
+          "definition": "Measure means you find out the size of something.",
+          "key": true
+        },
+        {
+          "word": "level",
+          "ipa": "/ˈlevəl/",
+          "pos": "noun",
+          "gloss": "水平儀",
+          "definition": "A level is a tool that shows whether a line is flat."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Assemble means you put parts together.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/01.mp3"
+        },
+        {
+          "text": "The right objects make the work cleaner.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/02.mp3"
+        },
+        {
+          "text": "I assemble this piece by the window.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/03.mp3"
+        },
+        {
+          "text": "You check the size as you go.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/04.mp3"
+        },
+        {
+          "text": "This story is getting the line straight.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/05.mp3"
+        },
+        {
+          "text": "I assemble it with one small tool.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/06.mp3"
+        },
+        {
+          "text": "I measure twice before I fix it.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/07.mp3"
+        },
+        {
+          "text": "A level shows the top is flat.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/08.mp3"
+        },
+        {
+          "text": "A tool is an object for work.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/09.mp3"
+        },
+        {
+          "text": "A driver or a ruler can be one.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/10.mp3"
+        },
+        {
+          "text": "This tool turns the small metal pieces.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/11.mp3"
+        },
+        {
+          "text": "I keep the tool in my hand.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/12.mp3"
+        },
+        {
+          "text": "The right tool makes assembly calm.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/13.mp3"
+        },
+        {
+          "text": "Measure means you find the size.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/14.mp3"
+        },
+        {
+          "text": "You compare it with the space you have.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/15.mp3"
+        },
+        {
+          "text": "I measure the wall before the desk.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/16.mp3"
+        },
+        {
+          "text": "Measure the gap, then mark it.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/17.mp3"
+        },
+        {
+          "text": "Measure late, and you may redo it.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/18.mp3"
+        },
+        {
+          "text": "A level shows whether something is flat.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/19.mp3"
+        },
+        {
+          "text": "The bubble sits in the middle.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/20.mp3"
+        },
+        {
+          "text": "I set the level on the top.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/21.mp3"
+        },
+        {
+          "text": "The level says the desk leans a little.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/22.mp3"
+        },
+        {
+          "text": "A level saves you from a crooked line.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/23.mp3"
+        },
+        {
+          "text": "I measure, then I check with the level.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/24.mp3"
+        },
+        {
+          "text": "The tool waits until I need it.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/25.mp3"
+        },
+        {
+          "text": "Tool, measure, and level go together.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/26.mp3"
+        },
+        {
+          "text": "That is how I assemble it straight.",
+          "speaker": "jenny",
+          "audio": "audio/assemble/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "measure",
+      "number": 78,
+      "center": "measure",
+      "scene": "room",
+      "scene_label": "The new room",
+      "key": "height",
+      "story_link": "I measure the length of the wall. Then I measure the width of the desk. The height must fit under the window.",
+      "center_word": {
+        "word": "measure",
+        "ipa": "/ˈmeʒər/",
+        "pos": "verb",
+        "gloss": "測量",
+        "definition": "Measure means you find out the size of something."
+      },
+      "words": [
+        {
+          "word": "length",
+          "ipa": "/leŋθ/",
+          "pos": "noun",
+          "gloss": "長度",
+          "definition": "Length is how long something is."
+        },
+        {
+          "word": "width",
+          "ipa": "/wɪdθ/",
+          "pos": "noun",
+          "gloss": "寬度",
+          "definition": "Width is how wide something is."
+        },
+        {
+          "word": "height",
+          "ipa": "/haɪt/",
+          "pos": "noun",
+          "gloss": "高度",
+          "definition": "Height is how tall something is.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Measure means you find out a size.",
+          "speaker": "jenny",
+          "audio": "audio/measure/01.mp3"
+        },
+        {
+          "text": "A room has more than one size.",
+          "speaker": "jenny",
+          "audio": "audio/measure/02.mp3"
+        },
+        {
+          "text": "I measure before I buy anything else.",
+          "speaker": "jenny",
+          "audio": "audio/measure/03.mp3"
+        },
+        {
+          "text": "Numbers keep the room from feeling cramped.",
+          "speaker": "jenny",
+          "audio": "audio/measure/04.mp3"
+        },
+        {
+          "text": "This story is three simple numbers.",
+          "speaker": "jenny",
+          "audio": "audio/measure/05.mp3"
+        },
+        {
+          "text": "I measure the length of the wall.",
+          "speaker": "jenny",
+          "audio": "audio/measure/06.mp3"
+        },
+        {
+          "text": "Then I measure the width of the desk.",
+          "speaker": "jenny",
+          "audio": "audio/measure/07.mp3"
+        },
+        {
+          "text": "The height must fit under the window.",
+          "speaker": "jenny",
+          "audio": "audio/measure/08.mp3"
+        },
+        {
+          "text": "Length is how long something is.",
+          "speaker": "jenny",
+          "audio": "audio/measure/09.mp3"
+        },
+        {
+          "text": "You measure from one end to the other.",
+          "speaker": "jenny",
+          "audio": "audio/measure/10.mp3"
+        },
+        {
+          "text": "The length of the wall is two meters.",
+          "speaker": "jenny",
+          "audio": "audio/measure/11.mp3"
+        },
+        {
+          "text": "I write the length on a note.",
+          "speaker": "jenny",
+          "audio": "audio/measure/12.mp3"
+        },
+        {
+          "text": "Length tells you if a desk will fit.",
+          "speaker": "jenny",
+          "audio": "audio/measure/13.mp3"
+        },
+        {
+          "text": "Width is how wide something is.",
+          "speaker": "jenny",
+          "audio": "audio/measure/14.mp3"
+        },
+        {
+          "text": "It crosses the length, not along it.",
+          "speaker": "jenny",
+          "audio": "audio/measure/15.mp3"
+        },
+        {
+          "text": "The width of the desk is small.",
+          "speaker": "jenny",
+          "audio": "audio/measure/16.mp3"
+        },
+        {
+          "text": "I check the width of the doorway too.",
+          "speaker": "jenny",
+          "audio": "audio/measure/17.mp3"
+        },
+        {
+          "text": "Width matters when you turn a corner.",
+          "speaker": "jenny",
+          "audio": "audio/measure/18.mp3"
+        },
+        {
+          "text": "Height is how tall something is.",
+          "speaker": "jenny",
+          "audio": "audio/measure/19.mp3"
+        },
+        {
+          "text": "You measure it from the floor upward.",
+          "speaker": "jenny",
+          "audio": "audio/measure/20.mp3"
+        },
+        {
+          "text": "The height of the desk is comfortable.",
+          "speaker": "jenny",
+          "audio": "audio/measure/21.mp3"
+        },
+        {
+          "text": "I compare that height with the window.",
+          "speaker": "jenny",
+          "audio": "audio/measure/22.mp3"
+        },
+        {
+          "text": "Height decides whether you can see out.",
+          "speaker": "jenny",
+          "audio": "audio/measure/23.mp3"
+        },
+        {
+          "text": "Length, width, and height describe the space.",
+          "speaker": "jenny",
+          "audio": "audio/measure/24.mp3"
+        },
+        {
+          "text": "I measure all three before I decide.",
+          "speaker": "jenny",
+          "audio": "audio/measure/25.mp3"
+        },
+        {
+          "text": "Length, width, and height go together.",
+          "speaker": "jenny",
+          "audio": "audio/measure/26.mp3"
+        },
+        {
+          "text": "Those numbers make the room make sense.",
+          "speaker": "jenny",
+          "audio": "audio/measure/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "number": 79,
+      "center": "height",
+      "scene": "room",
+      "scene_label": "The new room",
+      "key": "lamp",
+      "story_link": "The height of the ceiling surprises me. A dark beam crosses above the desk. I hang a lamp below that beam.",
+      "center_word": {
+        "word": "height",
+        "ipa": "/haɪt/",
+        "pos": "noun",
+        "gloss": "高度",
+        "definition": "Height is how tall something is."
+      },
+      "words": [
+        {
+          "word": "ceiling",
+          "ipa": "/ˈsiːlɪŋ/",
+          "pos": "noun",
+          "gloss": "天花板",
+          "definition": "A ceiling is the top of a room."
+        },
+        {
+          "word": "beam",
+          "ipa": "/biːm/",
+          "pos": "noun",
+          "gloss": "橫梁",
+          "definition": "A beam is a long strong piece that holds up a ceiling."
+        },
+        {
+          "word": "lamp",
+          "ipa": "/læmp/",
+          "pos": "noun",
+          "gloss": "燈",
+          "definition": "A lamp is a device that gives light in a room.",
+          "key": true
+        }
+      ],
+      "sentences": [
+        {
+          "text": "Height is how tall a thing is.",
+          "speaker": "jenny",
+          "audio": "audio/height/01.mp3"
+        },
+        {
+          "text": "In a room you feel it overhead.",
+          "speaker": "jenny",
+          "audio": "audio/height/02.mp3"
+        },
+        {
+          "text": "This height gives the room air.",
+          "speaker": "jenny",
+          "audio": "audio/height/03.mp3"
+        },
+        {
+          "text": "You look up and the space feels open.",
+          "speaker": "jenny",
+          "audio": "audio/height/04.mp3"
+        },
+        {
+          "text": "This story is about that upper part.",
+          "speaker": "jenny",
+          "audio": "audio/height/05.mp3"
+        },
+        {
+          "text": "The height of the ceiling surprises me.",
+          "speaker": "jenny",
+          "audio": "audio/height/06.mp3"
+        },
+        {
+          "text": "A dark beam crosses above the desk.",
+          "speaker": "jenny",
+          "audio": "audio/height/07.mp3"
+        },
+        {
+          "text": "I hang a lamp below that beam.",
+          "speaker": "jenny",
+          "audio": "audio/height/08.mp3"
+        },
+        {
+          "text": "A ceiling is the top of a room.",
+          "speaker": "jenny",
+          "audio": "audio/height/09.mp3"
+        },
+        {
+          "text": "It can be flat, high, or low.",
+          "speaker": "jenny",
+          "audio": "audio/height/10.mp3"
+        },
+        {
+          "text": "The ceiling here is high and pale.",
+          "speaker": "jenny",
+          "audio": "audio/height/11.mp3"
+        },
+        {
+          "text": "I notice a crack in the ceiling.",
+          "speaker": "jenny",
+          "audio": "audio/height/12.mp3"
+        },
+        {
+          "text": "A high ceiling makes height feel generous.",
+          "speaker": "jenny",
+          "audio": "audio/height/13.mp3"
+        },
+        {
+          "text": "A beam is a strong ceiling piece.",
+          "speaker": "jenny",
+          "audio": "audio/height/14.mp3"
+        },
+        {
+          "text": "It helps hold the building up.",
+          "speaker": "jenny",
+          "audio": "audio/height/15.mp3"
+        },
+        {
+          "text": "The beam is wood and very old.",
+          "speaker": "jenny",
+          "audio": "audio/height/16.mp3"
+        },
+        {
+          "text": "I hang nothing heavy from the beam.",
+          "speaker": "jenny",
+          "audio": "audio/height/17.mp3"
+        },
+        {
+          "text": "The beam gives the height a dark line.",
+          "speaker": "jenny",
+          "audio": "audio/height/18.mp3"
+        },
+        {
+          "text": "A lamp gives light inside a room.",
+          "speaker": "jenny",
+          "audio": "audio/height/19.mp3"
+        },
+        {
+          "text": "You can move it or fix it.",
+          "speaker": "jenny",
+          "audio": "audio/height/20.mp3"
+        },
+        {
+          "text": "This lamp hangs on a short cord.",
+          "speaker": "jenny",
+          "audio": "audio/height/21.mp3"
+        },
+        {
+          "text": "I place the lamp over the desk.",
+          "speaker": "jenny",
+          "audio": "audio/height/22.mp3"
+        },
+        {
+          "text": "A lamp should light the work.",
+          "speaker": "jenny",
+          "audio": "audio/height/23.mp3"
+        },
+        {
+          "text": "The beam and the lamp share the ceiling.",
+          "speaker": "jenny",
+          "audio": "audio/height/24.mp3"
+        },
+        {
+          "text": "The height lets them both fit.",
+          "speaker": "jenny",
+          "audio": "audio/height/25.mp3"
+        },
+        {
+          "text": "Ceiling, beam, and lamp go together.",
+          "speaker": "jenny",
+          "audio": "audio/height/26.mp3"
+        },
+        {
+          "text": "Looking up, the room feels finished.",
+          "speaker": "jenny",
+          "audio": "audio/height/27.mp3"
+        }
+      ]
+    },
+    {
+      "id": "lamp",
+      "number": 80,
+      "center": "lamp",
+      "scene": "room",
+      "scene_label": "The new room",
+      "key": null,
+      "story_link": "I find the switch on the lamp. A new bulb waits in the socket. The glow is soft and warm.",
+      "center_word": {
+        "word": "lamp",
+        "ipa": "/læmp/",
+        "pos": "noun",
+        "gloss": "燈",
+        "definition": "A lamp is a device that gives light in a room."
+      },
+      "words": [
+        {
+          "word": "switch",
+          "ipa": "/swɪtʃ/",
+          "pos": "noun",
+          "gloss": "開關",
+          "definition": "A switch is the part you press to turn a device on or off."
+        },
+        {
+          "word": "bulb",
+          "ipa": "/bʌlb/",
+          "pos": "noun",
+          "gloss": "燈泡",
+          "definition": "A bulb is the glass part of a lamp that shines."
+        },
+        {
+          "word": "glow",
+          "ipa": "/ɡloʊ/",
+          "pos": "noun",
+          "gloss": "光暈",
+          "definition": "A glow is a soft steady light."
+        }
+      ],
+      "sentences": [
+        {
+          "text": "A lamp gives light to a room.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/01.mp3"
+        },
+        {
+          "text": "You choose how bright that light will be.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/02.mp3"
+        },
+        {
+          "text": "This lamp is the last thing I add.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/03.mp3"
+        },
+        {
+          "text": "Night comes, and the room needs it.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/04.mp3"
+        },
+        {
+          "text": "This story is turning it on.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/05.mp3"
+        },
+        {
+          "text": "I find the switch on the lamp.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/06.mp3"
+        },
+        {
+          "text": "A new bulb waits in the socket.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/07.mp3"
+        },
+        {
+          "text": "The glow is soft and warm.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/08.mp3"
+        },
+        {
+          "text": "A switch turns a device on or off.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/09.mp3"
+        },
+        {
+          "text": "You press it or you turn it.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/10.mp3"
+        },
+        {
+          "text": "The switch is a small round button.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/11.mp3"
+        },
+        {
+          "text": "I test the switch before I sit down.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/12.mp3"
+        },
+        {
+          "text": "A working switch should feel simple.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/13.mp3"
+        },
+        {
+          "text": "A bulb is the part that shines.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/14.mp3"
+        },
+        {
+          "text": "It sits inside the lamp.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/15.mp3"
+        },
+        {
+          "text": "This bulb is new and not too bright.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/16.mp3"
+        },
+        {
+          "text": "I change the bulb with the power off.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/17.mp3"
+        },
+        {
+          "text": "A tired bulb makes the room dull.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/18.mp3"
+        },
+        {
+          "text": "A glow is a soft steady light.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/19.mp3"
+        },
+        {
+          "text": "It is kinder than a harsh flash.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/20.mp3"
+        },
+        {
+          "text": "The glow reaches the desk and the plant.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/21.mp3"
+        },
+        {
+          "text": "I like this glow in the evening.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/22.mp3"
+        },
+        {
+          "text": "A warm glow makes the room feel safe.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/23.mp3"
+        },
+        {
+          "text": "The switch wakes the bulb.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/24.mp3"
+        },
+        {
+          "text": "Then the glow fills the corner.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/25.mp3"
+        },
+        {
+          "text": "Switch, bulb, and glow go together.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/26.mp3"
+        },
+        {
+          "text": "The lamp is on, and I am home.",
+          "speaker": "jenny",
+          "audio": "audio/lamp/27.mp3"
         }
       ]
     }
