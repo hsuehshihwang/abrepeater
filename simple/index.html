@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Simple: hard B1 and B2 words explained with core words, plus the core word list.">
+<title>Simple / 用簡單的字說</title>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div class="page">
+  <header class="top">
+    <div class="top-row">
+      <div>
+        <h1>Simple</h1>
+        <p class="tag">Hard words, said with core words.</p>
+        <p class="tag zh">難字，只用核心字解釋。</p>
+      </div>
+      <a class="home" href="../">AB 複讀</a>
+    </div>
+    <div class="tabs" role="tablist">
+      <button type="button" id="tabHard" role="tab" aria-selected="true">難字</button>
+      <button type="button" id="tabCore" role="tab" aria-selected="false">核心單字</button>
+    </div>
+    <p id="posLabel" class="pos">Word 1/30</p>
+  </header>
+
+  <main id="main">
+    <section id="hard" aria-label="Hard words">
+      <div id="strip" class="strip" role="tablist" aria-label="Hard words"></div>
+      <article id="card" class="card">
+        <p class="meta-row"><span id="pos"></span><span id="cefr" class="badge"></span></p>
+        <h2 id="headword"></h2>
+        <p id="phrase" class="phrase" hidden></p>
+        <p id="gloss" class="gloss zh" lang="zh-Hant"></p>
+        <div id="steps"></div>
+      </article>
+      <div class="play-grid">
+        <button type="button" id="playWhat">Play what is</button>
+        <button type="button" id="playShort">Play short</button>
+        <button type="button" id="playLogic">Play logic</button>
+        <button type="button" id="playSentence" class="pri">Play sentence</button>
+        <button type="button" id="playAll" class="pri">Play all</button>
+      </div>
+    </section>
+
+    <section id="core" aria-label="Core words" hidden>
+      <label class="search">
+        <span class="lbl">Search</span>
+        <input id="q" type="search" placeholder="English or 中文" autocomplete="off" enterkeyhint="search">
+      </label>
+      <div id="filters" class="filters" role="tablist" aria-label="Category"></div>
+      <p id="coreCount" class="hint"></p>
+      <div id="coreList" class="core-list"></div>
+    </section>
+    <p id="status" class="status" aria-live="polite"></p>
+  </main>
+
+  <footer class="dock">
+    <div class="nav-row hard-only">
+      <button type="button" id="prevWord">Prev word</button>
+      <button type="button" id="nextWord" class="pri">Next word</button>
+      <button type="button" id="wordsBtn">Words</button>
+    </div>
+    <div class="ctrl">
+      <span class="lbl hard-only">Repeat</span>
+      <select id="repeat" class="hard-only" aria-label="Repeat"></select>
+    </div>
+    <div class="ctrl hard-only">
+      <span class="lbl">Gap</span>
+      <div id="gapSeg" class="seg" role="group" aria-label="Gap"></div>
+    </div>
+    <div class="ctrl">
+      <span class="lbl">Speed</span>
+      <input id="speed" type="range" min="0.7" max="1.2" step="0.1" value="1" aria-label="Speed">
+      <span id="speedVal" class="speed-val">1.0×</span>
+    </div>
+    <div class="ctrl hard-only">
+      <span class="lbl">After word</span>
+      <div id="afterSeg" class="seg" role="group" aria-label="After word"></div>
+    </div>
+    <div class="tog-row">
+      <button type="button" id="hideBtn" class="hard-only" aria-pressed="false">Hide text</button>
+      <button type="button" id="zhBtn" aria-pressed="true">中文</button>
+    </div>
+  </footer>
+</div>
+
+<div id="sheet" class="sheet" hidden>
+  <div id="sheetBack" class="sheet-back"></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-top">
+      <h2 id="sheetTitle">Words</h2>
+      <button type="button" id="sheetClose">Close</button>
+    </div>
+    <div id="sheetList" class="sheet-list"></div>
+  </div>
+</div>
+<script src="app.js?v=1"></script>
+</body>
+</html>
