@@ -337,24 +337,96 @@
     list.appendChild(frag);
   }
 
+  function closeSheetItems(except) {
+    document.querySelectorAll(".sheet-item.open").forEach(function (item) {
+      if (item === except) return;
+      item.classList.remove("open");
+      var detail = item.querySelector(".sheet-detail");
+      var toggle = item.querySelector(".sheet-toggle");
+      if (detail) detail.hidden = true;
+      if (toggle) toggle.setAttribute("aria-expanded", "false");
+    });
+  }
+
   function buildSheet() {
     var list = $("sheetList");
     list.innerHTML = "";
     HARD.forEach(function (word, i) {
-      var btn = document.createElement("button");
-      btn.type = "button";
+      var item = document.createElement("div");
+      item.className = "sheet-item";
+
+      var row = document.createElement("div");
+      row.className = "sheet-row";
+
+      var toggle = document.createElement("button");
+      toggle.type = "button";
+      toggle.className = "sheet-toggle";
+      toggle.id = "sheet-btn-" + i;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-controls", "sheet-ex-" + i);
+
+      var nameWrap = document.createElement("span");
+      nameWrap.className = "sheet-name";
       var name = document.createElement("b");
       name.textContent = word.word;
       var gloss = document.createElement("span");
-      gloss.className = "zh";
+      gloss.className = "zh sheet-gloss";
       gloss.textContent = word.gloss || "";
-      btn.appendChild(name);
-      btn.appendChild(gloss);
-      btn.addEventListener("click", function () {
+      nameWrap.appendChild(name);
+      nameWrap.appendChild(gloss);
+
+      var chevron = document.createElement("span");
+      chevron.className = "sheet-chevron";
+      chevron.setAttribute("aria-hidden", "true");
+      chevron.textContent = "▾";
+
+      toggle.appendChild(nameWrap);
+      toggle.appendChild(chevron);
+
+      var go = document.createElement("button");
+      go.type = "button";
+      go.className = "sheet-go";
+      go.textContent = "Go";
+      go.setAttribute("aria-label", "Open " + word.word);
+
+      var detail = document.createElement("div");
+      detail.className = "sheet-detail";
+      detail.id = "sheet-ex-" + i;
+      detail.hidden = true;
+      var shortEn = document.createElement("p");
+      shortEn.className = "en";
+      shortEn.textContent = word.short || "";
+      var shortZh = document.createElement("p");
+      shortZh.className = "zh zh-line";
+      shortZh.textContent = word.short_zh || "";
+      detail.appendChild(shortEn);
+      detail.appendChild(shortZh);
+
+      toggle.addEventListener("click", function () {
+        var open = item.classList.contains("open");
+        closeSheetItems(item);
+        if (open) {
+          item.classList.remove("open");
+          detail.hidden = true;
+          toggle.setAttribute("aria-expanded", "false");
+        } else {
+          item.classList.add("open");
+          detail.hidden = false;
+          toggle.setAttribute("aria-expanded", "true");
+          item.scrollIntoView({ block: "nearest" });
+        }
+      });
+      go.addEventListener("click", function () {
         $("sheet").hidden = true;
+        closeSheetItems();
         goHard(i);
       });
-      list.appendChild(btn);
+
+      row.appendChild(toggle);
+      row.appendChild(go);
+      item.appendChild(row);
+      item.appendChild(detail);
+      list.appendChild(item);
     });
   }
 
@@ -448,8 +520,8 @@
     $("playSentence").addEventListener("click", function () { playSteps(["example"]); });
     $("playAll").addEventListener("click", function () { playSteps(["what_is", "short", "logic", "example"]); });
     $("wordsBtn").addEventListener("click", function () { $("sheet").hidden = false; });
-    $("sheetClose").addEventListener("click", function () { $("sheet").hidden = true; });
-    $("sheetBack").addEventListener("click", function () { $("sheet").hidden = true; });
+    $("sheetClose").addEventListener("click", function () { $("sheet").hidden = true; closeSheetItems(); });
+    $("sheetBack").addEventListener("click", function () { $("sheet").hidden = true; closeSheetItems(); });
     $("q").addEventListener("input", function () {
       state.q = $("q").value;
       saveState();
@@ -460,8 +532,8 @@
   async function main() {
     loadState();
     bootControls();
-    var wordsRes = await fetch("words.json?v=1");
-    var coreRes = await fetch("core.json?v=1");
+    var wordsRes = await fetch("words.json?v=2");
+    var coreRes = await fetch("core.json?v=2");
     if (!wordsRes.ok || !coreRes.ok) {
       $("status").textContent = "Could not load the word lists.";
       return;

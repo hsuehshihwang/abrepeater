@@ -59,6 +59,12 @@ None. All 30 explanations, boost phrases, and example sentences were written wit
 
 No other core words were added. `even` (adverb A2) was not added; courage logic uses “when you are afraid”, not “even when”. `question` is not in the core, so curious logic uses “ask and look more”. `last` stayed out; deadline short is “a day, and you must finish”.
 
+## Additions while writing batch 2
+
+None. All 30 new hard words (what_is / short / logic / example) were written with the existing 392-word A1 core. `check_core.py` passed with hard=60.
+
+New themes in batch 2 include money (refund, withdraw, debt, invest, loan) alongside character, work, health, school, time, travel, and social.
+
 ## Later batches
 
 Any new core word must be logged here on the same day, with the word it was needed for.

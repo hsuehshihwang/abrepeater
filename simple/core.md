@@ -610,12 +610,12 @@ be, have, do, can, must…
 **是、在**
 - I am a student. ／ 我是學生。
 - She is at home. ／ 她在家。
-– 用在難字：passport, courage, respect, honest, curious, obstacle, recover, symptom
+– 用在難字：passport, courage, respect, honest, curious, obstacle, recover, symptom, embarrassed, stubborn, awkward, generous, reluctant, refund, allergic, compromise, hesitate, interrupt, apology
 
 ### can
 **能夠**
 - I can help you. ／ 我可以幫你。
-– 用在難字：reservation, feedback, mentor, courage, confidence, cooperate, prescription, symptom, invitation, screen
+– 用在難字：reservation, feedback, mentor, courage, confidence, cooperate, prescription, symptom, invitation, screen, negotiate, withdraw, invest, allergic, scholarship, tuition, compromise, apology
 
 ### could
 **能夠（過去／客氣）**
@@ -625,22 +625,23 @@ be, have, do, can, must…
 **做；助動詞**
 - I do my work. ／ 我做我的工作。
 - What do you do? ／ 你是做什麼的？
-– 用在難字：assignment, feedback, mentor, workplace, contract, courage, confidence, honest
+– 用在難字：assignment, feedback, mentor, workplace, contract, courage, confidence, honest, awkward, reluctant, guilty, commute, refund, surgery, vaccine, priority, responsibility, persuade, hesitate, interrupt, apology
 
 ### have
 **有**
 - I have a book. ／ 我有一本書。
 - She has a new bag. ／ 她有一個新袋子。
-– 用在難字：reservation, mentor, courage, confidence
+– 用在難字：reservation, mentor, courage, confidence, jealous, resign, debt, surgery, lecture
 
 ### may
 **可以、可能**
 - You may sit here. ／ 你可以坐這裡。
+– 用在難字：reluctant
 
 ### must
 **必須**
 - You must finish your work. ／ 你必須把工作做完。
-– 用在難字：deadline, assignment, contract, cooperate
+– 用在難字：deadline, assignment, contract, cooperate, reluctant, debt, allergic, tuition, priority, responsibility, interrupt
 
 ### should
 **應該**
@@ -649,7 +650,7 @@ be, have, do, can, must…
 ### will
 **將會**
 - I will see you tomorrow. ／ 我明天會見到你。
-– 用在難字：delay, cancel, recover
+– 用在難字：delay, cancel, recover, stubborn, resign, postpone
 
 ### would
 **會、想要**
@@ -661,7 +662,7 @@ be, have, do, can, must…
 **同意**
 - I agree with you. ／ 我同意你的看法。
 - We agree on this plan. ／ 我們同意這個計畫。
-– 用在難字：contract
+– 用在難字：contract, negotiate, compromise
 
 ### arrive
 **到達**
@@ -714,7 +715,7 @@ be, have, do, can, must…
 **改變、更換**
 - I want to change my plan. ／ 我想改變我的計畫。
 - The weather can change. ／ 天氣可能會變。
-– 用在難字：switch
+– 用在難字：switch, stubborn, negotiate, compromise, persuade
 
 ### choose
 **選擇**
@@ -730,12 +731,13 @@ be, have, do, can, must…
 **來**
 - Please come in. ／ 請進來。
 - She comes home at six. ／ 她六點回家。
-– 用在難字：arrival, invitation
+– 用在難字：arrival, invitation, commute, persuade
 
 ### cut
 **切、剪**
 - I cut the paper. ／ 我剪紙。
 - He cuts the food. ／ 他切食物。
+– 用在難字：surgery
 
 ### drink
 **喝**
@@ -746,11 +748,13 @@ be, have, do, can, must…
 **吃**
 - I eat at home. ／ 我在家吃飯。
 - We eat together. ／ 我們一起吃飯。
+– 用在難字：allergic
 
 ### feel
 **感覺**
 - I feel happy today. ／ 我今天覺得快樂。
 - She feels tired. ／ 她覺得累。
+– 用在難字：courage, confidence, embarrassed, jealous, awkward, guilty, allergic, apology
 
 ### find
 **找到**
@@ -772,19 +776,19 @@ be, have, do, can, must…
 **得到；變得**
 - I get up at six. ／ 我六點起床。
 - She got a new book. ／ 她得到一本新書。
-– 用在難字：promotion, salary, recover, prescription, invitation, screen, roll
+– 用在難字：promotion, salary, recover, prescription, invitation, screen, roll, refund, invest, surgery, vaccine, scholarship
 
 ### give
 **給**
 - Please give me that book. ／ 請把那本書給我。
 - He gave me some water. ／ 他給了我一些水。
-– 用在難字：assignment, feedback, prescription
+– 用在難字：assignment, feedback, prescription, generous, refund, debt, loan, vaccine, tuition, compromise, apology
 
 ### go
 **去**
 - I go to school. ／ 我去學校。
 - They went home. ／ 他們回家了。
-– 用在難字：luggage, passport, workplace, obstacle, invitation, screen
+– 用在難字：luggage, passport, workplace, obstacle, invitation, screen, reluctant, commute, scholarship
 
 ### grow
 **生長、長大**
@@ -795,7 +799,7 @@ be, have, do, can, must…
 **發生**
 - What can happen? ／ 可能會發生什麼事？
 - Good things happen at school. ／ 學校裡會發生好事。
-– 用在難字：delay, cancel
+– 用在難字：delay, cancel, postpone
 
 ### hear
 **聽見**
@@ -806,13 +810,13 @@ be, have, do, can, must…
 **幫助**
 - Can you help me? ／ 你可以幫我嗎？
 - She helps her mother. ／ 她幫她媽媽。
-– 用在難字：colleague, feedback, mentor, respect, roll
+– 用在難字：colleague, feedback, mentor, respect, roll, generous, surgery, vaccine, responsibility
 
 ### hide
 **藏、躲**
 - He hides the book. ／ 他把書藏起來。
 - The child hides under the table. ／ 小孩躲在桌子下面。
-– 用在難字：honest
+– 用在難字：honest, embarrassed, guilty
 
 ### hold
 **拿著、握住**
@@ -834,24 +838,25 @@ be, have, do, can, must…
 **保持、留下**
 - Please keep this book. ／ 請把這本書留著。
 - They kept a place for you. ／ 他們幫你留了一個位置。
-– 用在難字：reservation, passport
+– 用在難字：reservation, passport, stubborn, refund
 
 ### know
 **知道**
 - I know her name. ／ 我知道她的名字。
 - Do you know this word? ／ 你知道這個字嗎？
-– 用在難字：mentor, curious, symptom
+– 用在難字：mentor, curious, symptom, awkward, hesitate
 
 ### learn
 **學習**
 - I learn new words. ／ 我學新單字。
 - She learns at school. ／ 她在學校學習。
-– 用在難字：mentor
+– 用在難字：mentor, tuition
 
 ### leave
 **離開**
 - I leave home at seven. ／ 我七點出門。
 - She left the room. ／ 她離開了房間。
+– 用在難字：reluctant, resign, departure
 
 ### let
 **讓**
@@ -862,11 +867,13 @@ be, have, do, can, must…
 **喜歡**
 - I like this book. ／ 我喜歡這本書。
 - She likes music. ／ 她喜歡音樂。
+– 用在難字：generous
 
 ### listen
 **聽**
 - Please listen to me. ／ 請聽我說。
 - I listen to music. ／ 我聽音樂。
+– 用在難字：lecture
 
 ### live
 **住、生活**
@@ -888,7 +895,7 @@ be, have, do, can, must…
 **做、使**
 - I make my bed. ／ 我整理床鋪。
 - She made a plan. ／ 她做了一個計畫。
-– 用在難字：delay
+– 用在難字：delay, surgery, allergic, compromise, persuade
 
 ### meet
 **見面、遇到**
@@ -899,12 +906,13 @@ be, have, do, can, must…
 **移動**
 - Please move the chair. ／ 請移動椅子。
 - The bus is moving. ／ 公車正在移動。
+– 用在難字：postpone
 
 ### need
 **需要**
 - I need some water. ／ 我需要一些水。
 - She needs help. ／ 她需要幫忙。
-– 用在難字：passport
+– 用在難字：passport, loan
 
 ### open
 **打開；開著的**
@@ -916,17 +924,18 @@ be, have, do, can, must…
 **付錢**
 - I pay for the food. ／ 我付食物的錢。
 - He paid with his money. ／ 他用自己的錢付帳。
+– 用在難字：loan, tuition
 
 ### play
 **玩、打球**
 - The children play outside. ／ 小孩在外面玩。
 - I play a game with my friends. ／ 我和朋友一起玩遊戲。
-– 用在難字：mismatch
 
 ### put
 **放**
 - Please put the book on the table. ／ 請把書放在桌上。
 - She puts her bag down. ／ 她把袋子放下。
+– 用在難字：invest
 
 ### read
 **讀、看（書）**
@@ -948,7 +957,7 @@ be, have, do, can, must…
 **說**
 - Please say that again. ／ 請再說一次。
 - She said hello. ／ 她說了你好。
-– 用在難字：contract, honest
+– 用在難字：contract, honest, embarrassed, stubborn, awkward, resign, hesitate, apology
 
 ### see
 **看見**
@@ -971,6 +980,7 @@ be, have, do, can, must…
 **坐**
 - Please sit down. ／ 請坐下。
 - He sits by the window. ／ 他坐在窗戶旁邊。
+– 用在難字：lecture
 
 ### sleep
 **睡覺**
@@ -981,7 +991,7 @@ be, have, do, can, must…
 **說話**
 - I speak with my teacher. ／ 我和老師說話。
 - She spoke to me. ／ 她跟我說過話。
-– 用在難字：courage
+– 用在難字：courage, negotiate, lecture, persuade, interrupt
 
 ### stand
 **站**
@@ -993,23 +1003,25 @@ be, have, do, can, must…
 **開始**
 - We start work at eight. ／ 我們八點開始工作。
 - The class starts now. ／ 現在開始上課。
+– 用在難字：interrupt
 
 ### stay
 **待、留**
 - I stay at home today. ／ 我今天待在家。
 - She stays with her family. ／ 她和家人待在一起。
+– 用在難字：priority
 
 ### stop
 **停止**
 - Please stop the car. ／ 請停車。
 - The rain stopped. ／ 雨停了。
-– 用在難字：cancel
+– 用在難字：cancel, interrupt
 
 ### take
 **拿、帶**
 - Please take this book. ／ 請拿這本書。
 - He took my bag. ／ 他拿了我的袋子。
-– 用在難字：luggage
+– 用在難字：luggage, withdraw, debt, loan, allergic
 
 ### teach
 **教**
@@ -1026,7 +1038,7 @@ be, have, do, can, must…
 **想、認為**
 - I think this is good. ／ 我覺得這很好。
 - She thought about the plan. ／ 她想過這個計畫。
-– 用在難字：respect
+– 用在難字：respect, guilty
 
 ### try
 **嘗試**
@@ -1044,12 +1056,13 @@ be, have, do, can, must…
 **使用**
 - I use this bag every day. ／ 我每天用這個袋子。
 - She uses a computer at work. ／ 她工作時使用電腦。
-– 用在難字：reservation
+– 用在難字：reservation, withdraw
 
 ### wait
 **等待**
 - Please wait for me. ／ 請等我。
 - We wait for the bus. ／ 我們等公車。
+– 用在難字：hesitate
 
 ### wake
 **醒來、叫醒**
@@ -1066,7 +1079,7 @@ be, have, do, can, must…
 **想要**
 - I want some water. ／ 我想要一些水。
 - She wants a new book. ／ 她想要一本新書。
-– 用在難字：curious
+– 用在難字：curious, embarrassed, jealous, generous, reluctant, negotiate, persuade
 
 ### wash
 **洗**
@@ -1092,7 +1105,7 @@ be, have, do, can, must…
 **工作（動詞／名詞）**
 - I work at home. ／ 我在家工作。
 - I have work to do. ／ 我有工作要做。
-– 用在難字：deadline, assignment, promotion, salary, colleague, feedback, mentor, workplace, confidence, cooperate
+– 用在難字：deadline, assignment, promotion, salary, colleague, feedback, mentor, workplace, confidence, cooperate, resign, commute, surgery, scholarship, responsibility
 
 ### write
 **寫**
@@ -1112,7 +1125,7 @@ be, have, do, can, must…
 **不好的、壞的**
 - This is a bad plan. ／ 這是一個不好的計畫。
 - The weather is bad today. ／ 今天天氣不好。
-– 用在難字：cancel
+– 用在難字：cancel, guilty, refund, allergic, postpone
 
 ### best
 **最好的**
@@ -1123,7 +1136,6 @@ be, have, do, can, must…
 **更好的**
 - I feel better now. ／ 我現在覺得好多了。
 - This book is better. ／ 這本書比較好。
-– 用在難字：promotion, feedback, mismatch
 
 ### big
 **大的**
@@ -1185,12 +1197,13 @@ be, have, do, can, must…
 **好的**
 - This is a good book. ／ 這是一本好書。
 - She is good to her friends. ／ 她對朋友很好。
-– 用在難字：promotion, respect, mismatch
+– 用在難字：promotion, feedback, respect, mismatch, scholarship, apology
 
 ### happy
 **快樂的**
 - I am happy today. ／ 我今天很快樂。
 - The children are happy. ／ 小孩們很快樂。
+– 用在難字：compromise
 
 ### hard
 **困難的；硬的**
@@ -1223,7 +1236,7 @@ be, have, do, can, must…
 **重要的**
 - This is important work. ／ 這是重要的工作。
 - Family is important. ／ 家庭很重要。
-– 用在難字：respect
+– 用在難字：respect, priority
 
 ### left
 **左邊的；離開了**
@@ -1239,13 +1252,13 @@ be, have, do, can, must…
 **長的**
 - The street is long. ／ 這條街很長。
 - This is a long day. ／ 這是漫長的一天。
-– 用在難字：mentor
+– 用在難字：mentor, lecture
 
 ### new
 **新的**
 - I have a new book. ／ 我有一本新書。
 - She has a new job. ／ 她有一份新工作。
-– 用在難字：contract, confidence, switch
+– 用在難字：contract, confidence, switch, jealous, resign
 
 ### nice
 **好的、友善的**
@@ -1266,6 +1279,7 @@ be, have, do, can, must…
 **準備好的**
 - I am ready to go. ／ 我準備好要走了。
 - The food is ready. ／ 食物準備好了。
+– 用在難字：hesitate
 
 ### right
 **對的；右邊的**
@@ -1288,12 +1302,13 @@ be, have, do, can, must…
 **短的、矮的**
 - This is a short story. ／ 這是一個短故事。
 - The trip is short. ／ 這趟旅程很短。
+– 用在難字：hesitate
 
 ### sick
 **生病的**
 - I am sick today. ／ 我今天生病了。
 - She is sick, so she stays home. ／ 她生病了，所以待在家。
-– 用在難字：recover, symptom
+– 用在難字：recover, symptom, vaccine
 
 ### slow
 **慢的**
@@ -1332,7 +1347,7 @@ be, have, do, can, must…
 **錯的**
 - This is the wrong book. ／ 這不是對的那本書。
 - I was wrong. ／ 我錯了。
-– 用在難字：honest
+– 用在難字：honest, embarrassed, guilty, apology
 
 ### young
 **年輕的**
@@ -1355,29 +1370,31 @@ be, have, do, can, must…
 **兄弟**
 - This is my brother. ／ 這是我的兄弟。
 - My brother is a student. ／ 我的兄弟是學生。
+– 用在難字：jealous
 
 ### child
 **小孩**
 - The child is happy. ／ 這個小孩很快樂。
 - I have one child. ／ 我有一個小孩。
-– 用在難字：curious
+– 用在難字：curious, vaccine, responsibility
 
 ### class
 **班級、課**
 - Our class is small. ／ 我們的班很小。
 - The class begins at eight. ／ 八點開始上課。
-– 用在難字：courage
+– 用在難字：courage, lecture
 
 ### doctor
 **醫生**
 - I need to see a doctor. ／ 我需要去看醫生。
 - The doctor helps sick people. ／ 醫生幫助生病的人。
-– 用在難字：prescription
+– 用在難字：prescription, surgery, vaccine
 
 ### family
 **家庭、家人**
 - I love my family. ／ 我愛我的家人。
 - My family is at home. ／ 我的家人在家。
+– 用在難字：priority
 
 ### father
 **父親、爸爸**
@@ -1388,7 +1405,7 @@ be, have, do, can, must…
 **朋友**
 - You are my friend. ／ 你是我的朋友。
 - I meet my friends at school. ／ 我在學校和朋友見面。
-– 用在難字：honest, screen, roll
+– 用在難字：honest, screen, roll, generous, persuade
 
 ### girl
 **女孩**
@@ -1420,18 +1437,19 @@ be, have, do, can, must…
 **人們**
 - Many people are in the street. ／ 街上有很多人。
 - People work here. ／ 人們在這裡工作。
+– 用在難字：feedback, contract, respect, honest, cooperate, embarrassed, stubborn, awkward, generous, negotiate, compromise
 
 ### person
 **人**
 - She is a nice person. ／ 她是一個很好的人。
 - I see a person at the door. ／ 我看到門口有一個人。
-– 用在難字：colleague, feedback, mentor, contract, respect, honest, cooperate, switch
+– 用在難字：colleague, mentor, respect, switch, jealous, negotiate
 
 ### player
 **球員、選手**
 - The player has the ball. ／ 這個球員拿著球。
 - Two players stand here. ／ 兩名球員站在這裡。
-– 用在難字：switch
+– 用在難字：switch, mismatch
 
 ### sister
 **姊妹**
@@ -1447,7 +1465,7 @@ be, have, do, can, must…
 **老師**
 - My teacher is a good person. ／ 我的老師是一個很好的人。
 - The teacher gives us work. ／ 老師給我們工作。
-– 用在難字：assignment, feedback
+– 用在難字：assignment, feedback, lecture
 
 ### team
 **隊伍、團隊**
@@ -1490,7 +1508,7 @@ be, have, do, can, must…
 **家**
 - I stay at home today. ／ 我今天待在家。
 - She comes home at six. ／ 她六點回家。
-– 用在難字：workplace, recover
+– 用在難字：workplace, recover, commute
 
 ### hospital
 **醫院**
@@ -1522,7 +1540,7 @@ be, have, do, can, must…
 **地方、位置**
 - This is a good place. ／ 這是一個好地方。
 - I like this place. ／ 我喜歡這個地方。
-– 用在難字：reservation, arrival, passport, colleague, workplace, roll
+– 用在難字：reservation, arrival, passport, colleague, workplace, roll, departure
 
 ### room
 **房間**
@@ -1533,6 +1551,7 @@ be, have, do, can, must…
 **學校**
 - I go to school. ／ 我去學校。
 - The school is near my home. ／ 學校離我家很近。
+– 用在難字：loan, vaccine, scholarship, tuition
 
 ### street
 **街道**
@@ -1584,7 +1603,7 @@ be, have, do, can, must…
 **一天、日子**
 - I work every day. ／ 我每天工作。
 - This is a long day. ／ 這是漫長的一天。
-– 用在難字：deadline, salary, recover
+– 用在難字：deadline, salary, recover, commute, postpone
 
 ### end
 **結束、盡頭**
@@ -1601,7 +1620,6 @@ be, have, do, can, must…
 **感覺**
 - This is a good feeling. ／ 這是一種很好的感覺。
 - It is a new feeling. ／ 這是一種新的感覺。
-– 用在難字：courage, confidence
 
 ### hour
 **小時**
@@ -1617,7 +1635,7 @@ be, have, do, can, must…
 **工作（職位）**
 - This is a good job. ／ 這是一份好工作。
 - She has a new job. ／ 她有一份新工作。
-– 用在難字：promotion, workplace, contract
+– 用在難字：promotion, workplace, contract, resign, responsibility
 
 ### life
 **生活、生命**
@@ -1638,24 +1656,25 @@ be, have, do, can, must…
 **錢**
 - I do not have much money. ／ 我沒有很多錢。
 - I use my money to buy food. ／ 我用錢買食物。
-– 用在難字：salary
+– 用在難字：salary, refund, withdraw, debt, invest, loan, scholarship, tuition
 
 ### month
 **月**
 - There are twelve months in a year. ／ 一年有十二個月。
 - I work every month. ／ 我每個月都工作。
-– 用在難字：salary
+– 用在難字：salary, invest, tuition
 
 ### morning
 **早上**
 - I get up in the morning. ／ 我早上起床。
 - See you in the morning. ／ 早上見。
+– 用在難字：commute, withdraw, lecture, departure
 
 ### name
 **名字**
 - What is your name? ／ 你叫什麼名字？
 - Please write your name. ／ 請寫上你的名字。
-– 用在難字：contract
+– 用在難字：contract, embarrassed
 
 ### night
 **夜晚**
@@ -1682,7 +1701,7 @@ be, have, do, can, must…
 **計畫**
 - We have a plan. ／ 我們有一個計畫。
 - This is a good plan. ／ 這是一個好計畫。
-– 用在難字：delay, cancel
+– 用在難字：delay, cancel, stubborn, negotiate, postpone, compromise
 
 ### problem
 **問題、麻煩**
@@ -1704,13 +1723,13 @@ be, have, do, can, must…
 **東西、事情**
 - What is this thing? ／ 這是什麼東西？
 - I need that thing. ／ 我需要那樣東西。
-– 用在難字：honest
+– 用在難字：honest, generous, priority
 
 ### time
 **時間**
 - What time is it? ／ 現在幾點？
 - I do not have much time. ／ 我沒有很多時間。
-– 用在難字：reservation, arrival, mentor
+– 用在難字：reservation, arrival, mentor, lecture, postpone, departure, hesitate
 
 ### way
 **路、方法**
@@ -1732,7 +1751,7 @@ be, have, do, can, must…
 **字、話**
 - This is a new word. ／ 這是一個新單字。
 - I can write this word. ／ 我會寫這個字。
-– 用在難字：feedback, invitation
+– 用在難字：feedback, invitation, apology
 
 ### year
 **年**
@@ -1751,7 +1770,7 @@ be, have, do, can, must…
 **身體**
 - Your body needs water. ／ 你的身體需要水。
 - My body is tired. ／ 我的身體很累。
-– 用在難字：symptom
+– 用在難字：symptom, surgery, allergic
 
 ### ear
 **耳朵**
@@ -1816,7 +1835,7 @@ be, have, do, can, must…
 **袋子**
 - This is my bag. ／ 這是我的袋子。
 - The bag is heavy. ／ 這個袋子很重。
-– 用在難字：luggage
+– 用在難字：luggage, refund
 
 ### ball
 **球**
@@ -1833,7 +1852,7 @@ be, have, do, can, must…
 **書**
 - I read a book. ／ 我看書。
 - This book is new. ／ 這本書是新的。
-– 用在難字：passport, curious
+– 用在難字：passport, curious, guilty
 
 ### bus
 **公車**
@@ -1854,18 +1873,19 @@ be, have, do, can, must…
 **食物**
 - I like this food. ／ 我喜歡這種食物。
 - The food is ready. ／ 食物準備好了。
+– 用在難字：generous, allergic
 
 ### front
 **前面**
 - He stands in front of the class. ／ 他站在全班前面。
 - The table is in front of me. ／ 桌子在我前面。
-– 用在難字：courage
+– 用在難字：courage, embarrassed, awkward
 
 ### game
 **遊戲、比賽**
 - I like this game. ／ 我喜歡這個遊戲。
 - Let us play a game. ／ 我們來玩一個遊戲。
-– 用在難字：confidence
+– 用在難字：confidence, jealous
 
 ### meal
 **一餐**
@@ -1876,7 +1896,7 @@ be, have, do, can, must…
 **藥**
 - I need medicine. ／ 我需要藥。
 - The doctor gives me medicine. ／ 醫生給我藥。
-– 用在難字：prescription
+– 用在難字：prescription, vaccine
 
 ### music
 **音樂**
@@ -1936,12 +1956,13 @@ be, have, do, can, must…
 **火車**
 - I go to the city by train. ／ 我坐火車去城裡。
 - The train comes at six. ／ 火車六點到。
+– 用在難字：commute
 
 ### trip
 **旅行、旅程**
 - This is a long trip. ／ 這是一趟很長的旅程。
 - We go on a trip. ／ 我們去旅行。
-– 用在難字：cancel, luggage
+– 用在難字：cancel, luggage, postpone
 
 ### water
 **水**
@@ -1952,7 +1973,7 @@ be, have, do, can, must…
 **天氣**
 - The weather is good today. ／ 今天天氣很好。
 - The weather is bad. ／ 天氣不好。
-– 用在難字：cancel
+– 用在難字：cancel, postpone
 
 ## 後加核心字 Added to the core（1）
 
@@ -1962,5 +1983,5 @@ be, have, do, can, must…
 **一種、種類**
 - A book is a kind of thing. ／ 書是一種東西。
 - Basketball is a kind of game. ／ 籃球是一種遊戲。
-– 用在難字：deadline, assignment, luggage, arrival, passport, promotion, salary, colleague, mentor, workplace, contract, courage, confidence, obstacle, prescription, mismatch
+– 用在難字：deadline, assignment, luggage, arrival, passport, promotion, salary, colleague, mentor, workplace, contract, courage, confidence, obstacle, prescription, mismatch, embarrassed, jealous, guilty, refund, debt, loan, vaccine, scholarship, lecture, departure, tuition, responsibility, compromise
 

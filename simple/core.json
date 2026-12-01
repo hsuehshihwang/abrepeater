@@ -59,7 +59,25 @@
         "screen",
         "switch",
         "mismatch",
-        "roll"
+        "roll",
+        "embarrassed",
+        "jealous",
+        "guilty",
+        "resign",
+        "refund",
+        "debt",
+        "loan",
+        "surgery",
+        "vaccine",
+        "scholarship",
+        "lecture",
+        "postpone",
+        "departure",
+        "tuition",
+        "priority",
+        "responsibility",
+        "compromise",
+        "hesitate"
       ]
     },
     {
@@ -137,7 +155,8 @@
         "promotion",
         "contract",
         "recover",
-        "roll"
+        "roll",
+        "allergic"
       ]
     },
     {
@@ -184,7 +203,8 @@
         "audio/core/again/ex1.mp3"
       ],
       "used_by": [
-        "recover"
+        "recover",
+        "surgery"
       ]
     },
     {
@@ -231,7 +251,9 @@
         "audio/core/agree/ex2.mp3"
       ],
       "used_by": [
-        "contract"
+        "contract",
+        "negotiate",
+        "compromise"
       ]
     },
     {
@@ -357,7 +379,8 @@
         "assignment",
         "honest",
         "obstacle",
-        "invitation"
+        "invitation",
+        "apology"
       ]
     },
     {
@@ -392,7 +415,18 @@
         "invitation",
         "screen",
         "switch",
-        "roll"
+        "roll",
+        "embarrassed",
+        "jealous",
+        "guilty",
+        "commute",
+        "negotiate",
+        "loan",
+        "surgery",
+        "vaccine",
+        "lecture",
+        "compromise",
+        "persuade"
       ]
     },
     {
@@ -441,7 +475,8 @@
         "audio/core/another/ex1.mp3"
       ],
       "used_by": [
-        "passport"
+        "passport",
+        "jealous"
       ]
     },
     {
@@ -463,7 +498,9 @@
       "audio": [
         "audio/core/any/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "resign"
+      ]
     },
     {
       "word": "anyone",
@@ -503,7 +540,9 @@
       "audio": [
         "audio/core/anything/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "awkward"
+      ]
     },
     {
       "word": "arm",
@@ -648,7 +687,10 @@
         "arrival",
         "promotion",
         "mentor",
-        "recover"
+        "recover",
+        "vaccine",
+        "departure",
+        "tuition"
       ]
     },
     {
@@ -717,7 +759,12 @@
       "audio": [
         "audio/core/back/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "commute",
+        "refund",
+        "debt",
+        "loan"
+      ]
     },
     {
       "word": "bad",
@@ -743,7 +790,11 @@
         "audio/core/bad/ex2.mp3"
       ],
       "used_by": [
-        "cancel"
+        "cancel",
+        "guilty",
+        "refund",
+        "allergic",
+        "postpone"
       ]
     },
     {
@@ -770,7 +821,8 @@
         "audio/core/bag/ex2.mp3"
       ],
       "used_by": [
-        "luggage"
+        "luggage",
+        "refund"
       ]
     },
     {
@@ -857,7 +909,18 @@
         "curious",
         "obstacle",
         "recover",
-        "symptom"
+        "symptom",
+        "embarrassed",
+        "stubborn",
+        "awkward",
+        "generous",
+        "reluctant",
+        "refund",
+        "allergic",
+        "compromise",
+        "hesitate",
+        "interrupt",
+        "apology"
       ]
     },
     {
@@ -880,7 +943,18 @@
       ],
       "used_by": [
         "promotion",
-        "salary"
+        "salary",
+        "jealous",
+        "generous",
+        "guilty",
+        "resign",
+        "refund",
+        "scholarship",
+        "postpone",
+        "priority",
+        "responsibility",
+        "hesitate",
+        "apology"
       ]
     },
     {
@@ -955,7 +1029,9 @@
         "audio/core/before/ex1.mp3"
       ],
       "used_by": [
-        "deadline"
+        "deadline",
+        "debt",
+        "hesitate"
       ]
     },
     {
@@ -1057,11 +1133,7 @@
         "audio/core/better/ex1.mp3",
         "audio/core/better/ex2.mp3"
       ],
-      "used_by": [
-        "promotion",
-        "feedback",
-        "mismatch"
-      ]
+      "used_by": []
     },
     {
       "word": "between",
@@ -1162,7 +1234,9 @@
         "audio/core/body/ex2.mp3"
       ],
       "used_by": [
-        "symptom"
+        "symptom",
+        "surgery",
+        "allergic"
       ]
     },
     {
@@ -1190,7 +1264,8 @@
       ],
       "used_by": [
         "passport",
-        "curious"
+        "curious",
+        "guilty"
       ]
     },
     {
@@ -1213,7 +1288,10 @@
       "audio": [
         "audio/core/both/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "negotiate",
+        "compromise"
+      ]
     },
     {
       "word": "boy",
@@ -1288,7 +1366,9 @@
         "audio/core/brother/ex1.mp3",
         "audio/core/brother/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "jealous"
+      ]
     },
     {
       "word": "bus",
@@ -1334,7 +1414,8 @@
         "audio/core/but/ex1.mp3"
       ],
       "used_by": [
-        "mismatch"
+        "mismatch",
+        "reluctant"
       ]
     },
     {
@@ -1380,7 +1461,9 @@
       "audio": [
         "audio/core/by/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "commute"
+      ]
     },
     {
       "word": "call",
@@ -1435,7 +1518,15 @@
         "prescription",
         "symptom",
         "invitation",
-        "screen"
+        "screen",
+        "negotiate",
+        "withdraw",
+        "invest",
+        "allergic",
+        "scholarship",
+        "tuition",
+        "compromise",
+        "apology"
       ]
     },
     {
@@ -1563,7 +1654,11 @@
         "audio/core/change/ex2.mp3"
       ],
       "used_by": [
-        "switch"
+        "switch",
+        "stubborn",
+        "negotiate",
+        "compromise",
+        "persuade"
       ]
     },
     {
@@ -1590,7 +1685,9 @@
         "audio/core/child/ex2.mp3"
       ],
       "used_by": [
-        "curious"
+        "curious",
+        "vaccine",
+        "responsibility"
       ]
     },
     {
@@ -1667,7 +1764,8 @@
         "audio/core/class/ex2.mp3"
       ],
       "used_by": [
-        "courage"
+        "courage",
+        "lecture"
       ]
     },
     {
@@ -1798,7 +1896,9 @@
       ],
       "used_by": [
         "arrival",
-        "invitation"
+        "invitation",
+        "commute",
+        "persuade"
       ]
     },
     {
@@ -1869,7 +1969,9 @@
         "audio/core/cut/ex1.mp3",
         "audio/core/cut/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "surgery"
+      ]
     },
     {
       "word": "dark",
@@ -1922,7 +2024,9 @@
       "used_by": [
         "deadline",
         "salary",
-        "recover"
+        "recover",
+        "commute",
+        "postpone"
       ]
     },
     {
@@ -2006,7 +2110,20 @@
         "contract",
         "courage",
         "confidence",
-        "honest"
+        "honest",
+        "awkward",
+        "reluctant",
+        "guilty",
+        "commute",
+        "refund",
+        "surgery",
+        "vaccine",
+        "priority",
+        "responsibility",
+        "persuade",
+        "hesitate",
+        "interrupt",
+        "apology"
       ]
     },
     {
@@ -2033,7 +2150,9 @@
         "audio/core/doctor/ex2.mp3"
       ],
       "used_by": [
-        "prescription"
+        "prescription",
+        "surgery",
+        "vaccine"
       ]
     },
     {
@@ -2128,7 +2247,8 @@
       ],
       "used_by": [
         "colleague",
-        "switch"
+        "switch",
+        "negotiate"
       ]
     },
     {
@@ -2224,7 +2344,9 @@
         "audio/core/eat/ex1.mp3",
         "audio/core/eat/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "allergic"
+      ]
     },
     {
       "word": "eight",
@@ -2337,7 +2459,9 @@
         "audio/core/every/ex1.mp3"
       ],
       "used_by": [
-        "salary"
+        "salary",
+        "commute",
+        "invest"
       ]
     },
     {
@@ -2475,7 +2599,9 @@
         "audio/core/family/ex1.mp3",
         "audio/core/family/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "priority"
+      ]
     },
     {
       "word": "fast",
@@ -2551,7 +2677,16 @@
         "audio/core/feel/ex1.mp3",
         "audio/core/feel/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "courage",
+        "confidence",
+        "embarrassed",
+        "jealous",
+        "awkward",
+        "guilty",
+        "allergic",
+        "apology"
+      ]
     },
     {
       "word": "feeling",
@@ -2576,10 +2711,7 @@
         "audio/core/feeling/ex1.mp3",
         "audio/core/feeling/ex2.mp3"
       ],
-      "used_by": [
-        "courage",
-        "confidence"
-      ]
+      "used_by": []
     },
     {
       "word": "find",
@@ -2656,7 +2788,8 @@
         "audio/core/first/ex1.mp3"
       ],
       "used_by": [
-        "salary"
+        "salary",
+        "priority"
       ]
     },
     {
@@ -2702,7 +2835,10 @@
         "audio/core/food/ex1.mp3",
         "audio/core/food/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "generous",
+        "allergic"
+      ]
     },
     {
       "word": "for",
@@ -2728,7 +2864,12 @@
         "salary",
         "mentor",
         "contract",
-        "prescription"
+        "prescription",
+        "invest",
+        "loan",
+        "scholarship",
+        "lecture",
+        "tuition"
       ]
     },
     {
@@ -2802,7 +2943,9 @@
       "used_by": [
         "honest",
         "screen",
-        "roll"
+        "roll",
+        "generous",
+        "persuade"
       ]
     },
     {
@@ -2824,7 +2967,8 @@
         "audio/core/from/ex1.mp3"
       ],
       "used_by": [
-        "honest"
+        "honest",
+        "commute"
       ]
     },
     {
@@ -2851,7 +2995,9 @@
         "audio/core/front/ex2.mp3"
       ],
       "used_by": [
-        "courage"
+        "courage",
+        "embarrassed",
+        "awkward"
       ]
     },
     {
@@ -2903,7 +3049,8 @@
         "audio/core/game/ex2.mp3"
       ],
       "used_by": [
-        "confidence"
+        "confidence",
+        "jealous"
       ]
     },
     {
@@ -2936,7 +3083,12 @@
         "prescription",
         "invitation",
         "screen",
-        "roll"
+        "roll",
+        "refund",
+        "invest",
+        "surgery",
+        "vaccine",
+        "scholarship"
       ]
     },
     {
@@ -2990,7 +3142,15 @@
       "used_by": [
         "assignment",
         "feedback",
-        "prescription"
+        "prescription",
+        "generous",
+        "refund",
+        "debt",
+        "loan",
+        "vaccine",
+        "tuition",
+        "compromise",
+        "apology"
       ]
     },
     {
@@ -3022,7 +3182,10 @@
         "workplace",
         "obstacle",
         "invitation",
-        "screen"
+        "screen",
+        "reluctant",
+        "commute",
+        "scholarship"
       ]
     },
     {
@@ -3050,8 +3213,11 @@
       ],
       "used_by": [
         "promotion",
+        "feedback",
         "respect",
-        "mismatch"
+        "mismatch",
+        "scholarship",
+        "apology"
       ]
     },
     {
@@ -3179,7 +3345,8 @@
       ],
       "used_by": [
         "delay",
-        "cancel"
+        "cancel",
+        "postpone"
       ]
     },
     {
@@ -3205,7 +3372,9 @@
         "audio/core/happy/ex1.mp3",
         "audio/core/happy/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "compromise"
+      ]
     },
     {
       "word": "hard",
@@ -3264,7 +3433,12 @@
         "reservation",
         "mentor",
         "courage",
-        "confidence"
+        "confidence",
+        "jealous",
+        "resign",
+        "debt",
+        "surgery",
+        "lecture"
       ]
     },
     {
@@ -3286,10 +3460,23 @@
         "audio/core/he/ex1.mp3"
       ],
       "used_by": [
+        "salary",
+        "contract",
         "confidence",
         "recover",
+        "invitation",
         "screen",
-        "roll"
+        "roll",
+        "jealous",
+        "stubborn",
+        "generous",
+        "reluctant",
+        "guilty",
+        "debt",
+        "surgery",
+        "responsibility",
+        "persuade",
+        "hesitate"
       ]
     },
     {
@@ -3440,7 +3627,11 @@
         "feedback",
         "mentor",
         "respect",
-        "roll"
+        "roll",
+        "generous",
+        "surgery",
+        "vaccine",
+        "responsibility"
       ]
     },
     {
@@ -3462,11 +3653,7 @@
       "audio": [
         "audio/core/her/ex1.mp3"
       ],
-      "used_by": [
-        "salary",
-        "contract",
-        "invitation"
-      ]
+      "used_by": []
     },
     {
       "word": "here",
@@ -3526,9 +3713,7 @@
       "audio": [
         "audio/core/hi/ex1.mp3"
       ],
-      "used_by": [
-        "screen"
-      ]
+      "used_by": []
     },
     {
       "word": "hide",
@@ -3554,7 +3739,9 @@
         "audio/core/hide/ex2.mp3"
       ],
       "used_by": [
-        "honest"
+        "honest",
+        "embarrassed",
+        "guilty"
       ]
     },
     {
@@ -3621,7 +3808,10 @@
       "audio": [
         "audio/core/his/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "screen",
+        "jealous"
+      ]
     },
     {
       "word": "hold",
@@ -3673,7 +3863,8 @@
       ],
       "used_by": [
         "workplace",
-        "recover"
+        "recover",
+        "commute"
       ]
     },
     {
@@ -3950,7 +4141,37 @@
         "screen",
         "switch",
         "mismatch",
-        "roll"
+        "roll",
+        "embarrassed",
+        "jealous",
+        "stubborn",
+        "awkward",
+        "generous",
+        "reluctant",
+        "guilty",
+        "resign",
+        "commute",
+        "negotiate",
+        "refund",
+        "withdraw",
+        "debt",
+        "invest",
+        "loan",
+        "surgery",
+        "vaccine",
+        "allergic",
+        "scholarship",
+        "lecture",
+        "postpone",
+        "departure",
+        "tuition",
+        "priority",
+        "responsibility",
+        "compromise",
+        "persuade",
+        "hesitate",
+        "interrupt",
+        "apology"
       ]
     },
     {
@@ -4022,7 +4243,8 @@
         "audio/core/important/ex2.mp3"
       ],
       "used_by": [
-        "respect"
+        "respect",
+        "priority"
       ]
     },
     {
@@ -4051,7 +4273,13 @@
         "curious",
         "obstacle",
         "screen",
-        "roll"
+        "roll",
+        "embarrassed",
+        "awkward",
+        "withdraw",
+        "invest",
+        "lecture",
+        "departure"
       ]
     },
     {
@@ -4124,7 +4352,19 @@
         "obstacle",
         "prescription",
         "symptom",
-        "mismatch"
+        "mismatch",
+        "awkward",
+        "reluctant",
+        "withdraw",
+        "debt",
+        "loan",
+        "vaccine",
+        "allergic",
+        "postpone",
+        "priority",
+        "responsibility",
+        "persuade",
+        "hesitate"
       ]
     },
     {
@@ -4174,7 +4414,9 @@
       "used_by": [
         "promotion",
         "workplace",
-        "contract"
+        "contract",
+        "resign",
+        "responsibility"
       ]
     },
     {
@@ -4222,7 +4464,9 @@
       ],
       "used_by": [
         "reservation",
-        "passport"
+        "passport",
+        "stubborn",
+        "refund"
       ]
     },
     {
@@ -4265,7 +4509,20 @@
         "confidence",
         "obstacle",
         "prescription",
-        "mismatch"
+        "mismatch",
+        "embarrassed",
+        "jealous",
+        "guilty",
+        "refund",
+        "debt",
+        "loan",
+        "vaccine",
+        "scholarship",
+        "lecture",
+        "departure",
+        "tuition",
+        "responsibility",
+        "compromise"
       ]
     },
     {
@@ -4319,7 +4576,9 @@
       "used_by": [
         "mentor",
         "curious",
-        "symptom"
+        "symptom",
+        "awkward",
+        "hesitate"
       ]
     },
     {
@@ -4343,9 +4602,7 @@
       ],
       "used_by": [
         "deadline",
-        "delay",
-        "reservation",
-        "feedback"
+        "apology"
       ]
     },
     {
@@ -4366,7 +4623,15 @@
       "audio": [
         "audio/core/later/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "delay",
+        "reservation",
+        "feedback",
+        "invest",
+        "loan",
+        "vaccine",
+        "postpone"
+      ]
     },
     {
       "word": "learn",
@@ -4392,7 +4657,8 @@
         "audio/core/learn/ex2.mp3"
       ],
       "used_by": [
-        "mentor"
+        "mentor",
+        "tuition"
       ]
     },
     {
@@ -4418,7 +4684,11 @@
         "audio/core/leave/ex1.mp3",
         "audio/core/leave/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "reluctant",
+        "resign",
+        "departure"
+      ]
     },
     {
       "word": "left",
@@ -4570,7 +4840,9 @@
         "audio/core/like/ex1.mp3",
         "audio/core/like/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "generous"
+      ]
     },
     {
       "word": "line",
@@ -4620,7 +4892,9 @@
         "audio/core/listen/ex1.mp3",
         "audio/core/listen/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "lecture"
+      ]
     },
     {
       "word": "live",
@@ -4671,7 +4945,8 @@
         "audio/core/long/ex2.mp3"
       ],
       "used_by": [
-        "mentor"
+        "mentor",
+        "lecture"
       ]
     },
     {
@@ -4752,7 +5027,11 @@
         "audio/core/make/ex2.mp3"
       ],
       "used_by": [
-        "delay"
+        "delay",
+        "surgery",
+        "allergic",
+        "compromise",
+        "persuade"
       ]
     },
     {
@@ -4822,7 +5101,9 @@
       "audio": [
         "audio/core/may/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "reluctant"
+      ]
     },
     {
       "word": "me",
@@ -4846,7 +5127,8 @@
         "colleague",
         "feedback",
         "mentor",
-        "prescription"
+        "prescription",
+        "interrupt"
       ]
     },
     {
@@ -4898,7 +5180,8 @@
         "audio/core/medicine/ex2.mp3"
       ],
       "used_by": [
-        "prescription"
+        "prescription",
+        "vaccine"
       ]
     },
     {
@@ -4995,7 +5278,14 @@
         "audio/core/money/ex2.mp3"
       ],
       "used_by": [
-        "salary"
+        "salary",
+        "refund",
+        "withdraw",
+        "debt",
+        "invest",
+        "loan",
+        "scholarship",
+        "tuition"
       ]
     },
     {
@@ -5022,7 +5312,9 @@
         "audio/core/month/ex2.mp3"
       ],
       "used_by": [
-        "salary"
+        "salary",
+        "invest",
+        "tuition"
       ]
     },
     {
@@ -5045,7 +5337,10 @@
         "audio/core/more/ex1.mp3"
       ],
       "used_by": [
-        "curious"
+        "curious",
+        "resign",
+        "invest",
+        "priority"
       ]
     },
     {
@@ -5071,7 +5366,12 @@
         "audio/core/morning/ex1.mp3",
         "audio/core/morning/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "commute",
+        "withdraw",
+        "lecture",
+        "departure"
+      ]
     },
     {
       "word": "mother",
@@ -5146,7 +5446,9 @@
         "audio/core/move/ex1.mp3",
         "audio/core/move/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "postpone"
+      ]
     },
     {
       "word": "much",
@@ -5219,7 +5521,14 @@
         "deadline",
         "assignment",
         "contract",
-        "cooperate"
+        "cooperate",
+        "reluctant",
+        "debt",
+        "allergic",
+        "tuition",
+        "priority",
+        "responsibility",
+        "interrupt"
       ]
     },
     {
@@ -5244,7 +5553,8 @@
         "colleague",
         "feedback",
         "mentor",
-        "workplace"
+        "workplace",
+        "priority"
       ]
     },
     {
@@ -5271,7 +5581,8 @@
         "audio/core/name/ex2.mp3"
       ],
       "used_by": [
-        "contract"
+        "contract",
+        "embarrassed"
       ]
     },
     {
@@ -5320,7 +5631,8 @@
         "audio/core/need/ex2.mp3"
       ],
       "used_by": [
-        "passport"
+        "passport",
+        "loan"
       ]
     },
     {
@@ -5369,7 +5681,9 @@
       "used_by": [
         "contract",
         "confidence",
-        "switch"
+        "switch",
+        "jealous",
+        "resign"
       ]
     },
     {
@@ -5461,7 +5775,10 @@
       "audio": [
         "audio/core/no/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "stubborn",
+        "awkward"
+      ]
     },
     {
       "word": "nose",
@@ -5510,7 +5827,17 @@
         "cancel",
         "mentor",
         "honest",
-        "mismatch"
+        "mismatch",
+        "stubborn",
+        "awkward",
+        "reluctant",
+        "resign",
+        "refund",
+        "vaccine",
+        "allergic",
+        "postpone",
+        "hesitate",
+        "interrupt"
       ]
     },
     {
@@ -5552,7 +5879,12 @@
         "audio/core/now/ex1.mp3"
       ],
       "used_by": [
-        "switch"
+        "switch",
+        "debt",
+        "invest",
+        "loan",
+        "surgery",
+        "postpone"
       ]
     },
     {
@@ -5614,7 +5946,21 @@
         "confidence",
         "obstacle",
         "prescription",
-        "mismatch"
+        "mismatch",
+        "embarrassed",
+        "jealous",
+        "awkward",
+        "guilty",
+        "refund",
+        "debt",
+        "loan",
+        "vaccine",
+        "scholarship",
+        "lecture",
+        "departure",
+        "tuition",
+        "responsibility",
+        "compromise"
       ]
     },
     {
@@ -5753,7 +6099,10 @@
         "salary",
         "feedback",
         "contract",
-        "obstacle"
+        "obstacle",
+        "negotiate",
+        "surgery",
+        "postpone"
       ]
     },
     {
@@ -5796,7 +6145,8 @@
         "audio/core/one/ex1.mp3"
       ],
       "used_by": [
-        "mismatch"
+        "mismatch",
+        "awkward"
       ]
     },
     {
@@ -5870,7 +6220,9 @@
         "reservation",
         "recover",
         "screen",
-        "mismatch"
+        "mismatch",
+        "awkward",
+        "allergic"
       ]
     },
     {
@@ -5893,7 +6245,10 @@
       ],
       "used_by": [
         "colleague",
-        "respect"
+        "respect",
+        "stubborn",
+        "generous",
+        "priority"
       ]
     },
     {
@@ -5916,7 +6271,8 @@
       ],
       "used_by": [
         "delay",
-        "arrival"
+        "arrival",
+        "departure"
       ]
     },
     {
@@ -5957,7 +6313,9 @@
       "audio": [
         "audio/core/out/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "withdraw"
+      ]
     },
     {
       "word": "outside",
@@ -6150,7 +6508,10 @@
         "audio/core/pay/ex1.mp3",
         "audio/core/pay/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "loan",
+        "tuition"
+      ]
     },
     {
       "word": "people",
@@ -6175,7 +6536,19 @@
         "audio/core/people/ex1.mp3",
         "audio/core/people/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "feedback",
+        "contract",
+        "respect",
+        "honest",
+        "cooperate",
+        "embarrassed",
+        "stubborn",
+        "awkward",
+        "generous",
+        "negotiate",
+        "compromise"
+      ]
     },
     {
       "word": "person",
@@ -6202,13 +6575,11 @@
       ],
       "used_by": [
         "colleague",
-        "feedback",
         "mentor",
-        "contract",
         "respect",
-        "honest",
-        "cooperate",
-        "switch"
+        "switch",
+        "jealous",
+        "negotiate"
       ]
     },
     {
@@ -6316,7 +6687,8 @@
         "passport",
         "colleague",
         "workplace",
-        "roll"
+        "roll",
+        "departure"
       ]
     },
     {
@@ -6344,7 +6716,11 @@
       ],
       "used_by": [
         "delay",
-        "cancel"
+        "cancel",
+        "stubborn",
+        "negotiate",
+        "postpone",
+        "compromise"
       ]
     },
     {
@@ -6400,9 +6776,7 @@
         "audio/core/play/ex1.mp3",
         "audio/core/play/ex2.mp3"
       ],
-      "used_by": [
-        "mismatch"
-      ]
+      "used_by": []
     },
     {
       "word": "player",
@@ -6428,7 +6802,8 @@
         "audio/core/player/ex2.mp3"
       ],
       "used_by": [
-        "switch"
+        "switch",
+        "mismatch"
       ]
     },
     {
@@ -6450,7 +6825,8 @@
         "audio/core/please/ex1.mp3"
       ],
       "used_by": [
-        "luggage"
+        "luggage",
+        "interrupt"
       ]
     },
     {
@@ -6501,7 +6877,9 @@
         "audio/core/put/ex1.mp3",
         "audio/core/put/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "invest"
+      ]
     },
     {
       "word": "quiet",
@@ -6604,7 +6982,9 @@
         "audio/core/ready/ex1.mp3",
         "audio/core/ready/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "hesitate"
+      ]
     },
     {
       "word": "remember",
@@ -6794,7 +7174,13 @@
       ],
       "used_by": [
         "contract",
-        "honest"
+        "honest",
+        "embarrassed",
+        "stubborn",
+        "awkward",
+        "resign",
+        "hesitate",
+        "apology"
       ]
     },
     {
@@ -6820,7 +7206,12 @@
         "audio/core/school/ex1.mp3",
         "audio/core/school/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "loan",
+        "vaccine",
+        "scholarship",
+        "tuition"
+      ]
     },
     {
       "word": "see",
@@ -6916,7 +7307,14 @@
         "promotion",
         "salary",
         "contract",
-        "courage"
+        "courage",
+        "stubborn",
+        "generous",
+        "resign",
+        "invest",
+        "allergic",
+        "scholarship",
+        "persuade"
       ]
     },
     {
@@ -6943,7 +7341,9 @@
         "audio/core/short/ex1.mp3",
         "audio/core/short/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "hesitate"
+      ]
     },
     {
       "word": "should",
@@ -7018,7 +7418,8 @@
       ],
       "used_by": [
         "recover",
-        "symptom"
+        "symptom",
+        "vaccine"
       ]
     },
     {
@@ -7094,7 +7495,9 @@
         "audio/core/sit/ex1.mp3",
         "audio/core/sit/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "lecture"
+      ]
     },
     {
       "word": "six",
@@ -7115,7 +7518,8 @@
         "audio/core/six/ex1.mp3"
       ],
       "used_by": [
-        "arrival"
+        "arrival",
+        "departure"
       ]
     },
     {
@@ -7256,7 +7660,22 @@
         "invitation",
         "screen",
         "switch",
-        "mismatch"
+        "mismatch",
+        "stubborn",
+        "generous",
+        "negotiate",
+        "withdraw",
+        "debt",
+        "invest",
+        "vaccine",
+        "allergic",
+        "scholarship",
+        "tuition",
+        "priority",
+        "compromise",
+        "persuade",
+        "interrupt",
+        "apology"
       ]
     },
     {
@@ -7278,7 +7697,11 @@
       "audio": [
         "audio/core/some/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "invest",
+        "allergic",
+        "compromise"
+      ]
     },
     {
       "word": "someone",
@@ -7299,7 +7722,8 @@
         "audio/core/someone/ex1.mp3"
       ],
       "used_by": [
-        "invitation"
+        "invitation",
+        "persuade"
       ]
     },
     {
@@ -7322,7 +7746,13 @@
       ],
       "used_by": [
         "delay",
-        "courage"
+        "courage",
+        "jealous",
+        "reluctant",
+        "guilty",
+        "negotiate",
+        "persuade",
+        "apology"
       ]
     },
     {
@@ -7363,7 +7793,9 @@
       "audio": [
         "audio/core/sorry/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "apology"
+      ]
     },
     {
       "word": "speak",
@@ -7389,7 +7821,11 @@
         "audio/core/speak/ex2.mp3"
       ],
       "used_by": [
-        "courage"
+        "courage",
+        "negotiate",
+        "lecture",
+        "persuade",
+        "interrupt"
       ]
     },
     {
@@ -7471,7 +7907,9 @@
         "audio/core/start/ex1.mp3",
         "audio/core/start/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "interrupt"
+      ]
     },
     {
       "word": "stay",
@@ -7496,7 +7934,9 @@
         "audio/core/stay/ex1.mp3",
         "audio/core/stay/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "priority"
+      ]
     },
     {
       "word": "stop",
@@ -7523,7 +7963,8 @@
         "audio/core/stop/ex2.mp3"
       ],
       "used_by": [
-        "cancel"
+        "cancel",
+        "interrupt"
       ]
     },
     {
@@ -7704,7 +8145,11 @@
         "audio/core/take/ex2.mp3"
       ],
       "used_by": [
-        "luggage"
+        "luggage",
+        "withdraw",
+        "debt",
+        "loan",
+        "allergic"
       ]
     },
     {
@@ -7785,7 +8230,8 @@
       ],
       "used_by": [
         "assignment",
-        "feedback"
+        "feedback",
+        "lecture"
       ]
     },
     {
@@ -7881,7 +8327,8 @@
         "audio/core/than/ex1.mp3"
       ],
       "used_by": [
-        "delay"
+        "delay",
+        "priority"
       ]
     },
     {
@@ -7946,7 +8393,8 @@
       ],
       "used_by": [
         "symptom",
-        "invitation"
+        "invitation",
+        "apology"
       ]
     },
     {
@@ -7990,7 +8438,22 @@
         "screen",
         "switch",
         "mismatch",
-        "roll"
+        "roll",
+        "embarrassed",
+        "negotiate",
+        "refund",
+        "withdraw",
+        "debt",
+        "surgery",
+        "vaccine",
+        "allergic",
+        "lecture",
+        "postpone",
+        "departure",
+        "tuition",
+        "priority",
+        "responsibility",
+        "compromise"
       ]
     },
     {
@@ -8034,7 +8497,9 @@
         "audio/core/them/ex1.mp3"
       ],
       "used_by": [
-        "respect"
+        "respect",
+        "priority",
+        "persuade"
       ]
     },
     {
@@ -8055,7 +8520,10 @@
       "audio": [
         "audio/core/then/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "negotiate",
+        "hesitate"
+      ]
     },
     {
       "word": "there",
@@ -8076,7 +8544,8 @@
         "audio/core/there/ex1.mp3"
       ],
       "used_by": [
-        "workplace"
+        "workplace",
+        "resign"
       ]
     },
     {
@@ -8128,7 +8597,15 @@
         "mentor",
         "respect",
         "cooperate",
-        "invitation"
+        "invitation",
+        "jealous",
+        "negotiate",
+        "refund",
+        "postpone",
+        "compromise",
+        "persuade",
+        "interrupt",
+        "apology"
       ]
     },
     {
@@ -8155,7 +8632,9 @@
         "audio/core/thing/ex2.mp3"
       ],
       "used_by": [
-        "honest"
+        "honest",
+        "generous",
+        "priority"
       ]
     },
     {
@@ -8182,7 +8661,8 @@
         "audio/core/think/ex2.mp3"
       ],
       "used_by": [
-        "respect"
+        "respect",
+        "guilty"
       ]
     },
     {
@@ -8212,7 +8692,21 @@
         "feedback",
         "mentor",
         "cooperate",
-        "prescription"
+        "prescription",
+        "embarrassed",
+        "jealous",
+        "awkward",
+        "guilty",
+        "commute",
+        "debt",
+        "loan",
+        "allergic",
+        "scholarship",
+        "departure",
+        "tuition",
+        "priority",
+        "responsibility",
+        "apology"
       ]
     },
     {
@@ -8305,7 +8799,11 @@
       "used_by": [
         "reservation",
         "arrival",
-        "mentor"
+        "mentor",
+        "lecture",
+        "postpone",
+        "departure",
+        "hesitate"
       ]
     },
     {
@@ -8372,7 +8870,27 @@
         "invitation",
         "screen",
         "switch",
-        "roll"
+        "roll",
+        "embarrassed",
+        "stubborn",
+        "awkward",
+        "generous",
+        "reluctant",
+        "resign",
+        "commute",
+        "negotiate",
+        "withdraw",
+        "invest",
+        "loan",
+        "surgery",
+        "vaccine",
+        "allergic",
+        "scholarship",
+        "postpone",
+        "responsibility",
+        "persuade",
+        "hesitate",
+        "interrupt"
       ]
     },
     {
@@ -8534,7 +9052,9 @@
         "audio/core/train/ex1.mp3",
         "audio/core/train/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "commute"
+      ]
     },
     {
       "word": "tree",
@@ -8588,7 +9108,8 @@
       ],
       "used_by": [
         "cancel",
-        "luggage"
+        "luggage",
+        "postpone"
       ]
     },
     {
@@ -8794,7 +9315,9 @@
       "audio": [
         "audio/core/us/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "compromise"
+      ]
     },
     {
       "word": "use",
@@ -8820,7 +9343,8 @@
         "audio/core/use/ex2.mp3"
       ],
       "used_by": [
-        "reservation"
+        "reservation",
+        "withdraw"
       ]
     },
     {
@@ -8890,7 +9414,9 @@
         "audio/core/wait/ex1.mp3",
         "audio/core/wait/ex2.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "hesitate"
+      ]
     },
     {
       "word": "wake",
@@ -8969,7 +9495,13 @@
         "audio/core/want/ex2.mp3"
       ],
       "used_by": [
-        "curious"
+        "curious",
+        "embarrassed",
+        "jealous",
+        "generous",
+        "reluctant",
+        "negotiate",
+        "persuade"
       ]
     },
     {
@@ -9100,7 +9632,10 @@
         "reservation",
         "respect",
         "obstacle",
-        "cooperate"
+        "cooperate",
+        "negotiate",
+        "lecture",
+        "compromise"
       ]
     },
     {
@@ -9152,7 +9687,8 @@
         "audio/core/weather/ex2.mp3"
       ],
       "used_by": [
-        "cancel"
+        "cancel",
+        "postpone"
       ]
     },
     {
@@ -9226,7 +9762,8 @@
       ],
       "used_by": [
         "confidence",
-        "recover"
+        "recover",
+        "surgery"
       ]
     },
     {
@@ -9251,7 +9788,10 @@
       "used_by": [
         "mentor",
         "contract",
-        "honest"
+        "honest",
+        "jealous",
+        "awkward",
+        "hesitate"
       ]
     },
     {
@@ -9283,7 +9823,15 @@
         "courage",
         "confidence",
         "honest",
-        "mismatch"
+        "mismatch",
+        "embarrassed",
+        "jealous",
+        "stubborn",
+        "awkward",
+        "guilty",
+        "departure",
+        "interrupt",
+        "apology"
       ]
     },
     {
@@ -9414,7 +9962,10 @@
       "used_by": [
         "delay",
         "cancel",
-        "recover"
+        "recover",
+        "stubborn",
+        "resign",
+        "postpone"
       ]
     },
     {
@@ -9490,7 +10041,9 @@
         "passport",
         "colleague",
         "switch",
-        "mismatch"
+        "mismatch",
+        "priority",
+        "persuade"
       ]
     },
     {
@@ -9543,7 +10096,8 @@
       ],
       "used_by": [
         "feedback",
-        "invitation"
+        "invitation",
+        "apology"
       ]
     },
     {
@@ -9580,7 +10134,12 @@
         "mentor",
         "workplace",
         "confidence",
-        "cooperate"
+        "cooperate",
+        "resign",
+        "commute",
+        "surgery",
+        "scholarship",
+        "responsibility"
       ]
     },
     {
@@ -9707,7 +10266,10 @@
         "audio/core/wrong/ex2.mp3"
       ],
       "used_by": [
-        "honest"
+        "honest",
+        "embarrassed",
+        "guilty",
+        "apology"
       ]
     },
     {
@@ -9755,7 +10317,9 @@
       "audio": [
         "audio/core/yes/ex1.mp3"
       ],
-      "used_by": []
+      "used_by": [
+        "hesitate"
+      ]
     },
     {
       "word": "yesterday",
@@ -9822,7 +10386,35 @@
         "invitation",
         "screen",
         "switch",
-        "roll"
+        "roll",
+        "embarrassed",
+        "jealous",
+        "stubborn",
+        "awkward",
+        "generous",
+        "reluctant",
+        "guilty",
+        "resign",
+        "commute",
+        "refund",
+        "withdraw",
+        "debt",
+        "invest",
+        "loan",
+        "surgery",
+        "vaccine",
+        "allergic",
+        "scholarship",
+        "lecture",
+        "departure",
+        "tuition",
+        "priority",
+        "responsibility",
+        "compromise",
+        "persuade",
+        "hesitate",
+        "interrupt",
+        "apology"
       ]
     },
     {
@@ -9879,7 +10471,15 @@
         "contract",
         "obstacle",
         "symptom",
-        "screen"
+        "screen",
+        "stubborn",
+        "resign",
+        "refund",
+        "withdraw",
+        "surgery",
+        "allergic",
+        "scholarship",
+        "responsibility"
       ]
     },
     {
