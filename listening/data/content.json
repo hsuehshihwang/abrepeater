@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "voice": "en-US-JennyNeural",
+    "rate": "-15%",
+    "how_to_add": "Append an object to interviews or rounds. Do not edit app.js. Every object needs a unique id and a date field in YYYY-MM-DD; the page shows that date. Interview objects need lines (speaker, text, audio), questions (text, audio), and answer. Round objects need items. Each item needs prompt, audio, answer, answer_zh, and answer_audio. To record a clip, set speak to the words to say (or text, for a line) and voice only if it is not en-US-JennyNeural. From the repo root run: python3 listening/build_audio.py That writes any missing mp3 and leaves existing files alone. A round is played as: each item audio, Listen again, the same audios, Here are the answers, then each answer_audio. New rounds are picked up in array order, each with its own date."
+  },
+  "cues": {
+    "again": {
+      "speak": "Listen again.",
+      "audio": "audio/cues/again.mp3"
+    },
+    "answers": {
+      "speak": "Here are the answers.",
+      "audio": "audio/cues/answers.mp3"
+    }
+  },
+  "interviews": [
+    {
+      "id": "01",
+      "date": "2026-12-02",
+      "title": "Mr. Lin",
+      "lines": [
+        {
+          "speaker": "Interviewer",
+          "text": "Good morning, Mr. Lin.",
+          "audio": "audio/interviews/01/01.mp3"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Thank you for coming in today.",
+          "audio": "audio/interviews/01/02.mp3"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "Can you tell me why you want to work for our company?",
+          "audio": "audio/interviews/01/03.mp3"
+        },
+        {
+          "speaker": "Mr. Lin",
+          "text": "Good morning.",
+          "audio": "audio/interviews/01/04.mp3",
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "speaker": "Mr. Lin",
+          "text": "I have worked as a sales manager for five years.",
+          "audio": "audio/interviews/01/05.mp3",
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "speaker": "Mr. Lin",
+          "text": "I want to join your company because you are growing fast, and I would like to lead a bigger team.",
+          "audio": "audio/interviews/01/06.mp3",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "questions": [
+        {
+          "text": "How many years has Mr. Lin worked as a sales manager, and why does he want to join the company?",
+          "speak": "Question. How many years has Mr. Lin worked as a sales manager, and why does he want to join the company?",
+          "audio": "audio/interviews/01/q1.mp3"
+        }
+      ],
+      "answer": "Five years; the company is growing fast and he wants to lead a bigger team."
+    },
+    {
+      "id": "02",
+      "date": "2026-12-02",
+      "title": "Ms. Chen",
+      "lines": [
+        {
+          "speaker": "Interviewer",
+          "text": "Thank you, Ms. Chen.",
+          "audio": "audio/interviews/02/01.mp3"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "I see you left your last job in March.",
+          "audio": "audio/interviews/02/02.mp3"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "What have you been doing since then?",
+          "audio": "audio/interviews/02/03.mp3"
+        },
+        {
+          "speaker": "Ms. Chen",
+          "text": "After I left, I took a three month course in digital marketing, because I realized online sales are becoming more important.",
+          "audio": "audio/interviews/02/04.mp3",
+          "voice": "en-US-AriaNeural"
+        },
+        {
+          "speaker": "Ms. Chen",
+          "text": "I also helped my friend's small bakery build its website, and their orders went up by about thirty percent.",
+          "audio": "audio/interviews/02/05.mp3",
+          "voice": "en-US-AriaNeural"
+        }
+      ],
+      "questions": [
+        {
+          "text": "What did Ms. Chen study after she left her job, and for how long?",
+          "speak": "Question one. What did Ms. Chen study after she left her job, and for how long?",
+          "audio": "audio/interviews/02/q1.mp3"
+        },
+        {
+          "text": "How did she help her friend's bakery, and what was the result?",
+          "speak": "Question two. How did she help her friend's bakery, and what was the result?",
+          "audio": "audio/interviews/02/q2.mp3"
+        }
+      ],
+      "answer": "A three-month digital marketing course; she built the bakery's website and orders rose about 30%."
+    },
+    {
+      "id": "03",
+      "date": "2026-12-02",
+      "title": "Mr. Wang",
+      "lines": [
+        {
+          "speaker": "Interviewer",
+          "text": "Mr. Wang, our team often works with clients in Japan and the United States, so you may need to join online meetings late at night or early in the morning.",
+          "audio": "audio/interviews/03/01.mp3"
+        },
+        {
+          "speaker": "Interviewer",
+          "text": "How do you feel about that?",
+          "audio": "audio/interviews/03/02.mp3"
+        },
+        {
+          "speaker": "Mr. Wang",
+          "text": "That's not a problem for me.",
+          "audio": "audio/interviews/03/03.mp3",
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "speaker": "Mr. Wang",
+          "text": "In my current job, I have a weekly call with our partners in California every Tuesday night.",
+          "audio": "audio/interviews/03/04.mp3",
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "speaker": "Mr. Wang",
+          "text": "I usually prepare my notes in the afternoon, so I stay focused during the meeting.",
+          "audio": "audio/interviews/03/05.mp3",
+          "voice": "en-US-GuyNeural"
+        },
+        {
+          "speaker": "Mr. Wang",
+          "text": "Also, my family understands, because my wife works in an international company too.",
+          "audio": "audio/interviews/03/06.mp3",
+          "voice": "en-US-GuyNeural"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Which two countries does the team often work with?",
+          "speak": "Question one. Which two countries does the team often work with?",
+          "audio": "audio/interviews/03/q1.mp3"
+        },
+        {
+          "text": "When does Mr. Wang have his weekly call now, and how does he prepare?",
+          "speak": "Question two. When does Mr. Wang have his weekly call now, and how does he prepare?",
+          "audio": "audio/interviews/03/q2.mp3"
+        }
+      ],
+      "answer": "Japan and the United States; every Tuesday night, he prepares notes in the afternoon."
+    }
+  ],
+  "rounds": [
+    {
+      "id": "01",
+      "date": "2026-12-04",
+      "title": "Round 1",
+      "items": [
+        {
+          "prompt": "a meeting where a company asks you questions to decide if they will hire you",
+          "speak": "Question one. A meeting where a company asks you questions to decide if they will hire you.",
+          "audio": "audio/rounds/01/q1.mp3",
+          "answer": "interview",
+          "answer_zh": "面試",
+          "answer_speak": "One. Interview.",
+          "answer_audio": "audio/rounds/01/a1.mp3"
+        },
+        {
+          "prompt": "the money you get every month for your job",
+          "speak": "Question two. The money you get every month for your job.",
+          "audio": "audio/rounds/01/q2.mp3",
+          "answer": "salary",
+          "answer_zh": "薪水",
+          "answer_speak": "Two. Salary.",
+          "answer_audio": "audio/rounds/01/a2.mp3"
+        },
+        {
+          "prompt": "to arrive later than the planned time, e.g. the bus was ___ this morning",
+          "speak": "Question three. To arrive later than the planned time, for example, the bus was blank this morning.",
+          "audio": "audio/rounds/01/q3.mp3",
+          "answer": "late",
+          "answer_zh": "遲到",
+          "answer_speak": "Three. Late.",
+          "answer_audio": "audio/rounds/01/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "date": "2026-12-04",
+      "title": "Round 2",
+      "items": [
+        {
+          "prompt": "a written document listing your education, skills and work experience that you send when applying for a job",
+          "speak": "Question one. A written document listing your education, skills and work experience that you send when applying for a job.",
+          "audio": "audio/rounds/02/q1.mp3",
+          "answer": "resume",
+          "answer_zh": "履歷",
+          "answer_speak": "One. Resume.",
+          "answer_audio": "audio/rounds/02/a1.mp3"
+        },
+        {
+          "prompt": "the person in charge of you at work",
+          "speak": "Question two. The person in charge of you at work.",
+          "audio": "audio/rounds/02/q2.mp3",
+          "answer": "boss / supervisor",
+          "answer_zh": "老闆／主管",
+          "answer_speak": "Two. Boss, or supervisor.",
+          "answer_audio": "audio/rounds/02/a2.mp3"
+        },
+        {
+          "prompt": "a small paper from a shop showing what you bought and paid",
+          "speak": "Question three. A small paper from a shop showing what you bought and paid.",
+          "audio": "audio/rounds/02/q3.mp3",
+          "answer": "receipt",
+          "answer_zh": "收據",
+          "answer_speak": "Three. Receipt.",
+          "answer_audio": "audio/rounds/02/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "date": "2026-12-04",
+      "title": "Round 3",
+      "items": [
+        {
+          "prompt": "the last day or time by which you must finish work",
+          "speak": "Question one. The last day or time by which you must finish work.",
+          "audio": "audio/rounds/03/q1.mp3",
+          "answer": "deadline",
+          "answer_zh": "截止日期",
+          "answer_speak": "One. Deadline.",
+          "answer_audio": "audio/rounds/03/a1.mp3"
+        },
+        {
+          "prompt": "the trip you take every day between home and workplace",
+          "speak": "Question two. The trip you take every day between home and workplace.",
+          "audio": "audio/rounds/03/q2.mp3",
+          "answer": "commute",
+          "answer_zh": "通勤",
+          "answer_speak": "Two. Commute.",
+          "answer_audio": "audio/rounds/03/a2.mp3"
+        },
+        {
+          "prompt": "a planned time to meet someone, e.g. at the doctor's office",
+          "speak": "Question three. A planned time to meet someone, for example, at the doctor's office.",
+          "audio": "audio/rounds/03/q3.mp3",
+          "answer": "appointment",
+          "answer_zh": "預約",
+          "answer_speak": "Three. Appointment.",
+          "answer_audio": "audio/rounds/03/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "date": "2026-12-04",
+      "title": "Round 4",
+      "items": [
+        {
+          "prompt": "when your company gives you a higher position and usually more pay",
+          "speak": "Question one. When your company gives you a higher position and usually more pay.",
+          "audio": "audio/rounds/04/q1.mp3",
+          "answer": "promotion",
+          "answer_zh": "升遷",
+          "answer_speak": "One. Promotion.",
+          "answer_audio": "audio/rounds/04/a1.mp3"
+        },
+        {
+          "prompt": "a person who works with you in the same company",
+          "speak": "Question two. A person who works with you in the same company.",
+          "audio": "audio/rounds/04/q2.mp3",
+          "answer": "colleague / coworker",
+          "answer_zh": "同事",
+          "answer_speak": "Two. Colleague, or coworker.",
+          "answer_audio": "audio/rounds/04/a2.mp3"
+        },
+        {
+          "prompt": "food and household items you buy at a supermarket",
+          "speak": "Question three. Food and household items you buy at a supermarket.",
+          "audio": "audio/rounds/04/q3.mp3",
+          "answer": "groceries",
+          "answer_zh": "食品雜貨",
+          "answer_speak": "Three. Groceries.",
+          "answer_audio": "audio/rounds/04/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "date": "2026-12-04",
+      "title": "Round 5",
+      "items": [
+        {
+          "prompt": "extra hours worked after the normal workday, often for extra pay",
+          "speak": "Question one. Extra hours worked after the normal workday, often for extra pay.",
+          "audio": "audio/rounds/05/q1.mp3",
+          "answer": "overtime",
+          "answer_zh": "加班",
+          "answer_speak": "One. Overtime.",
+          "answer_audio": "audio/rounds/05/a1.mp3"
+        },
+        {
+          "prompt": "a lower price than usual",
+          "speak": "Question two. A lower price than usual.",
+          "audio": "audio/rounds/05/q2.mp3",
+          "answer": "discount",
+          "answer_zh": "折扣",
+          "answer_speak": "Two. Discount.",
+          "answer_audio": "audio/rounds/05/a2.mp3"
+        },
+        {
+          "prompt": "to officially leave your job",
+          "speak": "Question three. To officially leave your job.",
+          "audio": "audio/rounds/05/q3.mp3",
+          "answer": "resign / quit",
+          "answer_zh": "辭職",
+          "answer_speak": "Three. Resign, or quit.",
+          "answer_audio": "audio/rounds/05/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "date": "2026-12-04",
+      "title": "Round 6",
+      "items": [
+        {
+          "prompt": "extra money from your company on top of regular pay, often at year end",
+          "speak": "Question one. Extra money from your company on top of regular pay, often at year end.",
+          "audio": "audio/rounds/06/q1.mp3",
+          "answer": "bonus",
+          "answer_zh": "獎金",
+          "answer_speak": "One. Bonus.",
+          "answer_audio": "audio/rounds/06/a1.mp3"
+        },
+        {
+          "prompt": "money a shop gives back when you return something",
+          "speak": "Question two. Money a shop gives back when you return something.",
+          "audio": "audio/rounds/06/q2.mp3",
+          "answer": "refund",
+          "answer_zh": "退款",
+          "answer_speak": "Two. Refund.",
+          "answer_audio": "audio/rounds/06/a2.mp3"
+        },
+        {
+          "prompt": "a set period when a group of workers is scheduled, e.g. the night ___",
+          "speak": "Question three. A set period when a group of workers is scheduled, for example, the night blank.",
+          "audio": "audio/rounds/06/q3.mp3",
+          "answer": "shift",
+          "answer_zh": "班次",
+          "answer_speak": "Three. Shift.",
+          "answer_audio": "audio/rounds/06/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "date": "2026-12-04",
+      "title": "Round 7",
+      "items": [
+        {
+          "prompt": "a person or company that pays your company for work or products",
+          "speak": "Question one. A person or company that pays your company for work or products.",
+          "audio": "audio/rounds/07/q1.mp3",
+          "answer": "client / customer",
+          "answer_zh": "客戶／顧客",
+          "answer_speak": "One. Client, or customer.",
+          "answer_audio": "audio/rounds/07/a1.mp3"
+        },
+        {
+          "prompt": "a formal talk at work, often with slides",
+          "speak": "Question two. A formal talk at work, often with slides.",
+          "audio": "audio/rounds/07/q2.mp3",
+          "answer": "presentation",
+          "answer_zh": "簡報",
+          "answer_speak": "Two. Presentation.",
+          "answer_audio": "audio/rounds/07/a2.mp3"
+        },
+        {
+          "prompt": "a shop where you buy medicine",
+          "speak": "Question three. A shop where you buy medicine.",
+          "audio": "audio/rounds/07/q3.mp3",
+          "answer": "pharmacy",
+          "answer_zh": "藥局",
+          "answer_speak": "Three. Pharmacy.",
+          "answer_audio": "audio/rounds/07/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "date": "2026-12-04",
+      "title": "Round 8",
+      "items": [
+        {
+          "prompt": "a short break in the middle of the workday when you eat",
+          "speak": "Question one. A short break in the middle of the workday when you eat.",
+          "audio": "audio/rounds/08/q1.mp3",
+          "answer": "lunch break",
+          "answer_zh": "午休",
+          "answer_speak": "One. Lunch break.",
+          "answer_audio": "audio/rounds/08/a1.mp3"
+        },
+        {
+          "prompt": "the person who owns a house or apartment and lets you live there for rent",
+          "speak": "Question two. The person who owns a house or apartment and lets you live there for rent.",
+          "audio": "audio/rounds/08/q2.mp3",
+          "answer": "landlord",
+          "answer_zh": "房東",
+          "answer_speak": "Two. Landlord.",
+          "answer_audio": "audio/rounds/08/a2.mp3"
+        },
+        {
+          "prompt": "a group of people who work together on the same project",
+          "speak": "Question three. A group of people who work together on the same project.",
+          "audio": "audio/rounds/08/q3.mp3",
+          "answer": "team",
+          "answer_zh": "團隊",
+          "answer_speak": "Three. Team.",
+          "answer_audio": "audio/rounds/08/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "date": "2026-12-04",
+      "title": "Round 9",
+      "items": [
+        {
+          "prompt": "a written legal agreement between you and a company, e.g. about your job or a business deal",
+          "speak": "Question one. A written legal agreement between you and a company, for example, about your job or a business deal.",
+          "audio": "audio/rounds/09/q1.mp3",
+          "answer": "contract",
+          "answer_zh": "合約",
+          "answer_speak": "One. Contract.",
+          "answer_audio": "audio/rounds/09/a1.mp3"
+        },
+        {
+          "prompt": "an arrangement made in advance for a table at a restaurant or a room at a hotel",
+          "speak": "Question two. An arrangement made in advance for a table at a restaurant or a room at a hotel.",
+          "audio": "audio/rounds/09/q2.mp3",
+          "answer": "reservation",
+          "answer_zh": "預約／訂位",
+          "answer_speak": "Two. Reservation.",
+          "answer_audio": "audio/rounds/09/a2.mp3"
+        },
+        {
+          "prompt": "the extra things a company gives you besides pay, such as health insurance or paid vacation",
+          "speak": "Question three. The extra things a company gives you besides pay, such as health insurance or paid vacation.",
+          "audio": "audio/rounds/09/q3.mp3",
+          "answer": "benefits",
+          "answer_zh": "福利",
+          "answer_speak": "Three. Benefits.",
+          "answer_audio": "audio/rounds/09/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "date": "2026-12-04",
+      "title": "Round 10",
+      "items": [
+        {
+          "prompt": "a person who is applying for a job, e.g. the company interviewed five ___ for the position",
+          "speak": "Question one. A person who is applying for a job, for example, the company interviewed five blank for the position.",
+          "audio": "audio/rounds/10/q1.mp3",
+          "answer": "candidate / applicant",
+          "answer_zh": "應徵者",
+          "answer_speak": "One. Candidate, or applicant.",
+          "answer_audio": "audio/rounds/10/a1.mp3"
+        },
+        {
+          "prompt": "the money you pay every month to live in a house or apartment you do not own",
+          "speak": "Question two. The money you pay every month to live in a house or apartment you do not own.",
+          "audio": "audio/rounds/10/q2.mp3",
+          "answer": "rent",
+          "answer_zh": "房租",
+          "answer_speak": "Two. Rent.",
+          "answer_audio": "audio/rounds/10/a2.mp3"
+        },
+        {
+          "prompt": "a period of time when you do not go to work, e.g. a two-week trip in the summer",
+          "speak": "Question three. A period of time when you do not go to work, for example, a two-week trip in the summer.",
+          "audio": "audio/rounds/10/q3.mp3",
+          "answer": "vacation / holiday",
+          "answer_zh": "假期",
+          "answer_speak": "Three. Vacation, or holiday.",
+          "answer_audio": "audio/rounds/10/a3.mp3"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "date": "2026-12-04",
+      "title": "Round 11",
+      "items": [
+        {
+          "prompt": "a part of a company that handles one kind of work, e.g. the sales ___ or the human resources ___",
+          "speak": "Question one. A part of a company that handles one kind of work, for example, the sales blank or the human resources blank.",
+          "audio": "audio/rounds/11/q1.mp3",
+          "answer": "department",
+          "answer_zh": "部門",
+          "answer_speak": "One. Department.",
+          "answer_audio": "audio/rounds/11/a1.mp3"
+        },
+        {
+          "prompt": "a bill a company sends you asking you to pay for work or products",
+          "speak": "Question two. A bill a company sends you asking you to pay for work or products.",
+          "audio": "audio/rounds/11/q2.mp3",
+          "answer": "invoice",
+          "answer_zh": "發票／請款單",
+          "answer_speak": "Two. Invoice.",
+          "answer_audio": "audio/rounds/11/a2.mp3"
+        },
+        {
+          "prompt": "a person who lives in a house or apartment next to yours",
+          "speak": "Question three. A person who lives in a house or apartment next to yours.",
+          "audio": "audio/rounds/11/q3.mp3",
+          "answer": "neighbor",
+          "answer_zh": "鄰居",
+          "answer_speak": "Three. Neighbor.",
+          "answer_audio": "audio/rounds/11/a3.mp3"
+        }
+      ]
+    }
+  ]
+}
