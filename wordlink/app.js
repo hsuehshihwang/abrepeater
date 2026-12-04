@@ -24,6 +24,7 @@ var playToken = 0;
 var gapTimer = 0;
 var audio = new Audio();
 audio.preload = "none";
+try { audio.preservesPitch = true; audio.webkitPreservesPitch = true; } catch (e) {}
 var COURSE_KEY = "wordlink:course";
 
 var $ = function (id) { return document.getElementById(id); };
@@ -97,11 +98,18 @@ function wordEntries(unit) {
   }));
 }
 function clampSpeed(value) {
-  var n = Math.round(Number(value) * 10) / 10;
+  var n = Math.round(Number(value) * 20) / 20;
   if (!isFinite(n)) n = 1;
   if (n < 0.6) n = 0.6;
-  if (n > 1.2) n = 1.2;
+  if (n > 2) n = 2;
   return n;
+}
+function formatSpeed(n) {
+  var hundred = Math.round(n * 100);
+  return (hundred % 10 === 0 ? (hundred / 100).toFixed(1) : (hundred / 100).toFixed(2));
+}
+function applyPitch() {
+  try { audio.preservesPitch = true; audio.webkitPreservesPitch = true; } catch (e) {}
 }
 function loadSettings() {
   try {
@@ -411,8 +419,8 @@ function updateDock() {
   var speed = $("speed");
   var shown = clampSpeed(speed.value);
   if (shown !== state.speed) speed.value = String(state.speed);
-  speed.setAttribute("aria-valuenow", state.speed.toFixed(1));
-  $("speedVal").textContent = state.speed.toFixed(1) + "×";
+  speed.setAttribute("aria-valuenow", formatSpeed(state.speed));
+  $("speedVal").textContent = formatSpeed(state.speed) + "×";
   $("hideText").setAttribute("aria-pressed", state.hide ? "true" : "false");
   $("glossBtn").setAttribute("aria-pressed", state.gloss ? "true" : "false");
   $("status").textContent = statusText(len);
@@ -471,10 +479,12 @@ function playOnce(unit, index, doneBefore, token, mode) {
   audio.onerror = null;
   if (audio.src !== absolute) audio.src = sentence.audio;
   audio.playbackRate = state.speed;
+  applyPitch();
   try { audio.currentTime = 0; } catch (e) {}
   audio.onplaying = function () {
     if (token !== playToken) return;
     audio.playbackRate = state.speed;
+    applyPitch();
   };
   audio.onended = function () {
     if (token !== playToken) return;
@@ -625,9 +635,10 @@ function bind() {
   });
   $("speed").addEventListener("input", function () {
     state.speed = clampSpeed($("speed").value);
-    $("speedVal").textContent = state.speed.toFixed(1) + "×";
-    $("speed").setAttribute("aria-valuenow", state.speed.toFixed(1));
+    $("speedVal").textContent = formatSpeed(state.speed) + "×";
+    $("speed").setAttribute("aria-valuenow", formatSpeed(state.speed));
     audio.playbackRate = state.speed;
+    applyPitch();
     saveSettings();
   });
   $("hideText").addEventListener("click", function () {

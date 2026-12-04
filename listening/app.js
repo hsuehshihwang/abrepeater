@@ -29,11 +29,18 @@ try { audio.preservesPitch = true; audio.webkitPreservesPitch = true; } catch (e
 function $(id) { return document.getElementById(id); }
 
 function clampSpeed(value) {
-  var n = Math.round(Number(value) * 10) / 10;
+  var n = Math.round(Number(value) * 20) / 20;
   if (!isFinite(n)) n = 1;
   if (n < 0.6) n = 0.6;
-  if (n > 1.2) n = 1.2;
+  if (n > 2) n = 2;
   return n;
+}
+function formatSpeed(n) {
+  var hundred = Math.round(n * 100);
+  return (hundred % 10 === 0 ? (hundred / 100).toFixed(1) : (hundred / 100).toFixed(2));
+}
+function applyPitch() {
+  try { audio.preservesPitch = true; audio.webkitPreservesPitch = true; } catch (err) {}
 }
 function interviews() { return (DATA && DATA.interviews) || []; }
 function rounds() { return (DATA && DATA.rounds) || []; }
@@ -120,10 +127,12 @@ function playSrc(src, my) {
     try { audio.pause(); } catch (err) {}
     if (audio.src !== absolute) audio.src = src;
     audio.playbackRate = state.speed;
+    applyPitch();
     try { audio.currentTime = 0; } catch (err) {}
     audio.onplaying = function () {
       if (my !== token) return;
       audio.playbackRate = state.speed;
+      applyPitch();
     };
     audio.onended = function () { resolve(my === token); };
     audio.onerror = function () {
@@ -523,8 +532,8 @@ function highlight() {
     btn.setAttribute("aria-pressed", Number(btn.getAttribute("data-gap")) === state.gap ? "true" : "false");
   });
   $("speed").value = String(state.speed);
-  $("speed").setAttribute("aria-valuenow", state.speed.toFixed(1));
-  $("speedVal").textContent = state.speed.toFixed(1) + "×";
+  $("speed").setAttribute("aria-valuenow", formatSpeed(state.speed));
+  $("speedVal").textContent = formatSpeed(state.speed) + "×";
   $("hideText").setAttribute("aria-pressed", state.hide ? "true" : "false");
   $("hideText").textContent = state.hide ? "顯示英文" : "隱藏英文";
   $("status").textContent = statusText(rowCount);
@@ -615,6 +624,7 @@ function bind() {
   $("speed").addEventListener("input", function () {
     state.speed = clampSpeed($("speed").value);
     audio.playbackRate = state.speed;
+    applyPitch();
     saveSettings();
     highlight();
   });
